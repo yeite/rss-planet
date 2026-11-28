@@ -1,10 +1,34 @@
 [
   {
+    "blog": "Picando Código",
+    "titulo": "Transformers: La Película & Optimus Prime: Awakening este fin de semana en YouTube",
+    "link": "https://picandocodigo.net/2026/transformers-la-pelicula-optimus-prime-awakening-este-fin-de-semana-en-youtube/",
+    "fecha": "28/11/2026 09:26",
+    "contenido": "Por este fin de semana únicamente, está disponible en YouTube The Transformers: The Movie&#160;junto al corto Optimus Prime: Awakening. Esto le sigue al re-lanzamiento de la película en setiembre, que fui a ver al cine y comenté por acá. Festejando sus 40 años, recaudó más de 6 millones de dólares e",
+    "imagen": null
+  },
+  {
+    "blog": "brucknerite",
+    "titulo": "Vota",
+    "link": "https://brucknerite.net/2026/11/vota.html",
+    "fecha": "28/11/2026 09:00",
+    "contenido": "Solo me pasaba por aquí para mostraros unos bellos ejemplos de agit-prop ultrademócrata. Y recuerda, si lo que ves aquí te enfada, nadie te obligó a venir. ¡El derecho a no ser ofendido no existe, al contrario que el derecho a una vivienda digna!",
+    "imagen": null
+  },
+  {
     "blog": "matizeta",
     "titulo": "Lecturas Recomendadas #12",
     "link": "https://matizeta.com/2026/11/27/lecturas-recomendadas-12/",
     "fecha": "27/11/2026 23:08",
     "contenido": "Como siempre, diez entradas que leí, me gustaron y quiero compartir. La decadencia del deseo &#124; Fabio.com “Casi nunca deseamos por nuestra cuenta, deseamos lo que vemos desear a otros. (…) son deseos prestados, nunca fueron nuestros y, por ende, cuando se cumplen no nos dejan nada”. Como cirujan",
+    "imagen": null
+  },
+  {
+    "blog": "Si lo haces, hazlo bien!",
+    "titulo": "De Hyprland a Niri: migración, instalación y configuración",
+    "link": "https://vctrsnts.codeberg.page/posts/2026-11-28-hyprland-niri/",
+    "fecha": "27/11/2026 23:00",
+    "contenido": "Este es un nuevo artículo, aunque un poco alejado de lo que he publicado últimamente. En él explicaré la migración de Hyprland a Niri, el gestor de ventanas que venía utilizando desde mis inicios en Arch Linux.\n◇ Introducción\nDespués de utilizar Hyprland en Arch Linux, y viendo los últimos movimient",
     "imagen": null
   },
   {
@@ -444,7 +468,7 @@
     "titulo": "Lavado de cerebro",
     "link": "https://picandocodigo.net/2026/lavado-de-cerebro/",
     "fecha": "24/11/2026 13:55",
-    "contenido": "Posts relacionadosCafeína diariamente protege tu cerebroUn GIF animado con un bucle de 1000 años de duración - ASLAPJugar Tetris altera tu cerebroPeek - Graba tu pantalla y exporta a GIF animadoCómics: Morgan's Organs - como \"Inside Out\" de Pixar&hellip;",
+    "contenido": "Posts relacionadosCómics: Morgan's Organs - como \"Inside Out\" de Pixar&hellip;Un GIF animado con un bucle de 1000 años de duración - ASLAPPeek - Graba tu pantalla y exporta a GIF animadoJugar Tetris altera tu cerebroCafeína diariamente protege tu cerebro",
     "imagen": null
   },
   {
@@ -710,53 +734,5 @@
     "fecha": "21/11/2026 20:30",
     "contenido": "\n Me voy a hacer stickers con esto\n \n",
     "imagen": "https://nachof.blog/posts/2026/jihad-butleriano-ya/deaddata.png"
-  },
-  {
-    "blog": "eaplmx",
-    "titulo": "Juegos para jugar en una tienda - OGTS",
-    "link": "https://text.eapl.mx/juegos-para-jugar-en-una-tienda",
-    "fecha": "21/11/2026 17:15",
-    "contenido": "",
-    "imagen": null
-  },
-  {
-    "blog": "eaplmx",
-    "titulo": "re: re: Respuestas en vez de comentarios",
-    "link": "https://text.eapl.mx/re-re-respuestas-en-vez-de-comentarios",
-    "fecha": "21/11/2026 16:18",
-    "contenido": "",
-    "imagen": null
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "La SciFi que Nadie Te Contó: \"La Anécdota del FBI y la Bomba Atómica\"",
-    "link": "https://rodriaccopen.blogspot.com/2026/11/la-scifi-que-nadie-te-conto-la-anecdota.html",
-    "fecha": "21/11/2026 15:49",
-    "contenido": "&nbsp;💥 La SciFi que Nadie Te Contó👀 La Anécdota del FBI y la Bomba Atómicapor Rodriac CopenHay anécdotas de la ciencia ficción que se adelantan a su tiempo. Otras que predicen el futuro. Y otras demuestran que los idiotas gubernamentales acompañan a la humanidad desde la prehistoria.Te voy a contar",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZ3GezhABoSEUAkO96N5t2IMzsyCKNEjVwqxA-pSU4OTm6BysFBL3IcV_kCnzpcQGZnOkdM7Ekd8fO7FeqOYeTTtUyBUUT5ATke7G7cjPGrDaQUyWbShVXA_Co_OqD0SZ7upL9CWrsflG5L5Pc_peO-hC5wCsFwQ9sV9KAR8Pw9IEZTLF683VmndTer4Q/s72-c/Blogger.jpg"
-  },
-  {
-    "blog": "Tecno y Soft - Tecno y Soft",
-    "titulo": "Solución provisional a las desconexiones Wi-Fi",
-    "link": "https://tecnoysoft.com/2026/11/21/solucion-provisional-a-las-desconexiones-wi-fi/",
-    "fecha": "21/11/2026 15:18",
-    "contenido": "Manjaro Linux y Qualcomm Atheros QCA9377: un ajuste de NetworkManager que funciona. Llevo mucho tiempo padeciendo desconexiones esporádicas de la conexión Wi-Fi en Manjaro Linux, utilizando un adaptador Qualcomm Atheros QCA9377. En ocasiones, además de desconectarse, KDE mostraba el mensaje de «Cone",
-    "imagen": null
-  },
-  {
-    "blog": "Interlan",
-    "titulo": "Seguridad: Vulnerabilidad CVE-2026-123007 en Nginx",
-    "link": "https://interlan.ec/blog/2026/11/21/seguridad-vulnerabilidad-cve-2026-123007-en-nginx/",
-    "fecha": "21/11/2026 14:00",
-    "contenido": "Y aqui estamos otra vez con otra vulnerabilidad en el stack de web servers, esta vez con Nginx. Sabiendo lo que hicieron con PHP me parece casi de sentido comun que ataquen a la raiz del internet moderno (stack nginx/PHP) Esto es un boletín informativo de SEGURIDAD Introducción Una de las cualidades",
-    "imagen": null
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Brotality: The Woods Will End You | El Futuro Es Por Acá",
-    "link": "https://www.delotroladometal.com.ar/2026/11/21/el-futuro-es-por-aca/",
-    "fecha": "21/11/2026 11:15",
-    "contenido": "(2022 &#8211; Mythic Panda/Rottweiler Records) Hay que saber escuchar lo nuevo, pero por sobretodo saber...\nThe post Brotality: The Woods Will End You | El Futuro Es Por Acá first appeared on Del Otro Lado Metal.",
-    "imagen": null
   }
 ]
