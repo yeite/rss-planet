@@ -5,7 +5,8 @@
   "Feed": "https://drapergiggs.com/feed/",
   "Descripción": "En este blog hablo de fotografía, música, cultura pop, internet, ansiedad, cine, literatura y mi vida personal.",
   "Categoría": "Entretenimiento y Cultura,Fotografía,Literario,Manualidades / Hobbies,Tecnología,Viajes,Vida Diaria",
-  "País": "España"
+  "País": "España",
+  "Mastodon":"https://mastodon.social/@drapergiggs"
 },
 {
   "Nombre": "arkirus",
@@ -13,7 +14,8 @@
   "Feed": "https://www.nicofernandez.es/rss.xml",
   "Descripción": "Escribo de cosas cualquier cosa, animales, pensamientos, programación y estoy preparando varios de física que es básicamente mi carrera :)",
   "Categoría": "Arte y Diseño,Ciencia y Humanidades,Entretenimiento y Cultura,Literario,Manualidades / Hobbies,Sociedad y Economía,Tecnología,Vida Diaria",
-  "País": "Perú"
+  "País": "Perú",
+  "Mastodon":"https://mastodon.social/@arkirus"
 },
 {
   "Nombre": "Terminal Noir - Nico Fernandez",
@@ -39,7 +41,8 @@
   "Feed": "https://www.planetainopia.com/blog.rss",
   "Descripción": "PlanetaInopia es el pequeño blog personal de Sandor Inopia (Bilbao). Dando la turra en la red desde 2002.",
   "Categoría": "Arte y Diseño,Ciencia y Humanidades,Entretenimiento y Cultura,Fotografía,Manualidades / Hobbies,Sociedad y Economía,Tecnología,Vida Diaria",
-  "País": "España"
+  "País": "España",
+  "Mastodon":"https://masto.es/@sandor",
 },
 {
   "Nombre": "Rodriac Copen",
@@ -165,6 +168,7 @@
     "Descripción": "Este es mi propio espacio en la web donde concentro todo lo que hago y lo que soy. Aquí escribo de cualquier cosa que traiga en la cabeza, de música, desarrollo web, gadgets, automatización, videojuegos y más.",
     "Categoría": "Tecnología, Arte y Diseño, Entretenimiento y Cultura, Fotografía, Newsletter, Vida Diaria",
     "País": "México",
+    "Mastodon": "https://social.lol/@mijo",
     "Aliado": "si",
     "Sponsor": "si"
   },
@@ -176,6 +180,7 @@
     "Descripción": "Un pequeño refugio en el que comparto mis ideas, pensamientos y opiniones sobre temas tecnológicos y de más cosas.",
     "Categoría": "Tecnología",
     "País": "España",
+    "Mastodon":"https://masto.es/@elrefugiodeunnerd",
     "Aliado": "si"
   },
   {
@@ -196,6 +201,7 @@
     "Descripción": "Blog personal, auto alojamiento, Linux, software, programación.",
     "Categoría": "Tecnología",
     "País": "España",
+    "Mastodon":"https://tkz.one/@audricd",
     "Aliado": "si"
 
   },
@@ -216,6 +222,7 @@
     "Descripción": "Bienvenido a mi pequeña isla en la web. Soy Diego, un joven cubano, apasionado por la tecnología, la programación y el open-source. En esta pequeña isla tendrás contenido tanto de mis hobbys como de mi vida diaria y universitaria(que está a punto de comenzar).",
     "Categoría": "Tecnología, Vida Diaria",
     "País": "Cuba",
+    "Mastodon": "https://mastodon.social/@diegoaep",
     "Aliado": "si"
   },
   {
@@ -253,6 +260,7 @@
     "Descripción": "Mi refugio fuera de las redes sociales, donde escribo lo que se me pasa por la mente sin importar ningún algoritmo.",
     "Categoría": "Aire Libre, Arte y Diseño, Ciencia y Humanidades, Literario, Manualidades / Hobbies, Viajes, Tecnología, Vida Diaria",
     "País": "Argentina",
+    "Mastodon": "https://masto.es/@matizeta",
     "Aliado": "si"
   },
   {
@@ -262,6 +270,7 @@
     "Descripción": "Blog sobre vivencias, reflexiones, minimalismo y tecnología (sobre todo software libre)",
     "Categoría": "Entretenimiento y Cultura, Tecnología",
     "País": "España",
+    "Mastodon":"https://masto.es/@jballesteros",
     "Aliado": "si"
   },
   {
@@ -307,6 +316,7 @@
     "Descripción": "Es mi blog personal donde escribo sobre programación, a veces software libre, videojuegos, libros, cómics, tecnología y demás.",
     "Categoría": "Entretenimiento y Cultura, Tecnología",
     "País": "Uruguay",
+    "Mastodon":"https://mastodon.online/@picandocodigo",
     "Aliado": "si"
   },
   {
@@ -317,15 +327,7 @@
     "Descripción": "Blog personal sobre naderías y alguna cosa más. Sitio personal.",
     "Categoría": "Vida Diaria",
     "País": "España",
-    "Aliado": "si"
-  },
-  {
-    "Nombre": "52 semanas",
-    "Url": "https://52s.matizeta.com",
-    "Feed": "https://matizeta.com/category/52s/feed",
-    "Descripción": "Los domingos a primera hora (pero no todos), te envío a tu casilla cosas que encuentro interesantes en la web y algunas novedades.",
-    "Categoría": "Newsletter",
-    "País": "Argentina",
+    "Mastodon":"https://masto.es/@caeruleus657",
     "Aliado": "si"
   },
   {
@@ -335,6 +337,7 @@
     "Descripción": "Blog de reseñas de videojuegos indies",
     "Categoría": "Entretenimiento y Cultura",
     "País": "España",
+    "Mastodon":"https://masto.es/@kis",
     "Aliado": "si"
   },
   {
@@ -345,6 +348,7 @@
     "Descripción": "Blog donde hablo de lo que me interesó ese día",
     "Categoría": "Tecnología, Entretenimiento y Cultura",
     "País": "Argentina",
+    "Mastodon":"https://frikiverse.zone/@thalskarth",
     "Aliado": "si"
   },
   {
@@ -354,6 +358,7 @@
     "Descripción": "Blog personal centrado en mis relatos y mis desafíos en el arte de escribir. A veces se colarán frikadas de mis otros hobbies (rol, lectura o videojuegos)",
     "Categoría": "Literario, Entretenimiento y Cultura, Manualidades / Hobbies",
     "País": "España",
+    "Mastodon": "https://mastodon.social/@mcallus",
     "Aliado": "si"
   },
   {
@@ -363,6 +368,7 @@
     "Descripción": "Blog de tecnologia, programacion y administracion de sistemas.",
     "Categoría": "Podcast, Manualidades / Hobbies, Tecnología",
     "País": "México",
+    "Mastodon":"https://mast.lat/@agosto182",
     "Aliado": "si"
   },
   {
@@ -372,6 +378,7 @@
     "Descripción": "Un cuaderno virtual con devaneos textuales (largos o breves) y fotografías. Este blog es principalmente sobre literatura, pero también sobre el arte y las posibilidades de autogestión que la ofrece la web en pequeño.",
     "Categoría": "Literario, Fotografía, Arte y Diseño",
     "País": "México",
+    "Mastodon":"https://mstdn.mx/@a_vistu",
     "Aliado": "si"
   },
   {
@@ -381,6 +388,7 @@
     "Descripción": "Un blog tecnológico y filosófico donde comparto pensamientos e ideas.",
     "Categoría": "Tecnología, Ciencia y Humanidades, Literario",
     "País": "España",
+    "Mastodon":"https://fosstodon.org/@jurassikdev34",
     "Aliado": "si"
   },
   {
@@ -390,6 +398,7 @@
     "Descripción": "Divulgación, trenes, pensamiento, espacio, más trenes…",
     "Categoría": "Tecnología, Entretenimiento y Cultura, Ciencia y Humanidades",
     "País": "España",
+    "Mastodon":"https://masto.brucknerite.net/@ivan",
     "Aliado": "si"
   },
   {
@@ -399,6 +408,7 @@
     "Descripción": "Geek en tierra extraña. Tecnoloogía, software libre, música y reflexiones.",
     "Categoría": "Tecnología",
     "País": "España",
+    "Mastodon":"https://mstdn.social/@the_cheis",
     "Aliado": "si"
   },
   {
@@ -435,6 +445,7 @@
     "Descripción": "Un blog personal centrado en los juegos de rol y el frikismo en general. El autor ha escrito, traducido y editado juegos de rol.",
     "Categoría": "Literario, Manualidades / Hobbies",
     "País": "España",
+    "Mastodon":"https://mastorol.es/@cdelacruz",
     "Aliado": "si"
   },
   {
@@ -472,33 +483,7 @@
     "Descripción": "Blog personal donde hablo de tecnología y otras cosas.",
     "Categoría": "Tecnología, Entretenimiento y Cultura, Vida Diaria",
     "País": "España",
-    "Aliado": "si"
-  },
-  {
-    "Nombre": "Post-it",
-    "Url": "https://postit.matizeta.com",
-    "Feed": "https://matizeta.com/category/post-it/feed",
-    "Descripción": "Pequeñas publicaciones de cosas que encuentro navegando en Internet y me resultan interesantes.",
-    "Categoría": "Tecnología",
-    "País": "Argentina",
-    "Aliado": "si"
-  },
-  {
-    "Nombre": "Lado B",
-    "Url": "https://ladob.matizeta.com",
-    "Feed": "https://matizeta.com/category/ladoB/feed/",
-    "Descripción": "Lado B nace de una necesidad de tener un espacio para escribir mis pensamientos y reflexiones más personales",
-    "Categoría": "Literario, Sociedad y Economía, Vida Diaria, Aire Libre, Ciencia y Humanidades, Arte y Diseño, Entretenimiento y Cultura, Viajes",
-    "País": "Argentina",
-    "Aliado": "si"
-  },
-  {
-    "Nombre": "POV",
-    "Url": "https://pov.matizeta.com",
-    "Feed": "https://matizeta.com/category/pov/feed/",
-    "Descripción": "Blog te Tecnología. Una mirada personal sobre dispositivos electrónicos, tendencias en internet,  recomendaciones, mini hacks y demás frikeadas.",
-    "Categoría": "Tecnología",
-    "País": "Argentina",
+    "Mastodon": "https://masto.es/@manum",
     "Aliado": "si"
   },
   {
@@ -508,6 +493,7 @@
     "Descripción": "Ciencia, informática, música, libros y nuevas tecnologías en orden caótico–inexistente.",
     "Categoría": "Ciencia y Humanidades, Entretenimiento y Cultura, Literario, Tecnología, Vida Diaria",
     "País": "España",
+    "Mastodon": "https://masto.es/@ocubom",
     "Aliado": "si"
   },
   {
@@ -518,6 +504,7 @@
     "Descripción": "Textos cortos pero contundentes que voy recopilando y que invitan a reflexionar sobre el mundo actual.",
     "Categoría": "Literario, Sociedad y Economía, Vida Diaria",
     "País": "Argentina",
+    "Mastodon": "https://masto.es/@matizeta",
     "Aliado": "si"
   },
   {
@@ -543,7 +530,8 @@
     "Feed": "http://region4.axel.mx/feed/feed.xml",
     "Descripción": "Un blog para Latinoamérica y el Caribe.",
     "Categoría": "Ciencia y Humanidades, Comida y Bebida, Tecnología, Vida Diaria",
-    "País": "México"
+    "País": "México",
+    "Mastodon":"https://mas.to/@axel@social.lol"
   },
   {
     "Nombre": "Maverick HQ",
@@ -623,7 +611,8 @@
     "Url": "https://jesuspavonabian.es",
     "Feed": "https://jesuspavonabian.es/index.xml",
     "Descripción": "Mi blog personal. Hablo de tecnología, de café, de radioafición... Lo que sea.",
-    "Categoría": "",
+    "Categoría": "Comida y bebida, Entretenimiento y Cultura, Fotografía, Newslleter, Viajes",
+    "Mastodon":"https://mst.universoalterno.es/@jpavonabian",
     "País": "España"
   },
   {
@@ -640,7 +629,8 @@
     "Feed": "https://dc-none.blogspot.com/feeds/posts/default",
     "Descripción": "Mi pequeño rincón de la web donde guardo y comparto mis relatos y ensayos sobre temas diversos",
     "Categoría": "Entretenimiento y Cultura, Literario",
-    "País": "Venezuela"
+    "País": "Venezuela",
+    "Mastodon": "https://tkz.one/@NONE"
   },
   {
     "Nombre": "Blog de Veenk",
@@ -801,7 +791,8 @@
     "Feed": "https://56k.es/rss",
     "Descripción": "Se suele escribir sobre software libre, linux, amiga, reversing de juegos antiguos, redes libres, cultura libre, opinión personal de vez en cuando.",
     "Categoría": "Tecnología",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://mastodon.green/@fanta"
   },
   {
     "Nombre": "Ardi",
@@ -850,7 +841,8 @@
     "Feed": "https://elprofejuan.com.ar/rrs.xml",
     "Descripción": "Un blog auto alojado en una netbook del 2011 y con temas de software libre y educación.",
     "Categoría": "Tecnología, Sociedad y Economía",
-    "País": "Argentina"
+    "País": "Argentina",
+    "Mastodon":"https://mastodon.social/@manielfo",
   },
   {
     "Nombre": "Ubuntu Peronista",
@@ -874,7 +866,8 @@
     "Feed": "https://joselito.mataroa.blog/rss/",
     "Descripción": "Tecnología, privacidad, personal.",
     "Categoría": "Tecnología",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://mastodon.social/@joseli",
   },
   {
     "Nombre": "Papa Friki",
@@ -890,7 +883,8 @@
     "Feed": "https://bitsdeocio.wordpress.com/feed/",
     "Descripción": "Blog personal de ocio (series, cine, videojuegos...)",
     "Categoría": "Entretenimiento y Cultura",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://mastodon.online/@santialone"
   },
   {
     "Nombre": "Blog personal de Guillermo Latorre",
@@ -898,7 +892,8 @@
     "Feed": "https://guillermolatorre.com/feed",
     "Descripción": "Blog personal en el que escribo sobre las cosas que más me interesan: tecnología, libros, fotografía...",
     "Categoría": "Literario, Fotografía, Tecnología",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://masto.es/@superwillyfoc"
   },
   {
     "Nombre": "GoRiX Blog",
@@ -922,7 +917,8 @@
     "Feed": "https://www.lynze.net/feed/",
     "Descripción": "Bitácora personal que comenzó hace unos 21 años donde todo lo que se cuenta es muy personal.",
     "Categoría": "Entretenimiento y Cultura, Vida Diaria",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://mastodon.social/@lynze@mole.lynze.net"
   },
   {
     "Nombre": "Juan Agustin Flores",
@@ -946,7 +942,8 @@
     "Feed": "https://adrianperales.com/feed",
     "Descripción": "Un blog personal de temática variada: sociedad, cultura, tecnología y educación.",
     "Categoría": "Tecnología, Sociedad y Economía, Entretenimiento y Cultura, Vida Diaria",
-    "País": "España"
+    "País": "España",
+    "Mastodon": "https://masto.es/@aperalesf"
   },
   {
     "Nombre": "Si lo haces, hazlo bien!",
@@ -1026,7 +1023,8 @@
     "Feed": "https://pedrolr.es/blog/feed/",
     "Descripción": "Blog con posts sobre: Bibliotecas: bibliotecas, datos, indicadores, estadísticas; Lecturas: extractos de libros que he leído o que voy leyendo; Software Libre: FLOSS (Free Libre and Open Source Software), seguridad, privacidad, etc.; Ciencia: ciencia, ciencia abierta, comunicación científica, investigación, universidades, etc.; Veganismo: veganismo, nutrición, plant-based, etc.; y Otros: música, medios digitales, psicología, senderismo, bicis, etc.",
     "Categoría": "Literario, Tecnología, Ciencia y Humanidades, Entretenimiento y Cultura",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://mastodon.social/@lrp"
   },
   {
     "Nombre": "Interlan",
@@ -1035,7 +1033,8 @@
     "Feed": "https://interlan.ec/feed",
     "Descripción": "Es mi blog personal sobre cosas de tecnologia, proyectos, programacion y otras cosas.",
     "Categoría": "Tecnología",
-    "País": "Ecuador"
+    "País": "Ecuador",
+    "Mastodon":"https://social.vivaldi.net/@drk0027"
   },
   {
     "Nombre": "El sueño del artista blog",
@@ -1084,7 +1083,8 @@
     "Feed": "https://ericdq.com/feed/",
     "Descripción": "Blog cajón desastre en el que hablo de accesibilidad, aplicaciones y experiencias personales. Y cosas que he descubierto con mi discapacidad auditiva y ceguera de nacimiento.",
     "Categoría": "Tecnología, Comida y Bebida, Vida Diaria, Viajes",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://masto.es/@ericdq"
   },
   {
     "Nombre": "Ikkaro",
@@ -1116,7 +1116,8 @@
     "Feed": "https://gatooscuro.xyz/feed/",
     "Descripción": "Escribo sobre tecnología, privacidad, seguridad, criptografía, vida y un poco de todo; todo tiene una razón de ser.",
     "Categoría": "Tecnología, Vida Diaria",
-    "País": "Colombia"
+    "País": "Colombia",
+    "Mastodon":"https://mastodon.social/@ElGatoOscuro"
   },
   {
     "Nombre": "Madrid y el cine",
@@ -1141,7 +1142,8 @@
     "Feed": "https://www.humocefalo.es/feed.xml",
     "Descripción": "Jardín digital de Adri Humo en el que se entrelazan reflexiones, lecturas y ocurrencias tontas que el autor se toma muy en serio.",
     "Categoría": "Literario, Vida Diaria",
-    "País": "España"
+    "País": "España",
+    "Mastodon": "https://masto.es/@Humocefalo"
   },
   {
     "Nombre": "Mareos de un geek",
@@ -1150,7 +1152,8 @@
     "Feed": "https://mareosdeungeek.es/feed/",
     "Descripción": "Mareos de un Geek es la bitacora de Esteban Saiz, desde el año 2006, donde escribe sobre videojuegos, series, películas, libros, cervezas, tecnología.. y cualquiera de sus aficiones o ideas que se le pasen por la cabeza.",
     "Categoría": "Tecnología, Entretenimiento y Cultura, Viajes",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://mastodon.online/@estebansaiz"
   },
   {
     "Nombre": "alt43",
@@ -1174,7 +1177,8 @@
     "Feed": "https://galeriaspreciados.band/feed/",
     "Descripción": "Galerías Preciados es un proyecto musical independiente. En el blog se van comentando los avances del proyecto mientras se desarrolla y la manera de hacer las cosas desde una perspectiva 100% independiente",
     "Categoría": "Entretenimiento y Cultura, Aire Libre",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://mastodon.social/@philspectrum"
   },
   {
     "Nombre": "NeoSite Blog",
@@ -1182,7 +1186,8 @@
     "Feed": "https://blog.neosite.com.ar/rss.xml",
     "Descripción": "Software libre tecnología y más",
     "Categoría": "Tecnología",
-    "País": "Argentina"
+    "País": "Argentina",
+    "Mastodon":"https://mastodon.neosite.com.ar/@neoranger"
   },
   {
     "Nombre": "ccriss92",
@@ -1190,7 +1195,8 @@
     "Feed": "https://ccriss92.bearblog.dev/feed/",
     "Descripción": "En parte blog, en parte jardín digital. Un espacio incoherente, caótico y desordenado en el que hablo de lo que meobsesiona en cada momento.",
     "Categoría": "Tecnología, Entretenimiento y Cultura, Vida Diaria, Literario",
-    "País": "España"
+    "País": "España",
+    "Mastodon": "https://masto.es/@ccriss92"
   },
   {
     "Nombre": "sl1200",
@@ -1246,7 +1252,8 @@
     "Feed": "https://josemigt.dev/rss.xml",
     "Descripción": "Escribo sobre programación, tecnología, Linux, servidores, selfhosting y cualquier tema técnico que me llame. Este es mi jardín digital, aquí busco cultivar las ideas y conceptos, por lo que los contenidos se irán actualizando y ampliando conforme aprenda más de un tema, tanto con posts relacionados como ampliando el propio post.",
     "Categoría": "Tecnología",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://masto.es/@josemigt"
   },
   {
     "Nombre": "El condón roto de GNU",
@@ -1279,7 +1286,8 @@
     "Feed": "https://productordesostenibilidad.es/feed",
     "Descripción": "Espacio de reflexión sobre sostenibilidad y medio ambiente. Artículos sobre consumo y desarrollo sostenible, empresa responsable y gestión de residuos.",
     "Categoría": "Sociedad y Economía",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://masto.es/@alvizlo"
   },
   {
     "Nombre": "Haciendo el Sueco",
@@ -1287,7 +1295,8 @@
     "Feed": "https://blog.danielaragay.net/rss/",
     "Descripción": "Blog de un español en Suecia. Blog autoalojado.",
     "Categoría": "Comida y Bebida, Entretenimiento y Cultura, Fotografía, Podcast, Tecnología, Vida Diaria",
-    "País": "España"
+    "País": "España",
+    "Mastodon":"https://masto.es/@proteusbcn"
   },
   {
     "Nombre": "Puede Llevar Queso",
@@ -1422,15 +1431,6 @@
     "País": "México",
     "Sponsor": "si"
   },
-    {
-    "Nombre": "Textos Perdidos",
-    "Url": "https://matizeta.mataroa.blog",
-    "Feed": "https://matizeta.mataroa.blog/rss/",
-    "Descripción": "Escribo poesía… o algo que se le parezca.",
-    "Categoría": "Literario",
-    "País": "Argentina"
-  },
-
   {
     "Nombre": "La cosa infinita (Daniel Omar Cignacco)",
     "Url": "https://danielomarcignacco.mataroa.blog",
