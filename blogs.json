@@ -20,7 +20,7 @@
 {
   "Nombre": "Terminal Noir - Nico Fernandez",
   "Url": "https://www.nicofernandez.es/blog/",
-  "Feed": "https://www.nicofernandez.es/rss.xml ",
+  "Feed": "https://www.nicofernandez.es/rss.xml",
   "Descripción": "Blog de Nico Fernandez, un informático donde quiere contar su vida o chorradas que le van pasando tanto bueno para lo malo, le encanta desahogarse escribiendo",
   "Categoría": "Entretenimiento y Cultura,Tecnología,Viajes,Vida Diaria",
   "País": "España",
@@ -611,9 +611,9 @@
     "Url": "https://jesuspavonabian.es",
     "Feed": "https://jesuspavonabian.es/index.xml",
     "Descripción": "Mi blog personal. Hablo de tecnología, de café, de radioafición... Lo que sea.",
-    "Categoría": "Comida y bebida, Entretenimiento y Cultura, Fotografía, Newslleter, Viajes",
-    "País": "España"
-    "Mastodon":"https://mst.universoalterno.es/@jpavonabian",
+    "Categoría": "Comida y Bebida, Entretenimiento y Cultura, Fotografía, Newsletter, Viajes",
+    "País": "España",
+    "Mastodon":"https://mst.universoalterno.es/@jpavonabian"
   },
   {
     "Nombre": "Blog de Daniel Torres Burriel",
@@ -838,7 +838,7 @@
     "Nombre": "El Profe Juan",
     "Url": "https://elprofejuan.com.ar",
     "Webring": "https://elprofejuan.com.ar",
-    "Feed": "https://elprofejuan.com.ar/rrs.xml",
+    "Feed": "https://elprofejuan.com.ar/rss.xml",
     "Descripción": "Un blog auto alojado en una netbook del 2011 y con temas de software libre y educación.",
     "Categoría": "Tecnología, Sociedad y Economía",
     "País": "Argentina",
@@ -1011,8 +1011,8 @@
   },
   {
     "Nombre": "Mi perra vida",
-    "Url": "miperravida.anacronico.rocks",
-    "Feed": "miperravida.anacronico.rocks/feed/podcast/",
+    "Url": "https://miperravida.anacronico.rocks",
+    "Feed": "https://miperravida.anacronico.rocks/feed/podcast/",
     "Descripción": "Cuentos propios, poemas de otr@s, frases robadas y sinopsis de algún libro.",
     "Categoría": "Arte y Diseño, Literario, Podcast",
     "País": "México"
