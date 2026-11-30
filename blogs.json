@@ -42,7 +42,7 @@
   "Descripción": "PlanetaInopia es el pequeño blog personal de Sandor Inopia (Bilbao). Dando la turra en la red desde 2002.",
   "Categoría": "Arte y Diseño,Ciencia y Humanidades,Entretenimiento y Cultura,Fotografía,Manualidades / Hobbies,Sociedad y Economía,Tecnología,Vida Diaria",
   "País": "España",
-  "Mastodon":"https://masto.es/@sandor",
+  "Mastodon":"https://masto.es/@sandor"
 },
 {
   "Nombre": "Rodriac Copen",
@@ -612,8 +612,8 @@
     "Feed": "https://jesuspavonabian.es/index.xml",
     "Descripción": "Mi blog personal. Hablo de tecnología, de café, de radioafición... Lo que sea.",
     "Categoría": "Comida y bebida, Entretenimiento y Cultura, Fotografía, Newslleter, Viajes",
-    "Mastodon":"https://mst.universoalterno.es/@jpavonabian",
     "País": "España"
+    "Mastodon":"https://mst.universoalterno.es/@jpavonabian",
   },
   {
     "Nombre": "Blog de Daniel Torres Burriel",
@@ -842,7 +842,7 @@
     "Descripción": "Un blog auto alojado en una netbook del 2011 y con temas de software libre y educación.",
     "Categoría": "Tecnología, Sociedad y Economía",
     "País": "Argentina",
-    "Mastodon":"https://mastodon.social/@manielfo",
+    "Mastodon":"https://mastodon.social/@manielfo"
   },
   {
     "Nombre": "Ubuntu Peronista",
@@ -867,7 +867,7 @@
     "Descripción": "Tecnología, privacidad, personal.",
     "Categoría": "Tecnología",
     "País": "España",
-    "Mastodon":"https://mastodon.social/@joseli",
+    "Mastodon":"https://mastodon.social/@joseli"
   },
   {
     "Nombre": "Papa Friki",
