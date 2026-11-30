@@ -1,5 +1,37 @@
 [
   {
+    "blog": "Memorias de un Técnico Ligero",
+    "titulo": "Creando mis nodos meshtastic con los Heltec Lora V4",
+    "link": "https://tecnico-ligero.mooo.com/posts/2026/creando-mis-nodos-meshtastic-con-los-heltec-lora-v4.html",
+    "fecha": "30/11/2026 00:54",
+    "contenido": "Cambié las pruebas de los sensores de temperatura, agua y luz en mi Heltec Lora V4 por la instalación de Meshtastic. Soy neófito en el tema, pero aproveché la caja estanca que tenía de mi ex Atari Punk para mandarle las 2 18650 y un panel solas de 10W (5v …",
+    "imagen": null
+  },
+  {
+    "blog": "Arkirus",
+    "titulo": "Ideas de futuros posts",
+    "link": "https://arkirus.com/blog/ideas-de-futuros-posts/",
+    "fecha": "30/11/2026 00:17",
+    "contenido": "Aquí les presento nuevos escritos que se vendrán este mes.",
+    "imagen": null
+  },
+  {
+    "blog": "La Madre Que Parió Al Pato Negro",
+    "titulo": "606. Comicios",
+    "link": "https://lamadredelpatonegro.blogspot.com/2026/11/606-no-pongas-esa-cara.html",
+    "fecha": "29/11/2026 23:55",
+    "contenido": "&nbsp; &nbsp; Venga, demócrata, no pongas esa cara. La participación ha sido altísima, sí. Pero ¿es que no sabías leer entre líneas? ¿No habías advertido las señales? ¿No te habías fijado en cómo actuaba la gente de tu alrededor? ¿No los habías escuchado en los bares, en las colas del metro y del su",
+    "imagen": "https://img.youtube.com/vi/f6_F6ra6FMg/default.jpg"
+  },
+  {
+    "blog": "Eterno aprendiz",
+    "titulo": "Fauna Primavera 2026: New Order",
+    "link": "https://altgr.xyz/2026/11/29/fauna-primavera-2026-new-order/",
+    "fecha": "29/11/2026 19:47",
+    "contenido": "Ya caída la noche llegó el turno de los cabeza de cartel, New Order, para dar término a la edición 2026 de Fauna Primavera. Una banda que puede hacer bailar de manera frenética en sus canciones con pegajosas bases electrónicas o llevar a un estado de la más desgarradora crisis existencial con su lad",
+    "imagen": null
+  },
+  {
     "blog": "Eterno aprendiz",
     "titulo": "Fauna Primavera 2026: Underworld",
     "link": "https://altgr.xyz/2026/11/29/fauna-primavera-2026-underworld/",
@@ -9,7 +41,7 @@
   },
   {
     "blog": "blog.davidlozanolucas.com",
-    "titulo": "C&oacute;mo conectar bancos con SAP HANA sin SWIFT ni EDITRAN",
+    "titulo": "Cómo conectar bancos con SAP HANA sin SWIFT ni EDITRAN",
     "link": "https://blog.davidlozanolucas.com/?id=160",
     "fecha": "29/11/2026 17:52",
     "contenido": "Cuando una empresa en Espa&ntilde;a implanta SAP HANA o cualquier ERP corporativo, tarde o temprano aparece la misma pregunta en el departamento financiero: c&oacute;mo conectar bancos con SAP HANA sin asumir meses de proyecto ni costes desproporcionados. Durante a&ntilde;os, las respuestas han sido",
@@ -45,6 +77,14 @@
     "link": "https://labaudric.net/blog/noticias/actividades-noviembre-2026",
     "fecha": "29/11/2026 15:49",
     "contenido": "Otro mes, otra entrada.\n(¡Ya no se como abrir estos artículos! Creo que se va a quedar así ad eternum)\n\nEste mes no he aportado nada al (backend) de la web. Solo un pequeño fix del contador visitas del lado de la cápsula gemini. Como dije el mes anterior: me voy a relajar en actualizar la página un ",
+    "imagen": null
+  },
+  {
+    "blog": "Diego's Island",
+    "titulo": "Hay que seguir chambeando.",
+    "link": "https://diegoaep.codeberg.page/blog/hay-que-seguir-chambeando/",
+    "fecha": "29/11/2026 15:00",
+    "contenido": "Ahora, estoy en proceso de conseguir más trabajo, con la intención de no morirme de hambre.",
     "imagen": null
   },
   {
@@ -117,6 +157,14 @@
     "link": "https://picandocodigo.net/2026/transformers-la-pelicula-optimus-prime-awakening-este-fin-de-semana-en-youtube/",
     "fecha": "28/11/2026 09:26",
     "contenido": "Por este fin de semana únicamente, está disponible en YouTube The Transformers: The Movie&#160;junto al corto Optimus Prime: Awakening. Esto le sigue al re-lanzamiento de la película en setiembre, que fui a ver al cine y comenté por acá. Festejando sus 40 años, recaudó más de 6 millones de dólares e",
+    "imagen": null
+  },
+  {
+    "blog": "brucknerite",
+    "titulo": "Vota",
+    "link": "https://brucknerite.net/2026/11/vota.html",
+    "fecha": "28/11/2026 09:00",
+    "contenido": "Solo me pasaba por aquí para mostraros unos bellos ejemplos de agit-prop ultrademócrata. Y recuerda, si lo que ves aquí te enfada, nadie te obligó a venir. ¡El derecho a no ser ofendido no existe, al contrario que el derecho a una vivienda digna!",
     "imagen": null
   },
   {
@@ -341,7 +389,7 @@
     "link": "https://elblogdelazaro.org/blog/de-grav-a-kutblog-otra-mudanza-para-el-blog-de-lazaro",
     "fecha": "26/11/2026 05:00",
     "contenido": "Hace nada os contaba que me había pasado de Hugo a Grav. Pues ya estoy de mudanza otra vez. Os cuento por qué he elegido KutBlog y cómo lo he ido adaptando a mi manera de llevar El Blog de Lázaro.",
-    "imagen": "https://elblogdelazaro.org/media/2026/11/kutblog-01-5a820d.webp"
+    "imagen": "https://elblogdelazaro.org/media/2026/11/kutblog-01-83db6b.png"
   },
   {
     "blog": "Tecno y Soft - Tecno y Soft",
@@ -438,6 +486,14 @@
     "fecha": "25/11/2026 12:00",
     "contenido": "    \nHace un par de meses se hab&iacute;a puesto de moda pasajera en redes subir una imagen de \"c&oacute;mo te ver&iacute;as en los a&ntilde;os 80s\" y todas las representaciones eran una suma de lugares comunes que jam&aacute;s representaron a los 80s.\n&iexcl;Pero eso es lo que la gente que no vivi&",
     "imagen": "https://www.fabio.com.ar/images/reviews37/80s/80smentirosos01.jpg"
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Rev Seven: Heavy Laden Volume II | Segundas Partes Que No Son Tan Buenas",
+    "link": "https://www.delotroladometal.com.ar/2026/11/25/segundas-partes-que-no-son-tan-buenas/",
+    "fecha": "25/11/2026 10:35",
+    "contenido": "(2025 &#8211; Retroactive Records) Cuantas veces hemos escuchado esa máxima que dice que las segundas...\nThe post Rev Seven: Heavy Laden Volume II | Segundas Partes Que No Son Tan Buenas first appeared on Del Otro Lado Metal.",
+    "imagen": null
   },
   {
     "blog": "56K.ES",
@@ -592,6 +648,22 @@
     "imagen": null
   },
   {
+    "blog": "alt43",
+    "titulo": "Android sin Google: aplicaciones y servicios por orden de prioridad",
+    "link": "https://alt43.es/android-sin-google-aplicaciones-y-servicios-por-orden-de-prioridad/",
+    "fecha": "24/11/2026 11:44",
+    "contenido": "En Android de serie, la misma cuenta de Google suele reunir correo, ubicación, fotos, contactos, contraseñas y pagos. Desde el 30 de septiembre de 2026, la verificación obligatoria de desarrolladores ya se aplica en cuatro países, y su extensión global está prevista para 2027. Reducir esa dependenci",
+    "imagen": null
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Anuncian Nuevo Álbum Para Abril 2027 | Wolves At The Gate Se Adelanta",
+    "link": "https://www.delotroladometal.com.ar/2026/11/24/wolves-at-the-gate-se-adelanta/",
+    "fecha": "24/11/2026 10:35",
+    "contenido": "Puede ser un poco apresurado teniendo en cuenta que faltan mas o menos 4 meses...\nThe post Anuncian Nuevo Álbum Para Abril 2027 | Wolves At The Gate Se Adelanta first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
     "blog": "AsturGeek V3",
     "titulo": "Transparencia en Gnome Terminal (Ptixis)",
     "link": "https://asturgeek.eu/2026/11/24/transparencia-en-gnome-terminal-ptixis/",
@@ -613,6 +685,14 @@
     "link": "https://blog.jagedn.dev/blog/2026/java-dop-2.html",
     "fecha": "24/11/2026 00:00",
     "contenido": "Data Oriented Programming (DOP) con Java 21-27",
+    "imagen": null
+  },
+  {
+    "blog": "Carlos Draper Giggs",
+    "titulo": "El Milán de los Spritz y los Risottos",
+    "link": "https://drapergiggs.com/2026/11/23/el-milan-de-los-spritz-y-los-risottos/",
+    "fecha": "23/11/2026 22:05",
+    "contenido": "Una de las cosas preciosas y amenazantes que me dieron vivir año y algo en un coliving con más de veinte personas son los amigos que hice en el camino. Entre ellos están Pablo y Dani, con los que desde el principio encontré una relación familiar y extrañamente homoerótica que nos sigue acompañando. ",
     "imagen": null
   },
   {
@@ -680,6 +760,22 @@
     "imagen": null
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "White Hotel Se Une A JONO Music | Una Buena Excusa Para Rockear",
+    "link": "https://www.delotroladometal.com.ar/2026/11/23/una-buena-excusa-para-rockear/",
+    "fecha": "23/11/2026 09:40",
+    "contenido": "Cuando uno piensa en un hotel blanco enseguida se vienen imágenes a la mente que...\nThe post White Hotel Se Une A JONO Music | Una Buena Excusa Para Rockear first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
+    "blog": "brucknerite",
+    "titulo": "Donde ningún tren ha llegado antes",
+    "link": "https://brucknerite.net/2026/11/donde-ningun-tren-ha-llegado-antes.html",
+    "fecha": "23/11/2026 09:00",
+    "contenido": "La sonda Voyager 1 ya está a más de un día-luz de la Tierra, y lleva consigo un pasajero inesperado: la imagen de un tren.",
+    "imagen": null
+  },
+  {
     "blog": "_ voidNull",
     "titulo": "Instalación de HestiaCP en Ubuntu 26.04",
     "link": "https://voidnull.es/instalacion-de-hestiacp-en-ubuntu-26-04/",
@@ -702,37 +798,5 @@
     "fecha": "23/11/2026 06:00",
     "contenido": "Guía práctica para usar Snapper y grub-btrfs en Fedora y arrancar snapshots desde GRUB como método de recuperación del sistema.",
     "imagen": "https://elblogdelazaro.org/media/2026/11/arrancar-snapshots-btrfs-fedora-grub-btrfs.webp"
-  },
-  {
-    "blog": "JavierSam",
-    "titulo": "¡Salió Blender 5.3!",
-    "link": "https://javiersam.uy/2026/11/salio-blender-5-3.html",
-    "fecha": "23/11/2026 03:00",
-    "contenido": "El martes 10 de noviembre, tal y como estaba previsto, se produjo el lanzamiento de Blender 5.3. Este es el habitual video de presentación del lanzamiento a cargo de Jonathan Lampel (con la colaboración de Wayne Dixon para la parte de Animación y Rigging): Las novedades más destacadas Y el gran Chri",
-    "imagen": null
-  },
-  {
-    "blog": "La Madre Que Parió Al Pato Negro",
-    "titulo": "603. La galería del eco",
-    "link": "https://lamadredelpatonegro.blogspot.com/2026/11/603-la-galeria-del-eco.html",
-    "fecha": "22/11/2026 23:00",
-    "contenido": "&nbsp; &nbsp; Supongo que el que más y el que menos habrá oído o leído alguna vez que el sonido no se transmite igual en la superficie que en las profundidades de la tierra. Y es verdad. Esto que te cuento ahora sucedió un domingo de hace unos años, cuando me tocaba trabajar de noche. Fue durante la",
-    "imagen": "https://img.youtube.com/vi/C7u5dc10Suc/default.jpg"
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "República Bananera de España: una semana",
-    "link": "https://mareosdeungeek.es/republica-bananera-de-espana-una-semana/",
-    "fecha": "22/11/2026 22:32",
-    "contenido": "Han pasado rápido los días desde el anuncio de la convocatoria de elecciones, el último mes antes de ellas e incluso desde que se inició la campaña electoral. Marcada esta última por los debates y entrevistas televisivas y en redes de los candidatos. Después de la última legislatura son unas eleccio",
-    "imagen": null
-  },
-  {
-    "blog": "Erica Fustero",
-    "titulo": "Cuina de barri",
-    "link": "https://www.ericafustero.com/2026-11-cuina-de-barri",
-    "fecha": "22/11/2026 22:08",
-    "contenido": "Hace unos días leí un post sobre un nuevo restaurante. El local tiene apariencia de bar de toda la vida, con su barra de metal, sus baldosas y el menú escrito en una pizarra. Muy bonito. Hacen cuina de barri y en la carta abundan los platos tradicionales catalanes. En algunas elaboraciones, sustituy",
-    "imagen": null
   }
 ]
