@@ -7,7 +7,7 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 <link>https://blogblog.es</link>
 <description>Últimas publicaciones del directorio</description>
 <language>es-es</language>
-<lastBuildDate>Mon, 30 Nov 2026 04:59:59 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 17:43:13 GMT</lastBuildDate>
 <atom:link href="https://blogblog.es/rss.xml" rel="self" type="application/rss+xml"/>
 
 <image>
@@ -18,6 +18,38 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 
 
 <item>
+<title>Creando mis nodos meshtastic con los Heltec Lora V4</title>
+<link>https://tecnico-ligero.mooo.com/posts/2026/creando-mis-nodos-meshtastic-con-los-heltec-lora-v4.html</link>
+<guid isPermaLink="true">https://tecnico-ligero.mooo.com/posts/2026/creando-mis-nodos-meshtastic-con-los-heltec-lora-v4.html</guid>
+<pubDate>Mon, 30 Nov 2026 00:54:00 GMT</pubDate>
+<category>Memorias de un Técnico Ligero</category>
+<description><![CDATA[Cambié las pruebas de los sensores de temperatura, agua y luz en mi Heltec Lora V4 por la instalación de Meshtastic. Soy neófito en el tema, pero aproveché la caja estanca que tenía de mi ex Atari Punk para mandarle las 2 18650 y un panel solas de 10W (5v …<br><br><strong>Fuente:</strong> Memorias de un Técnico Ligero]]></description>
+</item>
+<item>
+<title>Ideas de futuros posts</title>
+<link>https://arkirus.com/blog/ideas-de-futuros-posts/</link>
+<guid isPermaLink="true">https://arkirus.com/blog/ideas-de-futuros-posts/</guid>
+<pubDate>Mon, 30 Nov 2026 00:17:00 GMT</pubDate>
+<category>Arkirus</category>
+<description><![CDATA[Aquí les presento nuevos escritos que se vendrán este mes.<br><br><strong>Fuente:</strong> Arkirus]]></description>
+</item>
+<item>
+<title>606. Comicios</title>
+<link>https://lamadredelpatonegro.blogspot.com/2026/11/606-no-pongas-esa-cara.html</link>
+<guid isPermaLink="true">https://lamadredelpatonegro.blogspot.com/2026/11/606-no-pongas-esa-cara.html</guid>
+<pubDate>Sun, 29 Nov 2026 23:55:00 GMT</pubDate>
+<category>La Madre Que Parió Al Pato Negro</category>
+<description><![CDATA[&amp;nbsp; &amp;nbsp; Venga, demócrata, no pongas esa cara. La participación ha sido altísima, sí. Pero ¿es que no sabías leer entre líneas? ¿No habías advertido las señales? ¿No te habías fijado en cómo actuaba la gente de tu alrededor? ¿No los habías escuchado en los bares, en las colas del metro y del su<br><br><strong>Fuente:</strong> La Madre Que Parió Al Pato Negro]]></description>
+</item>
+<item>
+<title>Fauna Primavera 2026: New Order</title>
+<link>https://altgr.xyz/2026/11/29/fauna-primavera-2026-new-order/</link>
+<guid isPermaLink="true">https://altgr.xyz/2026/11/29/fauna-primavera-2026-new-order/</guid>
+<pubDate>Sun, 29 Nov 2026 19:47:00 GMT</pubDate>
+<category>Eterno aprendiz</category>
+<description><![CDATA[Ya caída la noche llegó el turno de los cabeza de cartel, New Order, para dar término a la edición 2026 de Fauna Primavera. Una banda que puede hacer bailar de manera frenética en sus canciones con pegajosas bases electrónicas o llevar a un estado de la más desgarradora crisis existencial con su lad<br><br><strong>Fuente:</strong> Eterno aprendiz]]></description>
+</item>
+<item>
 <title>Fauna Primavera 2026: Underworld</title>
 <link>https://altgr.xyz/2026/11/29/fauna-primavera-2026-underworld/</link>
 <guid isPermaLink="true">https://altgr.xyz/2026/11/29/fauna-primavera-2026-underworld/</guid>
@@ -26,7 +58,7 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 <description><![CDATA[Una dosis de electrónica en Fauna Primavera con Underworld. No es un secreto que está lejos de ser mi género musical favorito y que apenas conozco la música de este dúo británico. Por eso solo estuve media hora entre en público y después me fui a asegurar un lugar para el show de cierre. Desde ahí s<br><br><strong>Fuente:</strong> Eterno aprendiz]]></description>
 </item>
 <item>
-<title>C&amp;oacute;mo conectar bancos con SAP HANA sin SWIFT ni EDITRAN</title>
+<title>Cómo conectar bancos con SAP HANA sin SWIFT ni EDITRAN</title>
 <link>https://blog.davidlozanolucas.com/?id=160</link>
 <guid isPermaLink="true">https://blog.davidlozanolucas.com/?id=160</guid>
 <pubDate>Sun, 29 Nov 2026 17:52:00 GMT</pubDate>
@@ -64,6 +96,14 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 <pubDate>Sun, 29 Nov 2026 15:49:00 GMT</pubDate>
 <category>labaudric</category>
 <description><![CDATA[Otro mes, otra entrada. (¡Ya no se como abrir estos artículos! Creo que se va a quedar así ad eternum) Este mes no he aportado nada al (backend) de la web. Solo un pequeño fix del contador visitas del lado de la cápsula gemini. Como dije el mes anterior: me voy a relajar en actualizar la página un<br><br><strong>Fuente:</strong> labaudric]]></description>
+</item>
+<item>
+<title>Hay que seguir chambeando.</title>
+<link>https://diegoaep.codeberg.page/blog/hay-que-seguir-chambeando/</link>
+<guid isPermaLink="true">https://diegoaep.codeberg.page/blog/hay-que-seguir-chambeando/</guid>
+<pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
+<category>Diego&apos;s Island</category>
+<description><![CDATA[Ahora, estoy en proceso de conseguir más trabajo, con la intención de no morirme de hambre.<br><br><strong>Fuente:</strong> Diego&apos;s Island]]></description>
 </item>
 <item>
 <title>Nicolas Cage se derrite al sol en The Surfer, un thriller playero que roza la locura</title>
@@ -138,6 +178,14 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 <description><![CDATA[Por este fin de semana únicamente, está disponible en YouTube The Transformers: The Movie&amp;#160;junto al corto Optimus Prime: Awakening. Esto le sigue al re-lanzamiento de la película en setiembre, que fui a ver al cine y comenté por acá. Festejando sus 40 años, recaudó más de 6 millones de dólares e<br><br><strong>Fuente:</strong> Picando Código]]></description>
 </item>
 <item>
+<title>Vota</title>
+<link>https://brucknerite.net/2026/11/vota.html</link>
+<guid isPermaLink="true">https://brucknerite.net/2026/11/vota.html</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 GMT</pubDate>
+<category>brucknerite</category>
+<description><![CDATA[Solo me pasaba por aquí para mostraros unos bellos ejemplos de agit-prop ultrademócrata. Y recuerda, si lo que ves aquí te enfada, nadie te obligó a venir. ¡El derecho a no ser ofendido no existe, al contrario que el derecho a una vivienda digna!<br><br><strong>Fuente:</strong> brucknerite]]></description>
+</item>
+<item>
 <title>Lecturas Recomendadas #12</title>
 <link>https://matizeta.com/2026/11/27/lecturas-recomendadas-12/</link>
 <guid isPermaLink="true">https://matizeta.com/2026/11/27/lecturas-recomendadas-12/</guid>
@@ -168,54 +216,6 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 <pubDate>Fri, 27 Nov 2026 14:00:00 GMT</pubDate>
 <category>Interlan</category>
 <description><![CDATA[Efectivamente fui exagerado. Aunque he mejorado mucho la seguridad ahora gracias a la IA empieza a colar mensajes que akismet no logra interceptar. Este Post pertenece a la categoría SEGURIDAD Puedes encontrar todos los artículos en orden cronológico en la etiqueta Salon de la fama del spam &amp;#160; E<br><br><strong>Fuente:</strong> Interlan]]></description>
-</item>
-<item>
-<title>Links de Viernes - #969</title>
-<link>https://www.fabio.com.ar/10088-links-de-viernes---969</link>
-<guid isPermaLink="true">https://www.fabio.com.ar/10088-links-de-viernes---969</guid>
-<pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-<category>Fabio.com.ar</category>
-<description><![CDATA[Ha vuelto el calor, pero tenemos links Hace calor y eso no me pone feliz, pero debo admitir que a partir de cierta temperatura las gram&amp;iacute;neas dejan de polinizar y mi alergia se reduce notablemente &amp;iquest;Me quejo del calor? Un poco, mas no se imaginan el alivio que me provoca. Es parcial<br><br><strong>Fuente:</strong> Fabio.com.ar]]></description>
-</item>
-<item>
-<title>Análisis de Hope in the City</title>
-<link>https://cozykis.kisworld.es/analisis-de-hope-in-the-city/</link>
-<guid isPermaLink="true">https://cozykis.kisworld.es/analisis-de-hope-in-the-city/</guid>
-<pubDate>Fri, 27 Nov 2026 11:58:00 GMT</pubDate>
-<category>CozyKis</category>
-<description><![CDATA[Lo que empieza como una sencilla investigación de una adolescente nos llevará a descubrir la oscura realidad de nuestro país. La entrada Análisis de Hope in the City se publicó primero en CozyKis.<br><br><strong>Fuente:</strong> CozyKis]]></description>
-</item>
-<item>
-<title>Children of Strife - Adrian Tchaikovsky</title>
-<link>https://nachof.blog/posts/2026/children-of-strife/</link>
-<guid isPermaLink="true">https://nachof.blog/posts/2026/children-of-strife/</guid>
-<pubDate>Fri, 27 Nov 2026 11:44:00 GMT</pubDate>
-<category>Un blog</category>
-<description><![CDATA[★ ★ ★ ★ ★ Children of Strife es el cuarto libro de la serie Children of Time, después de Children of Time, Children of Ruin, y Children of Memory. En Children of Time, la historia sigue a un grupo de humanos escapando de una Tierra post-apocalíptica, que llegan a un mundo terrafor<br><br><strong>Fuente:</strong> Un blog]]></description>
-</item>
-<item>
-<title>Mi perra vida | Temporada 2026, episodio 48.</title>
-<link>https://miperravida.anacronico.rocks/mi-perra-vida-temporada-2026-episodio-48/</link>
-<guid isPermaLink="true">https://miperravida.anacronico.rocks/mi-perra-vida-temporada-2026-episodio-48/</guid>
-<pubDate>Fri, 27 Nov 2026 10:53:00 GMT</pubDate>
-<category>Mi perra vida</category>
-<description><![CDATA[Doctor Nómada (vigésimo cuarta parte) Leer la vigésimo tercera parte Los mensajes además de informar cómo se sucedían las cosas con Luzma en el hospital; que al parecer todo iba bien; los estudios de sangre aunque lentamente, mostraban una recuperación y salvo algo de inapetencia, que tampoco sorpre<br><br><strong>Fuente:</strong> Mi perra vida]]></description>
-</item>
-<item>
-<title>Instalación de Deepin 25.3.0 #ViernesDeDistros</title>
-<link>https://voidnull.es/instalacion-de-deepin-25/</link>
-<guid isPermaLink="true">https://voidnull.es/instalacion-de-deepin-25/</guid>
-<pubDate>Fri, 27 Nov 2026 08:10:00 GMT</pubDate>
-<category>_ voidNull</category>
-<description><![CDATA[Hoy, nos enfocaremos en la instalación de Deepin 25.3.0, una de las distribuciones más famosas en China.<br><br><strong>Fuente:</strong> _ voidNull]]></description>
-</item>
-<item>
-<title>101 – Khodell</title>
-<link>https://empiezaen2023.wordpress.com/2026/11/27/101-khodell/</link>
-<guid isPermaLink="true">https://empiezaen2023.wordpress.com/2026/11/27/101-khodell/</guid>
-<pubDate>Fri, 27 Nov 2026 05:44:00 GMT</pubDate>
-<category>DESDE UN BALCÓN DE MADRID</category>
-<description><![CDATA[¿Quién fue Khodell? Khodell nació como presencia en internet a principios de los 2000, en ese internet primigenio que comenzaba a ser dominado por chats, foros y blogs personales. Khodell nacio participando en foros de la época, como los de Meristation y, el todavía superviviente, El otro lado. Sien<br><br><strong>Fuente:</strong> DESDE UN BALCÓN DE MADRID]]></description>
 </item>
 
 </channel>
