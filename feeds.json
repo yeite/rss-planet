@@ -344,6 +344,14 @@
     "imagen": "https://mataroa.blog/images/4a95b905.png"
   },
   {
+    "blog": "Chancli.dev",
+    "titulo": "Este post se ha auto desplegado",
+    "link": "https://chancli.dev/blog/post-autodesplegado.html",
+    "fecha": "03/12/2026 00:00",
+    "contenido": "Si estáis viendo este post, es que por fin he dado con el sistema semi automático que andaba buscando para que la creación de nuevos posts tuviera la menos fricción posible... Que sin lugar a dudas era lo que más me frenaba a la hora de publicar.\nSi funciona, el siguiente post será para explicar com",
+    "imagen": null
+  },
+  {
     "blog": "Rodriac Copen",
     "titulo": "Diario de Rodriac: \"Amante Tóxica\"",
     "link": "https://rodriaccopen.blogspot.com/2026/12/diario-de-rodriac-amante-toxica.html",
@@ -469,7 +477,7 @@
     "link": "https://labaudric.net/videos/gta/7007",
     "fecha": "01/12/2026 18:45",
     "contenido": "",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7007/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261205%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261205T194353Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=1e1222e02b5ebf5b4b76b946aa8231a13d69e4521a27cb0fab3218d9f33b2041"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7007/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261206%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261206T050800Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=480a73a0377c8262db76c2e9264e9bca9a4da5b2ac27868994a56c51fe651a46"
   },
   {
     "blog": "Victorhck in the free world",
@@ -577,8 +585,8 @@
   },
   {
     "blog": "pedrolr blog",
-    "titulo": "Lecturas de en octubre de 2026",
-    "link": "https://pedrolr.es/blog/lecturas-de-en-octubre-de-2026-2/",
+    "titulo": "Lecturas de noviembre de 2026",
+    "link": "https://pedrolr.es/blog/lecturas-de-noviembre-de-2026/",
     "fecha": "01/12/2026 08:14",
     "contenido": "Este mes tengo la sensación de haber leído menos. A mitad de mes me atranqué con un libro. Leí casi un tercio del mismo y paré: no me estaba enterando de nada. Luego leí alguna crítica y reseña y vi que le pasaba a más gente; que se trataba de una historia de historias con [&#8230;]",
     "imagen": null
@@ -830,13 +838,5 @@
     "fecha": "29/11/2026 08:00",
     "contenido": "Una llamada del banco sobre una hipoteca inversa revive los recuerdos del quiosco de la Gila y los coches antiguos de Nacoral. Humor y nostalgia a duro diario.\nLa entrada La hipoteca Gila se publicó primero en Pepógrafo.",
     "imagen": "https://i0.wp.com/pepografo.com/wp-content/uploads/2026/11/La-hipoteca-Gila-%E2%80%94-portada-optimizada.webp?fit=1536%2C1024&ssl=1"
-  },
-  {
-    "blog": "Terminal Noir — Blog de Nico Fernandez",
-    "titulo": "No todo lo que se ofrece merece aceptarse",
-    "link": "https://www.nicofernandez.es/blog/no-todo-lo-que-se-ofrece-merece-aceptarse/",
-    "fecha": "29/11/2026 00:00",
-    "contenido": "Una reflexión personal al tener la noticia de que me quieren dar mas cargo del que tengo pero, a veces la tranquiliadad es mas importante.",
-    "imagen": null
   }
 ]
