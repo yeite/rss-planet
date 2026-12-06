@@ -1,10 +1,98 @@
 [
   {
+    "blog": "JDRM",
+    "titulo": "Recuerdos del cine",
+    "link": "https://jdrm.info/recuerdos-del-cine.html",
+    "fecha": "06/12/2026 19:00",
+    "contenido": "Un poco de recuerdos a cuenta de un programa de la radio",
+    "imagen": null
+  },
+  {
+    "blog": "JDRM",
+    "titulo": "Recuerdos del cine",
+    "link": "https://jdrm.info/recuerdos-del-cine.html",
+    "fecha": "06/12/2026 19:00",
+    "contenido": "Un poco de recuerdos a cuenta de un programa de la radio",
+    "imagen": null
+  },
+  {
+    "blog": "56K.ES",
+    "titulo": "La llamada de los Gnomos y otras canciones infantiles – Vinilo de 1987",
+    "link": "https://56k.es/fanta/la-llamada-de-los-gnomos-y-otras-canciones-infantiles-vinilo-de-1987/",
+    "fecha": "06/12/2026 17:57",
+    "contenido": "Nombre del Vinilo: La llamada de los Gnomos y otras canciones infantiles. 1987 &#8211; Dial Discos. Fabricado en España. Doblon 50.1976 Descargar el disco en Flac, Wav, Ogg y Mp3 aquí: fanta.56k.es/music/La_llamada_de_los_gnomos_y_otras_canciones_infantiles-1987.tar.gz Cara A Samalele Samala &#8211;",
+    "imagen": null
+  },
+  {
+    "blog": "iforest",
+    "titulo": "nuevas páginas",
+    "link": "https://iforest.bearblog.dev/nuevas-paginas/",
+    "fecha": "06/12/2026 15:48",
+    "contenido": "Habibi Funk 019: Oghneya de Ferkat Al Ard\n\nnuevas páginas\nThe Media Journal\nCommonplace of Words\n",
+    "imagen": null
+  },
+  {
+    "blog": "Manu Mateos",
+    "titulo": "En la piscina",
+    "link": "https://www.macram.es/libros/en-la-piscina/",
+    "fecha": "06/12/2026 12:29",
+    "contenido": "Últimamente ando buscando historias de costumbrismo, cotidianidad; contenido cozy en definitiva. Y este libro originalmente pensaba que era algo así. Poco me imaginaba que fuera a ser un relato de la decadencia de una madre visto desde los ojos de su hija, con un punto de vista a veces irónico, mord",
+    "imagen": null
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Glory Of Kings: Roots Of The Past | La Venganza De Los Ex",
+    "link": "https://www.delotroladometal.com.ar/2026/12/06/la-venganza-de-los-ex/",
+    "fecha": "06/12/2026 11:28",
+    "contenido": "(2026 &#8211; No Dust Records) Lo de venganza quizá sea excesivo como definición. Algo más...\nThe post Glory Of Kings: Roots Of The Past | La Venganza De Los Ex first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
+    "blog": "Manu Mateos",
+    "titulo": "Adobe Digital Editions en macOS",
+    "link": "https://www.macram.es/posts/2026/12/adobe-digital-editions/",
+    "fecha": "06/12/2026 11:09",
+    "contenido": "He abierto Adobe Digital Editions para poder pasar un libro electrónico de eBiblio a mi lector Kobo. Con su DRM, su camisita y su canesú. Y me ha recibido la notificación de que la aplicación no va a arrancar en la próxima versión de macOS. La razón es que es una aplicación que funciona usando Roset",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Temario TAI directo al grano",
+    "link": "https://mareosdeungeek.es/temario-tai-directo-al-grano/",
+    "fecha": "06/12/2026 09:00",
+    "contenido": "Hoy empieza la publicación en Mareos de un geek de algo en lo que llevo trabajando durante el mes de noviembre: un temario completo de la oposición de Técnicos Auxiliares de Informática de la Administración del Estado (más conocido como TAI) Ya conté el invierno pasado que volví de mi visita navideñ",
+    "imagen": null
+  },
+  {
+    "blog": "Pepógrafo",
+    "titulo": "Mahler, el Goico y la música a hostias",
+    "link": "https://pepografo.com/la-octava-de-mahler/",
+    "fecha": "06/12/2026 08:00",
+    "contenido": "Una escolanía, la Octava de Mahler, el padre Goicoechea y sus métodos expeditivos. Recuerdos del estreno de 1970 en Granada, entre música y humor.\nLa entrada Mahler, el Goico y la música a hostias se publicó primero en Pepógrafo.",
+    "imagen": "https://i0.wp.com/pepografo.com/wp-content/uploads/2026/11/mahler-goico-musica-a-hostias-portada.png?fit=1536%2C1024&ssl=1"
+  },
+  {
+    "blog": "pedrolr blog",
+    "titulo": "Recortando vídeos con FFmpeg en apenas unos segundos",
+    "link": "https://pedrolr.es/blog/recortando-videos-con-ffmpeg-en-apenas-unos-segundos/",
+    "fecha": "06/12/2026 04:57",
+    "contenido": "Como soy profe de una asignatura en un máster virtual, grabo las sesiones y algunas semanas tengo que cortar el vídeo en 2 o 3 partes porque trato temas diferentes. Alguna vez lo he hecho con Kdenlive y otras no lo hago y comparto el minuto del vídeo donde va cada tema. Con lo de [&#8230;]",
+    "imagen": null
+  },
+  {
+    "blog": "Chancli.dev",
+    "titulo": "Chancli.dev cumple 1 año!",
+    "link": "https://chancli.dev/blog/primer-aniversario-de-chanclidev.html",
+    "fecha": "06/12/2026 00:00",
+    "contenido": "Justo hoy, 6 de Diciembre se cumple 1 año del primer post que hice en el blog.\nDurante este año lo que más quebraderos de cabeza me ha dado ha sido como encontrar el flujo para ser constante en la publicación de posts.\nChancli.dev es un sitio semi estático, tiene un servicio de Express que lo manten",
+    "imagen": null
+  },
+  {
     "blog": "Eterno aprendiz",
     "titulo": "Canción del Elegido y los 80 años de Silvio",
     "link": "https://altgr.xyz/2026/12/05/cancion-del-elegido-y-los-80-anos-de-silvio/",
     "fecha": "05/12/2026 19:15",
-    "contenido": "El domingo recién pasado Silvio Rodríguez cumplió 80 años de vida. El más reconocido de los trovadores cubanos y un artista al que vengo escuchando desde la adolescencia. Voy a aprovechar la ocasión como excusa para compartir y comentar la que para mí es una de sus más hermosas creaciones. Lo más te",
+    "contenido": "El domingo recién pasado, 29 de noviembre, Silvio Rodríguez cumplió 80 años de vida. El más reconocido de los trovadores cubanos y un artista al que vengo escuchando desde la adolescencia. Voy a aprovechar la ocasión como excusa para compartir y comentar la que para mí es una de sus más hermosas cre",
     "imagen": null
   },
   {
@@ -30,6 +118,14 @@
     "fecha": "05/12/2026 17:30",
     "contenido": "Tumbleweed es una distribución de GNU/Linux \"Rolling Release\" o de actualización contínua. Aquí puedes estar al tanto de las últimas novedades.",
     "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
+  },
+  {
+    "blog": "Manu Mateos",
+    "titulo": "Ahora",
+    "link": "https://www.macram.es/now/",
+    "fecha": "05/12/2026 11:14",
+    "contenido": "Última actualización: 5 de de diciembre de 2026.\nEstoy desarrollando apps multiplataforma para distintos clientes, usando Kotlin Multiplatform y, sí, agentes. Es 2026 y veo complicado evitar eso sin cambiar de carrera.\nSigo formando parte de una asociación de música tradicional, investigando, prepar",
+    "imagen": null
   },
   {
     "blog": "Del Otro Lado Metal",
@@ -477,7 +573,7 @@
     "link": "https://labaudric.net/videos/gta/7007",
     "fecha": "01/12/2026 18:45",
     "contenido": "",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7007/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261206%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261206T050800Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=480a73a0377c8262db76c2e9264e9bca9a4da5b2ac27868994a56c51fe651a46"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7007/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261206%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261206T194410Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=4cb2dd5b30f5033c30e610ca8723cddee22a11f1fc9e27fa90694370e511835b"
   },
   {
     "blog": "Victorhck in the free world",
@@ -742,101 +838,5 @@
     "fecha": "29/11/2026 19:47",
     "contenido": "Ya caída la noche llegó el turno de los cabeza de cartel, New Order, para dar término a la edición 2026 de Fauna Primavera. Una banda que puede hacer bailar de manera frenética en sus canciones con pegajosas bases electrónicas o llevar a un estado de la más desgarradora crisis existencial con su lad",
     "imagen": null
-  },
-  {
-    "blog": "Eterno aprendiz",
-    "titulo": "Fauna Primavera 2026: Underworld",
-    "link": "https://altgr.xyz/2026/11/29/fauna-primavera-2026-underworld/",
-    "fecha": "29/11/2026 19:15",
-    "contenido": "Una dosis de electrónica en Fauna Primavera con Underworld. No es un secreto que está lejos de ser mi género musical favorito y que apenas conozco la música de este dúo británico. Por eso solo estuve media hora entre en público y después me fui a asegurar un lugar para el show de cierre. Desde ahí s",
-    "imagen": null
-  },
-  {
-    "blog": "blog.davidlozanolucas.com",
-    "titulo": "Cómo conectar bancos con SAP HANA sin SWIFT ni EDITRAN",
-    "link": "https://blog.davidlozanolucas.com/?id=160",
-    "fecha": "29/11/2026 17:52",
-    "contenido": "Cuando una empresa en Espa&ntilde;a implanta SAP HANA o cualquier ERP corporativo, tarde o temprano aparece la misma pregunta en el departamento financiero: c&oacute;mo conectar bancos con SAP HANA sin asumir meses de proyecto ni costes desproporcionados. Durante a&ntilde;os, las respuestas han sido",
-    "imagen": null
-  },
-  {
-    "blog": "Eterno aprendiz",
-    "titulo": "Fauna Primavera 2026: Johnny Marr",
-    "link": "https://altgr.xyz/2026/11/29/fauna-primavera-2026-johnny-marr/",
-    "fecha": "29/11/2026 16:33",
-    "contenido": "Johnny Marr, el ex compañero de Morrissey en The Smiths estuvo presente la tarde de sábado en el Parque Ciudad Empresarial. Fue uno los &#8220;platos fuertes&#8221; de esta jornada en Fauna Primavera 2026. ¡No podía ser de otra manera! Qué nivel de músico. Talentoso, experimentado y con un manejo ex",
-    "imagen": null
-  },
-  {
-    "blog": "Eterno aprendiz",
-    "titulo": "Fauna Primavera 2026: Tricky",
-    "link": "https://altgr.xyz/2026/11/29/fauna-primavera-2026-tricky/",
-    "fecha": "29/11/2026 16:30",
-    "contenido": "La tarde del sábado en Fauna Primavera continuó con el rapero británico Tricky. Recordando la mejor época del trip hop. (Festival Fauna Primavera 2026, Parque Ciudad Empresarial, Santiago, 28 de noviembre de 2026)",
-    "imagen": null
-  },
-  {
-    "blog": "Eterno aprendiz",
-    "titulo": "Fauna Primavera 2026: Of Monsters and Men",
-    "link": "https://altgr.xyz/2026/11/29/fauna-primavera-2026-of-monsters-and-men/",
-    "fecha": "29/11/2026 16:26",
-    "contenido": "Mi experiencia en Fauna Primavera este año comenzó con Of Monsters and Men, banda islandesa que resultó ser un gran descubrimiento, para mí. Antes de Fauna, no había escuchada nada de este grupo y solo escuché algunas canciones antes de verlos en vivo. Son un muy buen proyecto de rock indie al que v",
-    "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "Actividades Noviembre 2026",
-    "link": "https://labaudric.net/blog/noticias/actividades-noviembre-2026",
-    "fecha": "29/11/2026 15:49",
-    "contenido": "Otro mes, otra entrada.\n(¡Ya no se como abrir estos artículos! Creo que se va a quedar así ad eternum)\n\nEste mes no he aportado nada al (backend) de la web. Solo un pequeño fix del contador visitas del lado de la cápsula gemini. Como dije el mes anterior: me voy a relajar en actualizar la página un ",
-    "imagen": null
-  },
-  {
-    "blog": "Diego's Island",
-    "titulo": "Hay que seguir chambeando.",
-    "link": "https://diegoaep.codeberg.page/blog/hay-que-seguir-chambeando/",
-    "fecha": "29/11/2026 15:00",
-    "contenido": "Ahora, estoy en proceso de conseguir más trabajo, con la intención de no morirme de hambre.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "Nicolas Cage se derrite al sol en The Surfer, un thriller playero que roza la locura",
-    "link": "https://mareosdeungeek.es/the-surfer-nicolas-cage-thriller/",
-    "fecha": "29/11/2026 14:00",
-    "contenido": "The Surfer es un thriller psicológico australiano dirigido por Lorcan Finnegan que convierte una tarde de surf de Nicolas Cage con su hijo en una espiral de humillación, paranoia y violencia solar. Tengo que reconocer que desde que fui a ver Con Air en 1997 no me pierdo ninguna película de Nicolas C",
-    "imagen": null
-  },
-  {
-    "blog": "_ voidNull",
-    "titulo": "Ping #33: Actualizaciones, novedades y ranking de distros",
-    "link": "https://voidnull.es/ping-33/",
-    "fecha": "29/11/2026 11:02",
-    "contenido": "Aquí encontrarás las distribuciones más recientes, paquetes actualizados y el ranking de las distros más descargadas. 🚀",
-    "imagen": "https://voidnull.es/content/images/2025/02/ping-1.png"
-  },
-  {
-    "blog": "Victorhck in the free world",
-    "titulo": "¿Por qué seguir escribiendo?",
-    "link": "https://victorhckinthefreeworld.com/2026/11/29/por-que-seguir-escribiendo/",
-    "fecha": "29/11/2026 10:29",
-    "contenido": "Algo que no creo desde el año 1764,es que se pueda convencer a los adversarios con argumentos escritos.Si no he abandonado la pluma,es solamente para irritarlos,para dar fuerza y coraje a los que nos apruebany hacer saber a los otros que no nos han convencido» Georg Christoph Lichtenberg Este aforis",
-    "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
-  },
-  {
-    "blog": "La Frikoteca",
-    "titulo": "Viajecito por el norte de Cáceres (con comentarios roleros)",
-    "link": "http://frikoteca.blogspot.com/2026/11/viajecito-por-el-norte-de-caceres-con.html",
-    "fecha": "29/11/2026 09:58",
-    "contenido": "En una semana mi Santa Esposa cumple cincuenta años, una edad significativa. Yo los cumplí el año pasado, y le dije expresamente a mi mujer que no me montara una fiesta sorpresa, como la que estaba viendo organizar a muchos de mis amigos que también nacieron en el 75, porque no me apetecía demasiado",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAQd9SAp2LTNn7nsmxChRhEfk2lIJSHgkzn9EalE-eYC3yWukmPA22q-dG2RpTz5TEZpTroqymaYMqs4lANAIMkoy1p-YplvtW6MtNf99NaKyUQYW3hRhJV_PauanMaFyqh9WHj0FAblP8vGiWj_9AP98S2HAyEO9SteaEyeXVkIo9N01-r_Qn/s72-c/IMG_20261125_135958.jpg"
-  },
-  {
-    "blog": "Pepógrafo",
-    "titulo": "La hipoteca Gila",
-    "link": "https://pepografo.com/la-hipoteca-gila/",
-    "fecha": "29/11/2026 08:00",
-    "contenido": "Una llamada del banco sobre una hipoteca inversa revive los recuerdos del quiosco de la Gila y los coches antiguos de Nacoral. Humor y nostalgia a duro diario.\nLa entrada La hipoteca Gila se publicó primero en Pepógrafo.",
-    "imagen": "https://i0.wp.com/pepografo.com/wp-content/uploads/2026/11/La-hipoteca-Gila-%E2%80%94-portada-optimizada.webp?fit=1536%2C1024&ssl=1"
   }
 ]
