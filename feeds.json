@@ -1,5 +1,29 @@
 [
   {
+    "blog": "labaudric",
+    "titulo": "Breakdown (1996) - Takao Saito",
+    "link": "https://labaudric.net/blog/manga/breakdown",
+    "fecha": "12/12/2026 21:00",
+    "contenido": "\nIntroducción\nBreakdown, de Takao Saito, 4 tomos de 346 páginas, escritos en 1996. Aunque honestamente, parece que sea anterior a eso. La obra tiene un olor a... Vinilo, teles de primera generación, en fin, un aire a post segunda guerra mundial. Y no me refiero únicamente al mundo, sino al dibujo, l",
+    "imagen": "https://labaudric.net/img/breakdown/01.jpg"
+  },
+  {
+    "blog": "Sin nombre",
+    "titulo": "Palacio",
+    "link": "https://martinvukovic.com/posts/2026/12-06-palacio.html",
+    "fecha": "06/12/2026 22:58",
+    "contenido": "El camino hacia el descanso.",
+    "imagen": null
+  },
+  {
+    "blog": "gorkula.com",
+    "titulo": "Paseo entre la niebla de Chicago",
+    "link": "https://www.gorkula.com/paseo-niebla-chicago",
+    "fecha": "06/12/2026 21:32",
+    "contenido": "El sábado amaneció con mucha niebla envolviendo los edificios de la ciudad. Salí a despejar la cabeza y mi hija se quedó dormida en el carro. Por no despertarla seguí andando. El paseo duró varias horas y pude sacar unas cuantas fotos desde el Montrose Harbor.\n\n\n\nSaqué muchas fotos del downtown desd",
+    "imagen": "https://www.gorkula.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzI4LCJwdXIiOiJibG9iX2lkIn19--3acf86386c3be3850ab3678e26f5b7dce82f9b34/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwicmVzaXplX3RvX2xpbWl0IjpbODAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--92d8ba39e960d4d4499353f454d0ccb29fb6eb1c/IMG_5294.jpeg"
+  },
+  {
     "blog": "JDRM",
     "titulo": "Recuerdos del cine",
     "link": "https://jdrm.info/recuerdos-del-cine.html",
@@ -20,7 +44,7 @@
     "titulo": "La llamada de los Gnomos y otras canciones infantiles – Vinilo de 1987",
     "link": "https://56k.es/fanta/la-llamada-de-los-gnomos-y-otras-canciones-infantiles-vinilo-de-1987/",
     "fecha": "06/12/2026 17:57",
-    "contenido": "Nombre del Vinilo: La llamada de los Gnomos y otras canciones infantiles. 1987 &#8211; Dial Discos. Fabricado en España. Doblon 50.1976 Descargar el disco en Flac, Wav, Ogg y Mp3 aquí: fanta.56k.es/music/La_llamada_de_los_gnomos_y_otras_canciones_infantiles-1987.tar.gz Cara A Samalele Samala &#8211;",
+    "contenido": "Nombre del Vinilo: La llamada de los Gnomos y otras canciones infantiles. 1987 &#8211; Dial Discos. Fabricado en España. Doblon 50.1976 Descargar el disco en Flac, Wav, Ogg y Mp3 aquí: fanta.56k.es/music/La_llamada_de_los_gnomos_y_otras_canciones_infantiles-1987.tar.gz Cara A 🎶 Samalele Samala &#821",
     "imagen": null
   },
   {
@@ -573,7 +597,7 @@
     "link": "https://labaudric.net/videos/gta/7007",
     "fecha": "01/12/2026 18:45",
     "contenido": "",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7007/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261206%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261206T194410Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=4cb2dd5b30f5033c30e610ca8723cddee22a11f1fc9e27fa90694370e511835b"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7007/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261207%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261207T053252Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=6f8939bd3ed2a55861783ec224c244123f699f3d098a446afe684b203b6af16a"
   },
   {
     "blog": "Victorhck in the free world",
@@ -806,37 +830,5 @@
     "fecha": "30/11/2026 06:00",
     "contenido": "Aprende a instalar Zerobyte desde Community Applications en Unraid, configurar rutas, variables y comenzar a proteger tu homelab con copias de seguridad automatizadas basadas en Restic.",
     "imagen": "https://elblogdelazaro.org/media/2026/11/automatizando-copias-de-seguridad-con-zerobyte-en-unraid.webp"
-  },
-  {
-    "blog": "Memorias de un Técnico Ligero",
-    "titulo": "Creando mis nodos meshtastic con los Heltec Lora V4",
-    "link": "https://tecnico-ligero.mooo.com/posts/2026/creando-mis-nodos-meshtastic-con-los-heltec-lora-v4.html",
-    "fecha": "30/11/2026 00:54",
-    "contenido": "Cambié las pruebas de los sensores de temperatura, agua y luz en mi Heltec Lora V4 por la instalación de Meshtastic. Soy neófito en el tema, pero aproveché la caja estanca que tenía de mi ex Atari Punk para mandarle las 2 18650 y un panel solas de 10W (5v …",
-    "imagen": null
-  },
-  {
-    "blog": "Arkirus",
-    "titulo": "Ideas de futuros posts",
-    "link": "https://arkirus.com/blog/ideas-de-futuros-posts/",
-    "fecha": "30/11/2026 00:17",
-    "contenido": "Aquí les presento nuevos escritos que se vendrán este mes.",
-    "imagen": null
-  },
-  {
-    "blog": "La Madre Que Parió Al Pato Negro",
-    "titulo": "606. Comicios",
-    "link": "https://lamadredelpatonegro.blogspot.com/2026/11/606-no-pongas-esa-cara.html",
-    "fecha": "29/11/2026 23:55",
-    "contenido": "&nbsp; &nbsp; Venga, demócrata, no pongas esa cara. La participación ha sido altísima, sí. Pero ¿es que no sabías leer entre líneas? ¿No habías advertido las señales? ¿No te habías fijado en cómo actuaba la gente de tu alrededor? ¿No los habías escuchado en los bares, en las colas del metro y del su",
-    "imagen": "https://img.youtube.com/vi/f6_F6ra6FMg/default.jpg"
-  },
-  {
-    "blog": "Eterno aprendiz",
-    "titulo": "Fauna Primavera 2026: New Order",
-    "link": "https://altgr.xyz/2026/11/29/fauna-primavera-2026-new-order/",
-    "fecha": "29/11/2026 19:47",
-    "contenido": "Ya caída la noche llegó el turno de los cabeza de cartel, New Order, para dar término a la edición 2026 de Fauna Primavera. Una banda que puede hacer bailar de manera frenética en sus canciones con pegajosas bases electrónicas o llevar a un estado de la más desgarradora crisis existencial con su lad",
-    "imagen": null
   }
 ]
