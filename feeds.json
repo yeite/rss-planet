@@ -1,10 +1,82 @@
 [
   {
+    "blog": "La (l)ínea (d)oméstica",
+    "titulo": "Re[*]: Tiempos oscuros",
+    "link": "https://ld.srht.site/posts/re-tiempos-oscuros.txt",
+    "fecha": "09/12/2026 12:00",
+    "contenido": "No se trata de ganar o perder. La sombra del fascismo se veía en las encuestas. En cualquier caso, lo que más me duele es haber estado entre algodones progresistas acumulando una moderada dosis de esperanza electoral para darme de morros con una asombrosa mayoría con record de participación que no o",
+    "imagen": null
+  },
+  {
     "blog": "ENTRE DRAGONES Y PINGÜINOS",
     "titulo": "\"Human Commons\" como extensión de \"Creative Commons\"",
     "link": "https://angelesbroullon.gitlab.io/entredragonesypinguinos/2026/12/09/20261209-human-commons/",
     "fecha": "09/12/2026 09:00",
     "contenido": "Si Creative Commons no quiere posicionarse ante el contenido sintético, tendremos que crear nuestro propio parche",
+    "imagen": null
+  },
+  {
+    "blog": "matizeta",
+    "titulo": "Finalicé un proyecto pendiente antes de que terminara el año",
+    "link": "https://matizeta.com/2026/12/09/finalice-con-un-proyecto-pendiente-antes-de-que-terminara-el-ano/",
+    "fecha": "09/12/2026 08:11",
+    "contenido": "La entrada del blog Neosite me dio ganas de reflotar el proyecto que tenía pendiente que era el montar mi propio Google Fotos con Inmich. Para quien no haya oido hablar de este, Inmich es un clon de Google Fotos, de código abierto y gratuito para utilizar instalado en tu computadora (preferentemente",
+    "imagen": null
+  },
+  {
+    "blog": "pedrolr blog",
+    "titulo": "Enlaces que me he guardado en los últimos 15 días (2026-12-09)",
+    "link": "https://pedrolr.es/blog/enlaces-que-me-he-guardado-en-los-ultimos-15-dias-2026-12-09/",
+    "fecha": "09/12/2026 06:24",
+    "contenido": "Me estreno con este tipo de post en el blog, Mi idea es sobreescribir estos posts cada vez que saque uno, actualizando la fecha de publicación. Tengo 2 sistemas para guardarme enlaces: Zotero y una web con un json pero que ahora solo accedo yo con login. Tengo 5 categorías o temas: bibliotecas, FLOS",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Guía · Cómo está hecho este temario: primero las preguntas, después los apuntes",
+    "link": "https://mareosdeungeek.es/tai-guia-como-esta-hecho/",
+    "fecha": "09/12/2026 06:00",
+    "contenido": "Cómo se ha hecho este temario TAI: 871 preguntas oficiales clasificadas, frecuencias por tema, fuentes oficiales y qué ha hecho la IA y qué el autor.\nLa entrada Guía · Cómo está hecho este temario: primero las preguntas, después los apuntes se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Guía · Cómo sacarle el máximo partido a este temario",
+    "link": "https://mareosdeungeek.es/tai-guia-como-usar-el-temario/",
+    "fecha": "09/12/2026 06:00",
+    "contenido": "Cómo está montado el temario TAI y qué hacer con cada pieza: anatomía de un tema, marcas, niveles de lectura, anexo, repaso de última semana y recorridos por perfil.\nLa entrada Guía · Cómo sacarle el máximo partido a este temario se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Eterno aprendiz",
+    "titulo": "Feria Pulsar 2026: Diego Lorenzini",
+    "link": "https://altgr.xyz/2026/12/08/feria-pulsar-2026-diego-lorenzini/",
+    "fecha": "09/12/2026 02:32",
+    "contenido": "Un cantautor con gran sentido del humor y muy buenos invitados. Lo acompañaron para interpretar algunas canciones Chini.PNG, Rosario Alfonso y Simón Campusano (Niños del Cerro). Este concierto fue la pausa para escuchar y disfrutar en calma en un tarde que fue bien movida (Sí, a los cuarenta y tanto",
+    "imagen": null
+  },
+  {
+    "blog": "Eterno aprendiz",
+    "titulo": "Feria Pulsar 2026: Glup!",
+    "link": "https://altgr.xyz/2026/12/08/feria-pulsar-2026-glup/",
+    "fecha": "09/12/2026 02:21",
+    "contenido": "Para bailar, saltar y corear las pegajosas canciones que fueron hitazos radiales a principios de este siglo, la banda de Koko Stambuk, Glup! en la tarde de domingo en la Feria Pulsar 2026.",
+    "imagen": null
+  },
+  {
+    "blog": "Eterno aprendiz",
+    "titulo": "Feria Pulsar 2026: Fother Muckers",
+    "link": "https://altgr.xyz/2026/12/08/feria-pulsar-2026-fother-muckers/",
+    "fecha": "09/12/2026 01:58",
+    "contenido": "Fother Muckers, uno de los proyectos del talentoso Cristóbal Briceño, se presentaron en el escenario Banco Estado la tarde del domingo en la Feria Pulsar. Este año, la banda publicó un disco nuevo después de más de 15 años. Una breve presentación que terminó con Briceño saliendo del escenario para s",
+    "imagen": null
+  },
+  {
+    "blog": "Eterno aprendiz",
+    "titulo": "Feria Pulsar 2026: Hesse Kassel",
+    "link": "https://altgr.xyz/2026/12/08/feria-pulsar-2026-hesse-kassel/",
+    "fecha": "09/12/2026 01:44",
+    "contenido": "Hesse Kassel ya no es una sorpresa. Este año publicaron su segundo disco y sobre el escenario siguen demostrando por qué son una de las mejores bandas de la escena del indie rock chileno. Un gran cierto de la Feria Pulsar tenerlos dentro de la programación de este año.",
     "imagen": null
   },
   {
@@ -656,14 +728,6 @@
     "imagen": null
   },
   {
-    "blog": "Eterno aprendiz",
-    "titulo": "Don’t be evil, Google: Mantengamos Android abierto",
-    "link": "https://altgr.xyz/2026/12/03/dont-be-evil-google-mantengamos-android-abierto/",
-    "fecha": "03/12/2026 13:29",
-    "contenido": "TL;DR: Visita el enlace https://keepandroidopen.org e infórmate de los detalles por quiénes realmente saben y, si estás interesado, firma la petición en change.org. He sido usuario de Android desde mi primer smartphone propio. Me gusta porque es muy versátil y personalizable en comparación con iPhon",
-    "imagen": null
-  },
-  {
     "blog": "matizeta",
     "titulo": "Ideas para hacer una limpieza digital durante diciembre",
     "link": "https://matizeta.com/2026/12/03/ideas-para-hacer-una-limpieza-digital-durante-diciembre/",
@@ -829,46 +893,6 @@
     "link": "https://angelesbroullon.gitlab.io/entredragonesypinguinos/2026/12/02/20261202-la-criptografia-no-esta-rota-en-2026/",
     "fecha": "02/12/2026 09:00",
     "contenido": "Los ataques cuánticos son mas ineficientes que los no-cuánticos simplemente porque las máquinas requeridas no existen",
-    "imagen": null
-  },
-  {
-    "blog": "_ voidNull",
-    "titulo": "Protege tu privacidad y silencia la censura con Xeovo VPN",
-    "link": "https://voidnull.es/protege-tu-privacidad-y-silencia-la-censura-con-xeovo-vpn/",
-    "fecha": "02/12/2026 08:15",
-    "contenido": "Xeovo VPN es un proveedor de VPN con sede en Finlandia que apuesta por la privacidad, los protocolos abiertos y las herramientas para evitar la censura en Internet",
-    "imagen": "https://voidnull.es/content/images/2026/11/xeovo-1.png"
-  },
-  {
-    "blog": "PanicError",
-    "titulo": "Tiempos oscuros",
-    "link": "http://panicerror.org/blog/tiempos-oscuros.md.html",
-    "fecha": "02/12/2026 07:30",
-    "contenido": "\nEn tiempos oscuros, tengamos el coraje de estar solos, y la valentía de arriesgarnos a estar juntos. (Eduardo Galeano)\n\nLlegan tiempos oscuros. Si no piensas lo mismo, lo mejor es que dejes de leer y abandones la sala por la puerta de la derecha. \nComo decía, llegan tiempos oscuros. Intentas no cae",
-    "imagen": null
-  },
-  {
-    "blog": "quiroptero.blog",
-    "titulo": "nocturno.dev",
-    "link": "https://www.quiroptero.blog/2026/12/nocturno/",
-    "fecha": "02/12/2026 02:29",
-    "contenido": "Me hacía falta otro sitio web. Y lo hice.",
-    "imagen": null
-  },
-  {
-    "blog": "Si lo haces, hazlo bien!",
-    "titulo": "Tips sobre traefik",
-    "link": "https://vctrsnts.codeberg.page/posts/2026-12-02-mejoras-traefik/",
-    "fecha": "01/12/2026 23:00",
-    "contenido": "Este va a ser un artículo corto, porque únicamente explicaré un pequeño TIP sobre cómo gestionar los .log de Traefik, o lo que es lo mismo, lo que he hecho con ellos en mi VPS.\n◇ Introducción\nTodo está muy bien cuando tienes tu propio VPS con un proxy inverso, que en mi caso es Traefik, y todo funci",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "Hudson Hawk, el tema nuevo de Mareos de un geek",
-    "link": "https://mareosdeungeek.es/hudson-hawk-tema-wordpress/",
-    "fecha": "01/12/2026 22:55",
-    "contenido": "Durante el último mes he estado trabajando para poder completar uno de los proyectos que me planteé la pasada primavera: renovar la imagen y el tema de este espacio. Mareos de un geek hace un guiño nostálgico, a mis inicios en la red, el año que viene se cumplirán 30 años. Por aquellos años predomin",
     "imagen": null
   }
 ]
