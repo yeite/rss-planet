@@ -8,12 +8,132 @@
     "imagen": "https://labaudric.net/img/breakdown/01.jpg"
   },
   {
+    "blog": "Victorhck in the free world",
+    "titulo": "Marknote 1.7. Estrenando la nueva edición de bloques",
+    "link": "https://victorhckinthefreeworld.com/2026/12/11/marknote-1-7-estrenando-la-nueva-edicion-de-bloques/",
+    "fecha": "11/12/2026 16:53",
+    "contenido": "Marknote es una aplicación de la comunidad KDE para tomar notas rápidas en formato Markdown pudiéndolas organizar por cuadernos y siempre accesibles en texto plano fuera del propio Marknote",
+    "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
+  },
+  {
+    "blog": "_ voidNull",
+    "titulo": "Instalación de Castafiore con Docker",
+    "link": "https://voidnull.es/instalacion-de-castafiore-con-docker/",
+    "fecha": "11/12/2026 16:30",
+    "contenido": "Castafiore es otro cliente musical de código abierto que permite acceder a nuestra biblioteca de Navidrome utilizando la API Subsonic.",
+    "imagen": "https://voidnull.es/content/images/2022/01/docker.png"
+  },
+  {
+    "blog": "Interlan",
+    "titulo": "Pensamientos: Se los dejamos en bandeja de plata",
+    "link": "https://interlan.ec/blog/2026/12/11/pensamientos-se-lo-dejamos-en-bandeja-de-plata/",
+    "fecha": "11/12/2026 14:00",
+    "contenido": "Hace mucho que existen movimientos en contra de los grandes monopolios, pero en teoría vivimos en un mundo democrático con derecho a elegir. El problema es que elegimos desde la comodidad. El self-hosting es caro y exige conocimientos técnicos que funcionan como una barrera de entrada. Frente a esa ",
+    "imagen": null
+  },
+  {
+    "blog": "Victorhck in the free world",
+    "titulo": "#openSUSE Tumbleweed revisión de la semana 50 de 2026",
+    "link": "https://victorhckinthefreeworld.com/2026/12/11/opensuse-tumbleweed-revision-de-la-semana-50-de-2026/",
+    "fecha": "11/12/2026 13:57",
+    "contenido": "Tumbleweed es una distribución de GNU/Linux \"Rolling Release\" o de actualización contínua. Aquí puedes estar al tanto de las últimas novedades.",
+    "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
+  },
+  {
+    "blog": "eaplmx",
+    "titulo": "re: Pedir disculpas",
+    "link": "https://text.eapl.mx/2026-12-11-re-pedir-disculpas",
+    "fecha": "11/12/2026 12:54",
+    "contenido": "",
+    "imagen": null
+  },
+  {
+    "blog": "CozyKis",
+    "titulo": "Análisis de The Last Winter Knight",
+    "link": "https://cozykis.kisworld.es/analisis-de-the-last-winter-knight/",
+    "fecha": "11/12/2026 12:13",
+    "contenido": "Una historia oscura en la que no solo tendremos que descubrir quienes somos, también el pasado de nuestra familia\nLa entrada Análisis de The Last Winter Knight se publicó primero en CozyKis.",
+    "imagen": null
+  },
+  {
+    "blog": "Fabio.com.ar",
+    "titulo": "Links de Viernes - #971",
+    "link": "https://www.fabio.com.ar/10098-links-de-viernes---971",
+    "fecha": "11/12/2026 12:00",
+    "contenido": "     Los links te abren el mundo\n\nLlegamos al viernes! Semanita corta, pero no por eso sin links, nah, para nada, hay de todo para ver y leer este finde y, entre calor y calor, pueden darse un momento para ustedes y olvidarse de los problemas cotidianos, disfruten de los links!&nbsp;Y si te parecen ",
+    "imagen": "https://www.fabio.com.ar/images/reviews37/ldv971.jpg"
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Sacerdotes Y Una Huella Difícil De Borrar | Un Pensamiento Urbano",
+    "link": "https://www.delotroladometal.com.ar/2026/12/11/un-pensamiento-urbano/",
+    "fecha": "11/12/2026 10:35",
+    "contenido": "El primer recuerdo que llega a mi mente proviene del festival &#8220;Cristo Rock&#8221;, si mal...\nThe post Sacerdotes Y Una Huella Difícil De Borrar | Un Pensamiento Urbano first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
+    "blog": "Mi perra vida",
+    "titulo": "Mi perra vida | Temporada 2026, episodio 50.",
+    "link": "https://miperravida.anacronico.rocks/mi-perra-vida-temporada-2026-episodio-50/",
+    "fecha": "11/12/2026 10:21",
+    "contenido": "Doctor Nómada (vigésimo sexta parte)\nLeer la vigésimo quinta parte\nDoctor Nómada (vigésimo sexta)\nApenas nos comenzamos a mover, me acomodé entre mi asiento y el contiguo, recostarme parecía extraño, pero le dije al chofer que estaba muy cansado, él, tan sólo asintió. Saqué la frazada que me había d",
+    "imagen": "https://miperravida.anacronico.rocks/wp-content/uploads/2026/12/2026-10-08-23-22-55-198-768x1024-1.jpg"
+  },
+  {
+    "blog": "matizeta",
+    "titulo": "El problema de las redes (y porque nunca me sentí cómodo dentro de ellas)",
+    "link": "https://matizeta.com/2026/12/11/el-problema-de-las-redes-y-porque-nunca-me-senti-comodo-dentro-de-ellas/",
+    "fecha": "11/12/2026 08:50",
+    "contenido": "El post de Manuel Moreale sobre redes sociales privadas me dio a pensar sobre la exposición de las redes sociales y cuál es esa incomodidad que siento ante cierta exposición. Publicás un foto en una fiesta con tus amigos.. ¿realmente quieres que lo que subas lo vea un compañero de trabajo, un famili",
+    "imagen": null
+  },
+  {
+    "blog": "_ voidNull",
+    "titulo": "Instalación de Zabbix 8.x en Debian 13",
+    "link": "https://voidnull.es/instalacion-de-zabbix-8-x-en-debian-13/",
+    "fecha": "11/12/2026 08:10",
+    "contenido": "Zabbix es un software de monitoreo de infraestructura bajo licencia GPLv3, muy popular y con muchas funcionalidades desarrollado en PHP.",
+    "imagen": "https://voidnull.es/content/images/2022/01/zabbix.png"
+  },
+  {
+    "blog": "PanicError",
+    "titulo": "El blog cumple 5 años",
+    "link": "http://panicerror.org/blog/quinto-aniversario.md.html",
+    "fecha": "11/12/2026 07:30",
+    "contenido": "Este mes de diciembre se cumplen 5 años desde que abrí el blog y comencé de nuevo a escribir. Durante este tiempo parece que no ha cambiado nada y sin embargo, mi vida personal si ha tenido suficientes altibajos como para que los temas sobre los que me plantee escribir y sobre los que últimamente es",
+    "imagen": null
+  },
+  {
+    "blog": "Rodriac Copen",
+    "titulo": "Portada de la Web del Escritor Rodriac Copen",
+    "link": "https://rodriaccopen.blogspot.com/2026/04/portada-de-la-web-de-rodriac-copen.html",
+    "fecha": "11/12/2026 06:00",
+    "contenido": "&nbsp; ⭐ Acerca De Rodriac Copen✔ ¿Quién Soy?✔ El Diario de Rodriac✔&nbsp;Calendario 2027&nbsp;⭐Descárgalo GRATIS✔ Contacta con Rodriac&nbsp;✔ Colabora con la Web✔&nbsp;Lo Más Visto de la Web✔ Mapa del Sitio&nbsp;⭐Recomendado✔&nbsp;Proyectos en Carpeta⭐ Descargas✔ Descargas Gratuitas✔ Compra mis PDF",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlz2atQN9zlqvt7Cn27q5INM-LdWN3VhvP-cFASD98E5aF4-fhjNDSZhIgxRhv4t0APvMSDl186xJfFHtto86Qs-gkHqKweZIayLRNtmi6OqvnVzxl07CKZx_FWwM9ZDXVcq_-yR6re-Bnus5Zb12gpsdp9Geg28rXSvPf1I5SVd_dZLjY438M_IlaaY0/s72-c/Portada%20General%20650px.jpg"
+  },
+  {
+    "blog": "Malagueños originales y libres",
+    "titulo": "1984, el emulador de Amstrad CPC",
+    "link": "https://malagaoriginal.blogspot.com/2026/11/1984-el-emulador-de-amstrad-cpc.html",
+    "fecha": "11/12/2026 05:52",
+    "contenido": "1984, por el nombre podíamos pensar que se trata de un programa de privacidad por la famosa novela de Orwell, pero no, se trata de un nuevo emulador de Amstrad CPC, toma el nombre del año de los primeros CPC que se comercializaron.Este emulador soporta:Medios: imágenes DSK, CDT, etc...&nbsp;Interfac",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr53lGL4bPup8bNHx5R1IElkDpy722pHcJ6PfNbazVevINwVoUwgcnAr2Yw4T5eDvxBlJuPgwy_BSE8XMuPXF1g4YJWp2lyDhVpcgkeXAcpMiACxtd6Cw70kRpuvcHnKvqXi28Q_XEx9MdnBwCZ8a0fcZ-4e3g3NMl9rHx4XgyW1dqtuuIc17tGxvGBqY/s72-c/1984.png"
+  },
+  {
     "blog": "La Madre Que Parió Al Pato Negro",
     "titulo": "610. En el pabellón del pueblo",
     "link": "https://lamadredelpatonegro.blogspot.com/2026/12/610-en-el-pabellon-del-pueblo.html",
     "fecha": "10/12/2026 23:55",
     "contenido": "&nbsp; &nbsp; Esto sucedió un sábado por la tarde en el pabellón de deportes del pueblo donde pasé mi infancia y mi adolescencia. Se disputaba un partido de la liguilla veraniega de fútbol sala y yo estaba sentado en una de las filas superiores, acompañado de mi primo y de un amigo común. Salvo la f",
     "imagen": "https://img.youtube.com/vi/4xmckWVPRaI/default.jpg"
+  },
+  {
+    "blog": "Rodriac Copen",
+    "titulo": "El Diario de Rodriac: \"La Fruta Prohibida y Los Laberintos del Alma\"",
+    "link": "https://rodriaccopen.blogspot.com/2026/12/el-diario-de-rodriac-la-fruta-prohibida.html",
+    "fecha": "10/12/2026 23:06",
+    "contenido": "&nbsp;🍀 El Diario de Rodriac🌹 La Fruta Prohibida y Los Laberintos del Almapor Rodriac CopenHay cosas que sabemos que no deberíamos hacer. Como especie, tenemos esa extraña costumbre de buscar aquello que puede destruirnos.Lo sabemos antes de comenzar, mientras lo hacemos y, algunas veces, incluso de",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQZ2sy5o8lOQOZBL2CeYcIaR6hT6N9rhbAckIBqtMKVdA801lhtsb70SVAVaV0jgf0vQ8IagAtK-ECnIH9g8f1NgIShMLMnD79l4AZINllG-K3YiGfeMgXiCOm6Qpug2WM7ucpgYhJnqOFrlV5R3pEdfVslH4C-jhrWq_dtx2yEowrOCIkfb_PRvxiN1Q/s72-c/Blogger.jpg"
   },
   {
     "blog": "El condón roto de GNU",
@@ -110,14 +230,6 @@
     "fecha": "10/12/2026 08:00",
     "contenido": "La estructura de una disculpa es «Lo hice mal. Perdón». Ya está. Todo lo que venga después sobra e invalida la petición. No necesitas dar explicaciones. No necesitas aclarar matices. Solo necesitas pedir disculpas y, si la otra parte lo pide, entonces sí entras en detalles, pero siempre bajo la prem",
     "imagen": null
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "Portada de la Web del Escritor Rodriac Copen",
-    "link": "https://rodriaccopen.blogspot.com/2026/04/portada-de-la-web-de-rodriac-copen.html",
-    "fecha": "10/12/2026 06:00",
-    "contenido": "&nbsp; ⭐ Acerca De Rodriac Copen✔ ¿Quién Soy?✔ El Diario de Rodriac✔&nbsp;Calendario 2027&nbsp;⭐Descárgalo GRATIS✔ Contacta con Rodriac&nbsp;✔ Colabora con la Web✔&nbsp;Lo Más Visto de la Web✔ Mapa del Sitio&nbsp;⭐Recomendado✔&nbsp;Proyectos en Carpeta⭐ Descargas✔ Descargas Gratuitas✔ Compra mis PDF",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlz2atQN9zlqvt7Cn27q5INM-LdWN3VhvP-cFASD98E5aF4-fhjNDSZhIgxRhv4t0APvMSDl186xJfFHtto86Qs-gkHqKweZIayLRNtmi6OqvnVzxl07CKZx_FWwM9ZDXVcq_-yR6re-Bnus5Zb12gpsdp9Geg28rXSvPf1I5SVd_dZLjY438M_IlaaY0/s72-c/Portada%20General%20650px.jpg"
   },
   {
     "blog": "χσℓ.αя",
@@ -806,125 +918,5 @@
     "fecha": "05/12/2026 06:44",
     "contenido": "Comparto aquí una evolución del estilo del blog que he podido recopilar gracias a capturas en la Wayback Machine. Empecé con el blog en el shared hosting tras tenerlo un tiempo en una instancia de WriteFreely. Lo tengo con ClassicPress. La verdad es que siempre me he apañado mejor escribiendo con el",
     "imagen": null
-  },
-  {
-    "blog": "El Sueño del Artista Blog",
-    "titulo": "Post 100:  Lo que hemos aprendido .",
-    "link": "https://polotman.wordpress.com/2026/12/04/post-100-lo-que-hemos-aprendido/",
-    "fecha": "05/12/2026 00:22",
-    "contenido": "&#160;#post100 #ElsueñodelArtista #Arte #blog Artículo especial para el post 100 &#160; Hoy WordPress nos sorprendió anunciándonos que habíamos llegado al post número 100. No es una cifra redonda por casualidad. Es la prueba de que un sueño pequeño, repetido con constancia, se convierte en camino. C",
-    "imagen": "https://0.gravatar.com/avatar/f58f42a8ca6e81b1cc95d73653edbeae2c008abc237637349ab2d7f38b3dd4c9?s=96&d=identicon&r=G"
-  },
-  {
-    "blog": "El blog es mío",
-    "titulo": "Un ordenador o menos",
-    "link": "https://alex.corcoles.net/2026/12/un-ordenador-o-menos",
-    "fecha": "05/12/2026 00:00",
-    "contenido": "\n  Si hoy mir&#225;semos un sistema UNIX de finales de los ochenta, nos resultar&#237;a bastante familiar. En 1984 apareci&#243; el sistema X11 para mostrar un entorno gr&#225;fico manejado con un rat&#243;n que todav&#237;a sobrevive a d&#237;a de hoy y que ha influenciado gran parte de los entorno",
-    "imagen": null
-  },
-  {
-    "blog": "Un blog",
-    "titulo": "Cosas aprendidas en noviembre",
-    "link": "https://nachof.blog/posts/2026/cosas-aprendidas-en-noviembre/",
-    "fecha": "04/12/2026 23:18",
-    "contenido": "Este mes viene más cargado que el anterior.\nYMCA sucursal Florencia\nDurante la Edad Media, se usaba la expresión &ldquo;vicio florentino&rdquo; para referirse a alguien que era gay. Se ve que Florencia era una ciudad fiestera.\nDónde lo escuché: En el podcast We&rsquo;re Not So Different\nEl misionero",
-    "imagen": "https://nachof.blog/posts/2026/cosas-aprendidas-en-noviembre/caprice.jpg"
-  },
-  {
-    "blog": "Un blog",
-    "titulo": "Esto ya es demasiado",
-    "link": "https://nachof.blog/posts/2026/esto-ya-es-demasiado/",
-    "fecha": "04/12/2026 22:22",
-    "contenido": "\n Explicame para qué necesitarías un LLM para algo que existe en los IDEs desde hace décadas\n \n",
-    "imagen": "https://nachof.blog/posts/2026/esto-ya-es-demasiado/vscode.png"
-  },
-  {
-    "blog": "_ voidNull",
-    "titulo": "Simple Sudoku Game: el tradicional juego en tu móvil",
-    "link": "https://voidnull.es/simple-sudoku-game-el-tradicional-juego-en-tu-movil/",
-    "fecha": "04/12/2026 16:30",
-    "contenido": "Juego de sudoku libre para Android con diferentes tamaños de tablero, niveles de dificultad y ayudas para todas las edades.",
-    "imagen": "https://voidnull.es/content/images/2026/03/fdroid-2.png"
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "Coleccion: \"Dossiers ( Grupo FB 'Narrativa en Movimiento' )\"",
-    "link": "https://rodriaccopen.blogspot.com/2026/12/coleccion-dossiers-grupo-fb-narrativa.html",
-    "fecha": "04/12/2026 15:50",
-    "contenido": "&nbsp;📘 Coleccion \"Dossiers\"de Rodriac Copen👉 Escribir es el comienzo. Aprender a construir una carrera como autor es el siguiente paso.📖 DossiersHerramientas prácticas para escritores independientesLa colección Dossiers reúne documentos de consulta y aplicación práctica destinados a escritores que ",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwAqq-xCKjUTbv4GSZF9mOpScE2scc0yJu0yuqLGG3L4RMtp9rFEjaeH-kgbOT3j7KwKK55uh23YcsDkungtbEoTwd4jAj58YtD0HfLwOFsQhYEWblNFMxN5iTwHIQIjDp3Uni-UvloAI5FSfjlXXrpHFFn4t0yLA23MtaqsGm5aCCD4RkaCfhPzyQ9Ck/s72-c/Blogger.jpg"
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "Black Paradox, de Junji Ito: terror, identidad y el precio de explotar el alma",
-    "link": "https://mareosdeungeek.es/black-paradox-de-junji-ito/",
-    "fecha": "04/12/2026 15:00",
-    "contenido": "Black Paradox ha sido mi primera inmersión en la lectura del maestro del manga de terror, el japonés Junji Ito. Además, este año será protagonista del Salón del Manga de Barcelona, al ser el invitado estrella. Planeta Cómic se ha volcado en esta visita y ha aprovechado para publicar un libro dedicad",
-    "imagen": null
-  },
-  {
-    "blog": "Interlan",
-    "titulo": "Salon de la fama del Spam 18: Conociendo el Cold Email",
-    "link": "https://interlan.ec/blog/2026/12/04/salon-de-la-fama-del-spam-18-conociendo-el-cold-email/",
-    "fecha": "04/12/2026 14:00",
-    "contenido": "Este es un lado del correo electrónico no deseado que, imagino, necesitaba pasar por mucho spam antes de conocerlo, así que me ha sorprendido. No sé cómo describirlo&#8230; Probablemente es culpa de los gringos, como siempre. Este Post pertenece a la categoría SEGURIDAD Puedes encontrar todos los ar",
-    "imagen": null
-  },
-  {
-    "blog": "El Sueño del Artista Blog",
-    "titulo": "Los inicios del biopic de pintores.",
-    "link": "https://polotman.wordpress.com/2026/12/04/los-inicios-del-biopic-de-pintores/",
-    "fecha": "04/12/2026 13:38",
-    "contenido": "#pelicula #arte #pintores #historiadelarte #historiadelcine #Rembrandt #Biopic #sugerencias&#160;#películas #Elsueñodelartista #Cine Las películas denominadas biopics en inglés , películas de corte biográfico han despertado&#160; siempre grato interés en el público en general su historia se remonta ",
-    "imagen": "https://0.gravatar.com/avatar/f58f42a8ca6e81b1cc95d73653edbeae2c008abc237637349ab2d7f38b3dd4c9?s=96&d=identicon&r=G"
-  },
-  {
-    "blog": "Fabio.com.ar",
-    "titulo": "Links de Viernes - #970",
-    "link": "https://www.fabio.com.ar/10093-links-de-viernes---970",
-    "fecha": "04/12/2026 12:00",
-    "contenido": "     Liiiiiiinks (y finde largo)\nEstamos en v&iacute;speras de otro finde ultra-largo de esos que nos provee Argentina combinando feriados m&aacute;s cl&aacute;sicos con... puentes! 🌉 feriado puent&iacute;simo, estirando la procrastinaci&oacute;n, as&iacute; que no me queda otra que entregarles una ",
-    "imagen": "https://www.fabio.com.ar/images/reviews37/ldv970.jpg"
-  },
-  {
-    "blog": "CozyKis",
-    "titulo": "Análisis de Orion Blue",
-    "link": "https://cozykis.kisworld.es/analisis-de-orion-blue/",
-    "fecha": "04/12/2026 11:57",
-    "contenido": "Ambientado en un extraño y precioso planeta nos dedicaremos a pescar mientras encontramos un nuevo hogar\nLa entrada Análisis de Orion Blue se publicó primero en CozyKis.",
-    "imagen": null
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "La Banda Córdobesa Presenta Su Nuevo Álbum | Proyecto Grial Tiene Su “Batalla Final”",
-    "link": "https://www.delotroladometal.com.ar/2026/12/04/proyecto-grial-tiene-su-batalla-final/",
-    "fecha": "04/12/2026 10:35",
-    "contenido": "Luego de una espera que se extendió durante casi todo el 2026, finalmente la banda...\nThe post La Banda Córdobesa Presenta Su Nuevo Álbum | Proyecto Grial Tiene Su “Batalla Final” first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
-    "blog": "DESDE UN BALCÓN DE MADRID",
-    "titulo": "102 – Dersú Uzalá",
-    "link": "https://empiezaen2023.wordpress.com/2026/12/04/102-dersu-uzala/",
-    "fecha": "04/12/2026 10:07",
-    "contenido": "Hay personas cuya historia se te mete en la cabeza y no puedes más que buscar sobre ellos cuando les conoces, eso es lo que me ha pasado a mí con Dersú Uzalá. Hace pocos días, en el programa «Más de uno», de OndaCero hicieron una representación radiofónica de la historia de Dersú Uzalá. La [&#8230;]",
-    "imagen": "https://0.gravatar.com/avatar/cf848866e4aaad1615809bbd441f4c61fc1ababa474f792769b77cfd235ba727?s=96&d=identicon&r=G"
-  },
-  {
-    "blog": "_ voidNull",
-    "titulo": "Instalación de Feishin con Docker",
-    "link": "https://voidnull.es/instalacion-de-feishin-con-docker/",
-    "fecha": "04/12/2026 08:11",
-    "contenido": "Feishin es un reproductor musical de código abierto diseñado para conectarse a servidores como Navidrome y Jellyfin.",
-    "imagen": "https://voidnull.es/content/images/2022/01/docker.png"
-  },
-  {
-    "blog": "Malagueños originales y libres",
-    "titulo": "¿Cómo mandar correctamente imágenes de tu ordenador para pedir ayuda?",
-    "link": "https://malagaoriginal.blogspot.com/2026/12/como-mandar-correctamente-imagenes-de.html",
-    "fecha": "04/12/2026 06:56",
-    "contenido": "Un error muy habitual entre novatos que piden ayuda en foros, por ejemplo de GNU/Linux o sobre cualquier otro tema que no sepas hacer con tu ordenador es mandar una foto de la pantalla con el móvil que parece más una prueba de agudeza visual que otra cosa.Lo normal es que molestes a quien le estás p",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaJQH1eM4u8LZlsyDB9iyrKrxNH62R-5BdxBxTeMA19UXhZoTyoL5RVyLJeX5ST3Y3V4fHTbSIwi2ej55SpqNssOt2zvM2WdYJJu4_60YTHqpE6vQKEwKEzALq7GAFCok7dKkxbb7H45f4jO9A7bw2_bN1bkZsN-FbBs05nQ-mjAuf3YQzQ1MKnTxRRhI/s72-w200-h200-c/fotospc.jpg"
   }
 ]
