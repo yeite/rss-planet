@@ -1,5 +1,68 @@
 [
 {
+  "Nombre": "Dos horas después,
+  "Url": "https://doshorasdespues.mataroa.blog/",
+  "Feed": "https://www.radiorebelde.org/rss/",
+  "Descripción": "Un espacio para publicar mi propia poesía y compartir la ajena, traducir y analizar canciones de mis artistas favoritos y... reflexionar acerca de todo.",
+  "Categoría": "Literario",
+  "País": "Argentina",
+  "Mastodon":""
+},
+{
+  "Nombre": "Aquí Radio Rebelde!",
+  "Url": "https://www.radiorebelde.org",
+  "Feed": "https://www.radiorebelde.org/rss/",
+  "Descripción": "Análisis marxista y debate contra el post-marxismo: teoría y coyuntura desde una perspectiva revolucionaria. Tributo a la Radio Rebelde cubana.",
+  "Categoría": "Sociedad y Economía",
+  "País": "Argentina",
+  "Mastodon":""
+},
+{
+  "Nombre": "Todavía tengo cosas que decir…",
+  "Url": "https://islaypalabras.com/",
+  "Feed": "https://islaypalabras.com/feed/",
+  "Descripción": "",
+  "Categoría": "",
+  "País": "",
+  "Mastodon":""
+},
+{
+  "Nombre": "Eitán el mago",
+  "Url": "https://www.eitanelmago.gal",
+  "Feed": "https://www.eitanelmago.gal/feeds/posts/default?alt=rss",
+  "Descripción": "Escribo relatos cortos donde se cruzan la fantasía tecnológica, la historia reinterpretada, lo gótico y la sátira burocrática.",
+  "Categoría": "Literario",
+  "País": "España",
+  "Mastodon":""
+},
+{
+  "Nombre": "Meditaciones neurodivergente",
+  "Url": "https://meditacionesneurodivergente.blogspot.com",
+  "Feed": "https://papelypoesia.blogspot.com/feeds/posts/default",
+  "Descripción": "Es un blog personal sobre neurodivergencia.",
+  "Categoría": "Ciencia y Humanidades,Entretenimiento y Cultura,Vida Diaria",
+  "País": "",
+  "Mastodon":""
+},
+{
+  "Nombre": "Papel y poesía",
+  "Url": "https://papelypoesia.blogspot.com",
+  "Feed": "https://papelypoesia.blogspot.com/feeds/posts/default",
+  "Descripción": "Es un blog de fotos de bocetos personales y otras callejeras referentes al collage, graffitis y arte urbano en general.",
+  "Categoría": "Arte y Diseño,Entretenimiento y Cultura,Manualidades / Hobbies",
+  "País": "España",
+  "Mastodon":""
+},
+{
+  "Nombre": "El bosque protector",
+  "Url": "https://bosque-protector.net",
+  "Feed": "https://bosque-protector.com/feed.xml",
+  "Descripción": "",
+  "Categoría": "",
+  "País": "",
+  "Mastodon":""
+},
+{
   "Nombre": "Drapergiggs",
   "Url": "https://drapergiggs.com",
   "Feed": "https://drapergiggs.com/feed/",
