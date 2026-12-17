@@ -1,5 +1,21 @@
 [
   {
+    "blog": "El bosque protector",
+    "titulo": "El fin de \"Dejando de ser malo, o el Diario de Martin\"",
+    "link": "https://bosque-protector.com/ficcion/2026-12-17-fin-diario-martin",
+    "fecha": "17/12/2026 03:20",
+    "contenido": "Adiós, Martin, el título de tu diario es mentira. No has dejado de ser malo porque siempre fuiste bueno. Debo dejarte como se vé marchar a hacer su vida a una especie de sobrino ya mayor, con una pena que alimenta la alegría, pues se deja a una persona que va a ser feliz y ayudar a ser feliz...",
+    "imagen": null
+  },
+  {
+    "blog": "La Frikoteca",
+    "titulo": "Algunas notas sobre Aelios",
+    "link": "http://frikoteca.blogspot.com/2026/12/algunas-notas-sobre-aelios.html",
+    "fecha": "16/12/2026 22:10",
+    "contenido": "No hace mucho os dejé un mapa sobre Aelios, hecho con Hexographer. Lo voy a volver a poner aquí, porque me gusta bastante:\n\nSé que estaría mucho mejor si le pusiera algunos nombres y tal, pero por el momento, que sirva para haceros una idea general de cómo es el mundo. He leído por ahí que casi todo",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyripAoW8bblwrfs3A38wYJ50CSRd4JfszsStA3gGTSOr6jfxDs9WR_ewtYw-qplFtYqjqwwETY2_3I-xnF7NP7QAM2Z_FvGsPyriOS9nX43cgvD4zzwSJEBcDUHGO5Ew6z8W0QxUY4OAPfZFvpAQeiHKzjSqOFcIIVJxfozGElzuw6WHr2mMC/s72-c/aelios2.png"
+  },
+  {
     "blog": "eaplmx",
     "titulo": "50 cosas que deberías agregar a tu web - Parte 1",
     "link": "https://text.eapl.mx/2026-12-16-50-cosas-que-deberias-agregar-a-tu-web-parte-1",
@@ -528,6 +544,14 @@
     "imagen": "https://mataroa.blog/images/a54c58e0.png"
   },
   {
+    "blog": "Un blog",
+    "titulo": "\"Eurasia\" no existe",
+    "link": "https://nachof.blog/posts/2026/eurasia-no-existe/",
+    "fecha": "13/12/2026 23:34",
+    "contenido": "Cuando era chico, la lista de continentes que me enseñaron en la escuela incluía Europa como un continente separado. Cuando crecí, entendí lo obvio: esa separación de Europa como un continente no tiene ningún sentido, excepto al servicio de una ideología colonialista. Entonces aprendí el término Eur",
+    "imagen": null
+  },
+  {
     "blog": "El condón roto de GNU",
     "titulo": "Lanzamiento Ubuntu Touch 24.04-2.2",
     "link": "https://elcondonrotodegnu.wordpress.com/2026/12/13/lanzamiento-ubuntu-touch-24-04-2-2/",
@@ -565,7 +589,7 @@
     "link": "https://labaudric.net/videos/gta",
     "fecha": "13/12/2026 17:28",
     "contenido": " ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261216%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261216T203924Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=e82d68b22526ee22cb5595e73ad7a4fb485670869e3612fbdbcdd29cef40fdd8"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261217%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261217T040631Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=eecdefc09ec39e70c3edd86bc503d8369752acb32526c4bce571860963a4ce0f"
   },
   {
     "blog": "matizeta",
@@ -904,14 +928,6 @@
     "imagen": "https://elcondonrotodegnu.wordpress.com/wp-content/uploads/2026/12/lanzamiento-ubuntu-touch-24.04-1.6-correcciones-de-seguridad.png"
   },
   {
-    "blog": "El bosque protector",
-    "titulo": "DSM 38 Un encuentro con la felicidad",
-    "link": "https://diario-martin.neocities.org/cap38",
-    "fecha": "10/12/2026 17:38",
-    "contenido": "Martin, por fin, se encuentra con mamá",
-    "imagen": null
-  },
-  {
     "blog": "Cajón desastre",
     "titulo": "Comparativa de clientes de Mastodon de escritorio",
     "link": "https://ccriss92.bearblog.dev/comparativa-clientes-mastodon-escritorio/",
@@ -997,46 +1013,6 @@
     "link": "https://adrianperales.com/2026/12/pedir-disculpas/",
     "fecha": "10/12/2026 08:00",
     "contenido": "La estructura de una disculpa es «Lo hice mal. Perdón». Ya está. Todo lo que venga después sobra e invalida la petición. No necesitas dar explicaciones. No necesitas aclarar matices. Solo necesitas pedir disculpas y, si la otra parte lo pide, entonces sí entras en detalles, pero siempre bajo la prem",
-    "imagen": null
-  },
-  {
-    "blog": "χσℓ.αя",
-    "titulo": "migrando hacia apps de Software Libre",
-    "link": "https://xol.ar/migrando-mis-apps-a-software-libre/",
-    "fecha": "10/12/2026 02:19",
-    "contenido": "Mi búsqueda para reemplazar aplicaciones privativas por opciones de Software Libre que me gusten y me permitan no cambiar tanto mi flujo de trabajo.",
-    "imagen": null
-  },
-  {
-    "blog": "Diego Cano",
-    "titulo": "Pasando por la vida que veo pasar",
-    "link": "https://blep.org/Pasando-por-la-vida-que-veo-pasar",
-    "fecha": "10/12/2026 00:00",
-    "contenido": "Hay gente a la que le gusta sentarse a ver pasar la gente y la vida.\n\nYo soy más de navegarlas como si estuviese en una tormenta. Camino por la calle con rumbo fijo y reglas claras que chocan contra la corriente humana y me retuercen el camino. Y mientras tanto, miro.\n\nHay gente a la que todo le da ",
-    "imagen": null
-  },
-  {
-    "blog": "NeoSite Blog",
-    "titulo": "OpenCloud en tu Homelab: Cómo montar tu nube privada con Docker",
-    "link": "https://blog.neosite.com.ar/post/opencloud-en-tu-homelab-c-mo-montar-tu-nube-privada-con-docker",
-    "fecha": "10/12/2026 00:00",
-    "contenido": "",
-    "imagen": null
-  },
-  {
-    "blog": "Si lo haces, hazlo bien!",
-    "titulo": "Mi tema para Hugo ya está disponible",
-    "link": "https://vctrsnts.codeberg.page/posts/2026-12-10-compartiendo-tema/",
-    "fecha": "09/12/2026 23:00",
-    "contenido": "Este artículo, siento decirlo, Lázaro, pero se basa en tu artículo, donde informas de que has puesto a disposición de todo el mundo el tema que habías creado para tu web elblogdelazaro.\n◇ Introducción\nHace unos meses os enseñaba el nuevo aspecto, o mejor dicho, el nuevo tema que había creado para es",
-    "imagen": null
-  },
-  {
-    "blog": "Blog",
-    "titulo": "Malware hasta en la sopa",
-    "link": "https://pulga8.github.io/2026-12-10-malware-hasta-en-la-sopa/",
-    "fecha": "09/12/2026 21:00",
-    "contenido": "Aunque bajes de Hugging Face también se ejecuta - \n          Bajar un modelo de Hugging Face y correrlo con un ollama run o un llama-server se volvió súpor cotidiano tan así como hacer un pip install. Y justamente por eso vale la pena frenar un segundo y preguntarse: ¿qué estoy ejecutando o qué quie",
     "imagen": null
   }
 ]
