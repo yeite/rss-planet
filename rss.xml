@@ -7,7 +7,7 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 <link>https://blogblog.es</link>
 <description>Últimas publicaciones del directorio</description>
 <language>es-es</language>
-<lastBuildDate>Thu, 17 Dec 2026 03:51:19 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:02:36 GMT</lastBuildDate>
 <atom:link href="https://blogblog.es/rss.xml" rel="self" type="application/rss+xml"/>
 
 <image>
@@ -17,6 +17,22 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 </image>
 
 
+<item>
+<title>El fin de &quot;Dejando de ser malo, o el Diario de Martin&quot;</title>
+<link>https://bosque-protector.com/ficcion/2026-12-17-fin-diario-martin</link>
+<guid isPermaLink="true">https://bosque-protector.com/ficcion/2026-12-17-fin-diario-martin</guid>
+<pubDate>Thu, 17 Dec 2026 03:20:00 GMT</pubDate>
+<category>El bosque protector</category>
+<description><![CDATA[Adiós, Martin, el título de tu diario es mentira. No has dejado de ser malo porque siempre fuiste bueno. Debo dejarte como se vé marchar a hacer su vida a una especie de sobrino ya mayor, con una pena que alimenta la alegría, pues se deja a una persona que va a ser feliz y ayudar a ser feliz...<br><br><strong>Fuente:</strong> El bosque protector]]></description>
+</item>
+<item>
+<title>Algunas notas sobre Aelios</title>
+<link>http://frikoteca.blogspot.com/2026/12/algunas-notas-sobre-aelios.html</link>
+<guid isPermaLink="true">http://frikoteca.blogspot.com/2026/12/algunas-notas-sobre-aelios.html</guid>
+<pubDate>Wed, 16 Dec 2026 22:10:00 GMT</pubDate>
+<category>La Frikoteca</category>
+<description><![CDATA[No hace mucho os dejé un mapa sobre Aelios, hecho con Hexographer. Lo voy a volver a poner aquí, porque me gusta bastante: Sé que estaría mucho mejor si le pusiera algunos nombres y tal, pero por el momento, que sirva para haceros una idea general de cómo es el mundo. He leído por ahí que casi todo<br><br><strong>Fuente:</strong> La Frikoteca]]></description>
+</item>
 <item>
 <title>50 cosas que deberías agregar a tu web - Parte 1</title>
 <link>https://text.eapl.mx/2026-12-16-50-cosas-que-deberias-agregar-a-tu-web-parte-1</link>
@@ -200,22 +216,6 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
 <category>Mareos de un geek</category>
 <description><![CDATA[Temario TAI. Modelado de datos: entidades, atributos y relaciones. Diseño de bases de datos lógico y físico. El modelo relacional. Normalización. La entrada B3·T01 · Modelado de datos: E/R, modelo relacional y normalización se publicó primero en Mareos de un geek.<br><br><strong>Fuente:</strong> Mareos de un geek]]></description>
-</item>
-<item>
-<title>B3·T05 · Java EE/Jakarta EE y .NET</title>
-<link>https://mareosdeungeek.es/tai-b3-t05-java-dotnet/</link>
-<guid isPermaLink="true">https://mareosdeungeek.es/tai-b3-t05-java-dotnet/</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
-<category>Mareos de un geek</category>
-<description><![CDATA[Temario TAI. Java EE/Jakarta EE y .NET: componentes, persistencia y seguridad. Características, lenguajes y funciones de ambos. Desarrollo de interfaces. La entrada B3·T05 · Java EE/Jakarta EE y .NET se publicó primero en Mareos de un geek.<br><br><strong>Fuente:</strong> Mareos de un geek]]></description>
-</item>
-<item>
-<title>Cuadernos de temas comunes</title>
-<link>https://bosque-protector.com/luci/2026-12-16-cuadernos-temas-comunes</link>
-<guid isPermaLink="true">https://bosque-protector.com/luci/2026-12-16-cuadernos-temas-comunes</guid>
-<pubDate>Wed, 16 Dec 2026 06:24:00 GMT</pubDate>
-<category>El bosque protector</category>
-<description><![CDATA[El fin es ir recogiendo las perlas de sabiduría que encuentres, añadiendo si procede tus propias reflexiones.<br><br><strong>Fuente:</strong> El bosque protector]]></description>
 </item>
 
 </channel>
