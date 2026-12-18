@@ -1,10 +1,50 @@
 [
   {
+    "blog": "La Madre Que Parió al Pato Negro",
+    "titulo": "612. Bienvenidos a mi morada",
+    "link": "https://lamadredelpatonegro.blogspot.com/2026/12/612-bienvenidos-mi-morada.html",
+    "fecha": "17/12/2026 23:00",
+    "contenido": "&nbsp; &nbsp; El otro día soñé que me tocaba el Gordo con una serie entera de la Lotería de Navidad, y creo que debe de significar algo. No solo hacía muchísimo tiempo que no recordaba un sueño, sino que también me resulta extraño haber soñado con dinero cuando ni siquiera recuerdo la última vez que",
+    "imagen": "https://img.youtube.com/vi/hZE5NdWVbwM/default.jpg"
+  },
+  {
+    "blog": "matizeta",
+    "titulo": "Sony MDR-3R",
+    "link": "https://matizeta.com/2026/12/17/sony-mdr-3r/",
+    "fecha": "17/12/2026 22:21",
+    "contenido": "Con todo el auge de la nostalgia a flor de piel, hará cosa de un mes, Sony lanzó los auriculares MDR-3R, inspirados en los MDR-3L2 del año 1979.. si, 47 años después, con esas distintivas almohadillas de goma espuma. Esta versión viene con dos colores distintos de almohadilla en la caja, para bien o",
+    "imagen": null
+  },
+  {
     "blog": "Diego Enríquez",
     "titulo": "Proyecto fin de año.",
     "link": "https://diegoaep.codeberg.page/blog/fin-de-2026/",
     "fecha": "17/12/2026 21:00",
     "contenido": "Software destacado, ideas para el 2027 y calificación general del 2026.",
+    "imagen": null
+  },
+  {
+    "blog": "El Refugio de un Nerd",
+    "titulo": "He vuelto a casa, gracias Fedora",
+    "link": "https://elrefugiodeunnerd.es/2026/12/17/he-vuelto-a-casa-gracias-fedora/",
+    "fecha": "17/12/2026 20:55",
+    "contenido": "Voy a empezar esta pequeña reflexión con una metáfora&#8230; Eres un marinero que se pasa más de medio año en altamar, tras ese tiempo, vuelves a casa una temporada, tu hogar, lo que recuerdas, estás a gusto. Llega el momento de irse, no quieres pero sabes que debes. Después de esta metáfora tan sum",
+    "imagen": null
+  },
+  {
+    "blog": "quiroptero.blog",
+    "titulo": "Unas chelas, ¿jalas o te pandeas?",
+    "link": "https://www.quiroptero.blog/2026/12/chelas/",
+    "fecha": "17/12/2026 19:11",
+    "contenido": "Llegando a la fiesta... te veo tomando agüita mineral...",
+    "imagen": null
+  },
+  {
+    "blog": "Luis Carlos Pando",
+    "titulo": "No dejemos morir al internet mi gente",
+    "link": "https://blog.luiscarlospando.com/personal/2026/12/no-dejemos-morir-al-internet-mi-gente/",
+    "fecha": "17/12/2026 19:01",
+    "contenido": "Hoy compartí una historia a Instagram que decía, con una tipografía muy seria, que sigo siendo fiel defensor del internet libre, creativo, inusual, juguetón y expresivo. Y que extraño ese internet. Simón, lo publiqué en Instagram. Ya sé. La ironía no se me escapa. 😂 Pero así está la cosa chavos… la ",
     "imagen": null
   },
   {
@@ -184,6 +224,22 @@
     "imagen": null
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "\"Heterodoxia\" Ya Se Encuentra Disponible | Tribal Presenta Su Nuevo Trabajo",
+    "link": "https://www.delotroladometal.com.ar/2026/12/16/tribal-presenta-su-nuevo-trabajo/",
+    "fecha": "16/12/2026 10:35",
+    "contenido": "Como siempre decimos, recorrer Argentina musicalmente es un trabajo árduo pero satisfactorio. Uno se puede...\nThe post \"Heterodoxia\" Ya Se Encuentra Disponible | Tribal Presenta Su Nuevo Trabajo first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
+    "blog": "Erica Fustero",
+    "titulo": "kissabō Christmas market",
+    "link": "https://www.ericafustero.com/2026-12-kissabo-christmas-market",
+    "fecha": "16/12/2026 09:24",
+    "contenido": "Si estás en Berlín, todavía estás a tiempo de visitar el mercado de Navidad de kissabō, donde encontrarás una selección cuidada de tés y creaciones artesanales de Berlín y más allá. If you're in Berlin, there's still time to visit kissabō's Christmas market, where you'll find a curated selection of ",
+    "imagen": null
+  },
+  {
     "blog": "ENTRE DRAGONES Y PINGÜINOS",
     "titulo": "Malentendidos sobre la tipografía Sans-IA",
     "link": "https://angelesbroullon.gitlab.io/entredragonesypinguinos/2026/12/16/20261216-sans-ia-font/",
@@ -208,11 +264,91 @@
     "imagen": null
   },
   {
+    "blog": "Mareos de un geek",
+    "titulo": "B3·00 · Mapa del bloque 3: Desarrollo de sistemas",
+    "link": "https://mareosdeungeek.es/tai-b3-mapa-del-bloque/",
+    "fecha": "16/12/2026 08:10",
+    "contenido": "Mapa del bloque III del temario TAI: sus 9 temas por peso en el test y en el supuesto, cómo pregunta la CPS, el orden de estudio y lo que menos cae.\nLa entrada B3·00 · Mapa del bloque 3: Desarrollo de sistemas se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
     "blog": "Guillermo Latorre | Feed RSS",
     "titulo": "La enmierdificación de los buscadores",
     "link": "https://guillermolatorre.com/clips/la-enmierdificacion-de-los-buscadores",
     "fecha": "16/12/2026 08:00",
     "contenido": "Un buen repaso al estado actual de los buscadores, con un panorama poco alentador. Nombra a Google, Bing, DuckDuckGo, Ecosia, Qwant, Brave Search y Kagi, y ninguno sale bien parado: unos saturados de anuncios y de resúmenes de IA, otros dependen de los grandes y otros arrastran decisiones difíciles ",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B3·T09 · Metodologías, pruebas y control de versiones",
+    "link": "https://mareosdeungeek.es/tai-b3-t09-metodologias-pruebas-git/",
+    "fecha": "16/12/2026 08:00",
+    "contenido": "Temario TAI. Repositorios, código y documentación. Metodologías clásicas y ágiles. Integración continua, pruebas y control de versiones.\nLa entrada B3·T09 · Metodologías, pruebas y control de versiones se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B3·T08 · Accesibilidad, usabilidad y seguridad en el desarrollo",
+    "link": "https://mareosdeungeek.es/tai-b3-t08-accesibilidad-seguridad-desarrollo/",
+    "fecha": "16/12/2026 08:00",
+    "contenido": "Temario TAI. Accesibilidad, diseño universal y usabilidad. Confidencialidad y disponibilidad en el puesto de usuario. Seguridad en el desarrollo.\nLa entrada B3·T08 · Accesibilidad, usabilidad y seguridad en el desarrollo se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B3·T07 · Aplicaciones web: HTML, CSS, XML y JavaScript",
+    "link": "https://mareosdeungeek.es/tai-b3-t07-aplicaciones-web/",
+    "fecha": "16/12/2026 08:00",
+    "contenido": "Temario TAI. Aplicaciones web: front-end y servidor, multiplataforma y multidispositivo. HTML, XML y derivados. Navegadores, lenguajes web y de script.\nLa entrada B3·T07 · Aplicaciones web: HTML, CSS, XML y JavaScript se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B3·T06 · Cliente/servidor, multicapa y servicios web (SOAP, REST, OpenAPI)",
+    "link": "https://mareosdeungeek.es/tai-b3-t06-cliente-servidor-servicios-web/",
+    "fecha": "16/12/2026 08:00",
+    "contenido": "Temario TAI. Arquitectura de sistemas cliente/servidor y multicapas: componentes y operación. Arquitecturas de servicios web y protocolos asociados.\nLa entrada B3·T06 · Cliente/servidor, multicapa y servicios web (SOAP, REST, OpenAPI) se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B3·T04 · POO, patrones de diseño y UML",
+    "link": "https://mareosdeungeek.es/tai-b3-t04-poo-patrones-uml/",
+    "fecha": "16/12/2026 08:00",
+    "contenido": "Temario TAI. Programación orientada a objetos: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y UML.\nLa entrada B3·T04 · POO, patrones de diseño y UML se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B3·T03 · SQL: consultas, DDL, procedimientos y disparadores",
+    "link": "https://mareosdeungeek.es/tai-b3-t03-sql/",
+    "fecha": "16/12/2026 08:00",
+    "contenido": "Temario TAI. Lenguajes de interrogación de bases de datos. Estándar ANSI SQL. Procedimientos almacenados. Eventos y disparadores.\nLa entrada B3·T03 · SQL: consultas, DDL, procedimientos y disparadores se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B3·T02 · Lenguajes de programación: tipos, operadores, control y subprogramas",
+    "link": "https://mareosdeungeek.es/tai-b3-t02-lenguajes-de-programacion/",
+    "fecha": "16/12/2026 08:00",
+    "contenido": "Temario TAI. Lenguajes de programación: tipos de datos, operadores, condicionales, bucles y recursividad, funciones y parámetros, vectores y registros.\nLa entrada B3·T02 · Lenguajes de programación: tipos, operadores, control y subprogramas se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B3·T01 · Modelado de datos: E/R, modelo relacional y normalización",
+    "link": "https://mareosdeungeek.es/tai-b3-t01-modelado-de-datos/",
+    "fecha": "16/12/2026 08:00",
+    "contenido": "Temario TAI. Modelado de datos: entidades, atributos y relaciones. Diseño de bases de datos lógico y físico. El modelo relacional. Normalización.\nLa entrada B3·T01 · Modelado de datos: E/R, modelo relacional y normalización se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B3·T05 · Java EE/Jakarta EE y .NET",
+    "link": "https://mareosdeungeek.es/tai-b3-t05-java-dotnet/",
+    "fecha": "16/12/2026 08:00",
+    "contenido": "Temario TAI. Java EE/Jakarta EE y .NET: componentes, persistencia y seguridad. Características, lenguajes y funciones de ambos. Desarrollo de interfaces.\nLa entrada B3·T05 · Java EE/Jakarta EE y .NET se publicó primero en Mareos de un geek.",
     "imagen": null
   },
   {
@@ -237,6 +373,14 @@
     "link": "https://cozykis.kisworld.es/analisis-de-tavern-talk-2-dreamwalker/",
     "fecha": "15/12/2026 20:51",
     "contenido": "Entre servir bebidas mágicas, cotillear conversaciones y preparar misiones iremos descubriendo una historia de fantasía\nLa entrada Análisis de Tavern Talk 2: Dreamwalker se publicó primero en CozyKis.",
+    "imagen": null
+  },
+  {
+    "blog": "productor de sostenibilidad",
+    "titulo": "Consejos antes de comprar un ebook de segunda mano.",
+    "link": "https://productordesostenibilidad.es/2026/12/consejos-antes-de-comprar-un-ebook-de-segunda-mano/",
+    "fecha": "15/12/2026 20:00",
+    "contenido": "Si sigues este blog sabrás que me encanta cacharrear con dispositivos electrónicos. Y que últimamente he andado curioseando con lectores de libros digitales. Por diversas circunstancias me he visto abriendo, buscando repuestos y reparando un par de ebooks. Y reflexionando sobre si merecía la pena. D",
     "imagen": null
   },
   {
@@ -288,6 +432,14 @@
     "imagen": null
   },
   {
+    "blog": "Erica Fustero",
+    "titulo": "Algunas fotos de noviembre",
+    "link": "https://www.ericafustero.com/2026-12-algunas-fotos-de-noviembre",
+    "fecha": "15/12/2026 13:20",
+    "contenido": "En noviembre me mudé de Mataró a Barcelona, una tarea que ocupó gran parte de mi tiempo y mi espacio mental. Estuve tan estresada que, más allá de mis encargos, apenas dibujé, pero por supuesto, hice muchas fotos. In November, I moved from Mataró to Barcelona, a task that took up a large part of [&#",
+    "imagen": null
+  },
+  {
     "blog": "matizeta",
     "titulo": "Socializar con un agente de IA",
     "link": "https://matizeta.com/2026/12/15/socializar-con-un-agente-de-ia/",
@@ -302,6 +454,14 @@
     "fecha": "15/12/2026 12:00",
     "contenido": "    \nEsta es una historia com&uacute;n fuera de nuestras latitudes, existe una categor&iacute;a de productos y servicios, es comprada casi en su totalidad por una firma privada que la corporativiza y la reduce a una sombra de lo que era originalmente, siempre priorizando el margen de ganancias.\nAqu&",
     "imagen": "https://www.fabio.com.ar/images/reviews37/veterigarcas.jpg"
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Sentry: Anthology | Trayendo Los 80´s De Regreso",
+    "link": "https://www.delotroladometal.com.ar/2026/12/15/trayendo-los-80s-de-regreso/",
+    "fecha": "15/12/2026 10:35",
+    "contenido": "(2026 &#8211; Roxx Records) Ya habíamos hablado sobre ellos en algún momento. Ahora es tiempo,...\nThe post Sentry: Anthology | Trayendo Los 80´s De Regreso first appeared on Del Otro Lado Metal.",
+    "imagen": null
   },
   {
     "blog": "AsturGeek V3",
@@ -360,11 +520,11 @@
     "imagen": null
   },
   {
-    "blog": "La Madre Que Parió Al Pato Negro",
+    "blog": "La Madre Que Parió al Pato Negro",
     "titulo": "611. La visión",
     "link": "https://lamadredelpatonegro.blogspot.com/2026/12/611-la-vision.html",
     "fecha": "14/12/2026 23:00",
-    "contenido": "&nbsp; &nbsp; ACR Remosa. Así se llama la empresa en la que Sisebuto, con una lanza de alta presión entre las manos y equipado con el correspondiente sistema de protección respiratoria, tal día de diciembre como hoy, recubría con resina de poliéster el interior de un tanque destinado a albergar unos",
+    "contenido": "&nbsp; &nbsp; ACR Remosa.&nbsp;Así se llama la empresa en la que Sisebuto, con una lanza de alta presión entre las manos y equipado con el correspondiente sistema de protección respiratoria, tal día de diciembre como hoy, recubría con resina de poliéster el interior de un tanque destinado a albergar",
     "imagen": "https://img.youtube.com/vi/UFQWMr0Gc64/default.jpg"
   },
   {
@@ -416,6 +576,14 @@
     "imagen": "https://2.gravatar.com/avatar/244c09ba6ca835d63ded2a762d7b0a2a6a314f73c4db293deea71f1432e36c16?s=96&d=initials&r=PG"
   },
   {
+    "blog": "labaudric",
+    "titulo": "audric subió Caos y destruccion en costa con Renault Spider en Forza",
+    "link": "https://labaudric.net/galeria/forza/7011",
+    "fecha": "14/12/2026 12:14",
+    "contenido": "",
+    "imagen": "https://labaudric.net/gallery-thumb/Forza_Horizon/20261214112045_1.webp"
+  },
+  {
     "blog": "CozyKis",
     "titulo": "Análisis de The Second Reality Room: Unspoken Truths",
     "link": "https://cozykis.kisworld.es/analisis-de-the-second-reality-room-unspoken-truths/",
@@ -437,6 +605,14 @@
     "link": "https://56k.es/fanta/instalar-impresora-samsung-xpress-m2026w-en-debian-13/",
     "fecha": "14/12/2026 09:23",
     "contenido": "Siempre me olvido de documentar el proceso de instalación de esta impresora y cada 2&#215;3 me toca buscar los drivers. He decidido por tanto dejarme una chuletilla rapida con los pasos y con los drivers a mano (en un mirror). Esto podría ser de ayuda a un futuro visitante que busque instalar esta i",
+    "imagen": null
+  },
+  {
+    "blog": "alt43",
+    "titulo": "Guía Visual: HTTPS para tus servicios auto-hospedados",
+    "link": "https://alt43.es/guia-visual-https-para-tus-servicios-auto-hospedados/",
+    "fecha": "14/12/2026 08:30",
+    "contenido": "Conexiones HTTPS para nuestros servicios auto-hospedados, en casa y mediante VPN, sin abrir puertos. Explicamos en seis infografías por qué por IP no se puede, cómo conseguir un certificado comodín gratuito y los fallos reales que encontramos por el camino.",
     "imagen": null
   },
   {
@@ -470,6 +646,14 @@
     "fecha": "14/12/2026 05:00",
     "contenido": "En esta entrada voy a hablar sobre el concepto de felicidad que tengo para mí mismo. No pretendo sentar cátedra ni decir que el resto de modelos existentes son peores que el elegido por mí. Simplemente quiero hablar sobre lo que para mí es la felicidad y como siempre he querido disfrutarla, aunque e",
     "imagen": "https://0.gravatar.com/avatar/cf848866e4aaad1615809bbd441f4c61fc1ababa474f792769b77cfd235ba727?s=96&d=identicon&r=G"
+  },
+  {
+    "blog": "pedrolr blog",
+    "titulo": "Extremoduro, el Robe y rock transgresivo: más trabajos académicos, vídeos, colaboraciones, etc.",
+    "link": "https://pedrolr.es/blog/extremoduro-el-robe-y-rock-transgresivo-mas-trabajos-academicos-videos-colaboraciones-etc/",
+    "fecha": "14/12/2026 04:34",
+    "contenido": "Nota previa: saqué este post el 8 de diciembre, pero he reestructurado su contenido y añadido un documental o programa que emitieron el 13 de diciembre. Por ello, relanzo el post no nueva fecha de publicación. El 12 de diciembre de 2025 publiqué un post con papers, chapters, libros, tesis, trabajos ",
+    "imagen": null
   },
   {
     "blog": "El Blog de Lázaro",
@@ -536,6 +720,14 @@
     "imagen": null
   },
   {
+    "blog": "labaudric",
+    "titulo": "audric subió 2 videos en GTA",
+    "link": "https://labaudric.net/videos/gta",
+    "fecha": "13/12/2026 17:28",
+    "contenido": " ",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261218%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261218T032825Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=f31fee38a6d036c9997f19a7546887633d925ed224b46da4ba8b589d1fbd3b1f"
+  },
+  {
     "blog": "matizeta",
     "titulo": "7 nuevos blogs",
     "link": "https://matizeta.com/2026/12/13/7-nuevos-blogs/",
@@ -584,11 +776,27 @@
     "imagen": "https://feeds.feedburner.com/img/youtube-bloquear-canal-1-ficha.webp"
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Un Adelanto De \"Amen\", Su Próximo Álbum | Vaakevandring Publica El Single “Some Day”",
+    "link": "https://www.delotroladometal.com.ar/2026/12/13/vaakevandring-publica-el-single-some-day/",
+    "fecha": "13/12/2026 10:35",
+    "contenido": "Hace algún tiempo se anunciaba la vuelta de una verdadera leyenda del Black Metal Noruego;...\nThe post Un Adelanto De \"Amen\", Su Próximo Álbum | Vaakevandring Publica El Single “Some Day” first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
     "blog": "56K.ES",
     "titulo": "Suscripción indefinida a tus recuerdos – La Heroína de nuestro tiempo",
     "link": "https://56k.es/fanta/suscripcion-indefinida-a-tus-recuerdos-la-heroina-de-nuestro-tiempo/",
     "fecha": "13/12/2026 10:28",
     "contenido": "Borrar cosas en el smartphone no es sencillo y cada vez es más complicado. Borrar fotos/vídeos/&#8230; del smartphone genera en mucha gente con FOMO (miedo a perderse algo) ansiedad y es algo desagradable que no quieren que ocurra. Hemos pasado por muchas generaciones de teléfonos durante décadas pa",
+    "imagen": null
+  },
+  {
+    "blog": "El cuarto de GatoOscuro",
+    "titulo": "Estamos condenados a vivir comprometidos",
+    "link": "https://gatooscuro.xyz/estamos-condenados-a-vivir-comprometidos/",
+    "fecha": "13/12/2026 10:18",
+    "contenido": "Desde hace muchos años me considero un lector asiduo de noticias sobre seguridad, privacidad, anonimato y, en general, todo lo que tiene que ver con Internet. Pienso que somos lo\nSeguir leyendo  Estamos condenados a vivir comprometidos\nEl cargo Estamos condenados a vivir comprometidos apareció prime",
     "imagen": null
   },
   {
@@ -606,6 +814,14 @@
     "fecha": "12/12/2026 23:11",
     "contenido": "El otro día escribí un post en el que comentaba que existe un clon libre de Fast Tracker II que es una maravilla.  La cosa es que en redes sociales una persona me dijo que esto no sirve de nada sin contenido, como que la gente no sabe ni por donde empezar si no se [&#8230;]",
     "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "Breakdown (1996) - Takao Saito",
+    "link": "https://labaudric.net/blog/manga/breakdown",
+    "fecha": "12/12/2026 21:00",
+    "contenido": "\nIntroducción\nBreakdown, de Takao Saito, 4 tomos de 346 páginas, escritos en 1996. Aunque honestamente, parece que sea anterior a eso. La obra tiene un olor a... Vinilo, teles de primera generación, en fin, un aire a post segunda guerra mundial. Y no me refiero únicamente al mundo, sino al dibujo, l",
+    "imagen": "https://labaudric.net/img/breakdown/01.jpg"
   },
   {
     "blog": "Rodriac Copen",
@@ -630,6 +846,14 @@
     "fecha": "12/12/2026 17:10",
     "contenido": "Al imperio no le sirve un Mercosur vivo: le sirve el cadáver, porque del cadáver se desuellan los países de a uno.",
     "imagen": "https://www.radiorebelde.org/content/images/2026-12/thumb-mercosur-muerto.png"
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Jernlov: Redemption | El Moño Final De Una Trilogía",
+    "link": "https://www.delotroladometal.com.ar/2026/12/12/el-mono-final-de-una-trilogia/",
+    "fecha": "12/12/2026 10:35",
+    "contenido": "(2026 &#8211; Nordic Mission) Y si, Jernlov lo hizo de vuelta. Si su anterior álbum...\nThe post Jernlov: Redemption | El Moño Final De Una Trilogía first appeared on Del Otro Lado Metal.",
+    "imagen": null
   },
   {
     "blog": "CozyKis",
@@ -676,7 +900,7 @@
     "titulo": "Creando un espacio para mis lecturas",
     "link": "https://vctrsnts.codeberg.page/posts/2026-12-12-otro-tema/",
     "fecha": "11/12/2026 23:00",
-    "contenido": "Como ya dije en el anterior artículo, quería escribir otro artículo sobre el otro tema que he creado, pero esta vez para la otra web que tengo, donde voy publicando los libros que voy leyendo junto con una pequeña opinión sobre ellos.\n\nNota\nLas opiniones que publico sobre los libros están en catalán",
+    "contenido": "Un tema minimalista para mi web de lecturas, inspirado en envs.net y las filosofías smol web e indie web.",
     "imagen": null
   },
   {
@@ -760,6 +984,14 @@
     "imagen": "https://www.fabio.com.ar/images/reviews37/ldv971.jpg"
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Sacerdotes Y Una Huella Difícil De Borrar | Un Pensamiento Urbano",
+    "link": "https://www.delotroladometal.com.ar/2026/12/11/un-pensamiento-urbano/",
+    "fecha": "11/12/2026 10:35",
+    "contenido": "El primer recuerdo que llega a mi mente proviene del festival &#8220;Cristo Rock&#8221;, si mal...\nThe post Sacerdotes Y Una Huella Difícil De Borrar | Un Pensamiento Urbano first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
     "blog": "Mi perra vida",
     "titulo": "Mi perra vida | Temporada 2026, episodio 50.",
     "link": "https://miperravida.anacronico.rocks/mi-perra-vida-temporada-2026-episodio-50/",
@@ -806,29 +1038,5 @@
     "fecha": "11/12/2026 05:52",
     "contenido": "1984, por el nombre podíamos pensar que se trata de un programa de privacidad por la famosa novela de Orwell, pero no, se trata de un nuevo emulador de Amstrad CPC, toma el nombre del año de los primeros CPC que se comercializaron.Este emulador soporta:Medios: imágenes DSK, CDT, etc...&nbsp;Interfac",
     "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr53lGL4bPup8bNHx5R1IElkDpy722pHcJ6PfNbazVevINwVoUwgcnAr2Yw4T5eDvxBlJuPgwy_BSE8XMuPXF1g4YJWp2lyDhVpcgkeXAcpMiACxtd6Cw70kRpuvcHnKvqXi28Q_XEx9MdnBwCZ8a0fcZ-4e3g3NMl9rHx4XgyW1dqtuuIc17tGxvGBqY/s72-c/1984.png"
-  },
-  {
-    "blog": "La Madre Que Parió Al Pato Negro",
-    "titulo": "610. En el pabellón del pueblo",
-    "link": "https://lamadredelpatonegro.blogspot.com/2026/12/610-en-el-pabellon-del-pueblo.html",
-    "fecha": "10/12/2026 23:55",
-    "contenido": "&nbsp; &nbsp; Esto sucedió un sábado por la tarde en el pabellón de deportes del pueblo donde pasé mi infancia y mi adolescencia. Se disputaba un partido de la liguilla veraniega de fútbol sala y yo estaba sentado en una de las filas superiores, acompañado de mi primo y de un amigo común. Salvo la f",
-    "imagen": "https://img.youtube.com/vi/4xmckWVPRaI/default.jpg"
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "El Diario de Rodriac: \"La Fruta Prohibida y Los Laberintos del Alma\"",
-    "link": "https://rodriaccopen.blogspot.com/2026/12/el-diario-de-rodriac-la-fruta-prohibida.html",
-    "fecha": "10/12/2026 23:06",
-    "contenido": "&nbsp;🍀 El Diario de Rodriac🌹 La Fruta Prohibida y Los Laberintos del Almapor Rodriac CopenHay cosas que sabemos que no deberíamos hacer. Como especie, tenemos esa extraña costumbre de buscar aquello que puede destruirnos.Lo sabemos antes de comenzar, mientras lo hacemos y, algunas veces, incluso de",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQZ2sy5o8lOQOZBL2CeYcIaR6hT6N9rhbAckIBqtMKVdA801lhtsb70SVAVaV0jgf0vQ8IagAtK-ECnIH9g8f1NgIShMLMnD79l4AZINllG-K3YiGfeMgXiCOm6Qpug2WM7ucpgYhJnqOFrlV5R3pEdfVslH4C-jhrWq_dtx2yEowrOCIkfb_PRvxiN1Q/s72-c/Blogger.jpg"
-  },
-  {
-    "blog": "El condón roto de GNU",
-    "titulo": "Lanzamiento Ubuntu Touch 24.04-1.6",
-    "link": "https://elcondonrotodegnu.wordpress.com/2026/12/10/lanzamiento-ubuntu-touch-24-04-1-6/",
-    "fecha": "10/12/2026 20:07",
-    "contenido": "Lanzamiento Ubuntu Touch 24.04-1.6\nCorrecciones de seguridad",
-    "imagen": "https://elcondonrotodegnu.wordpress.com/wp-content/uploads/2026/12/lanzamiento-ubuntu-touch-24.04-1.6-correcciones-de-seguridad.png"
   }
 ]
