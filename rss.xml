@@ -7,7 +7,7 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 <link>https://blogblog.es</link>
 <description>Últimas publicaciones del directorio</description>
 <language>es-es</language>
-<lastBuildDate>Fri, 18 Dec 2026 17:03:32 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:24:41 GMT</lastBuildDate>
 <atom:link href="https://blogblog.es/rss.xml" rel="self" type="application/rss+xml"/>
 
 <image>
@@ -18,204 +18,204 @@ xmlns:atom="http://www.w3.org/2005/Atom">
 
 
 <item>
+<title>Salud de los discos con smartmontools</title>
+<link>https://tecnico-ligero.mooo.com/posts/2026/salud-de-los-discos-con-smartmontools.html</link>
+<guid isPermaLink="true">https://tecnico-ligero.mooo.com/posts/2026/salud-de-los-discos-con-smartmontools.html</guid>
+<pubDate>Fri, 18 Dec 2026 16:34:00 GMT</pubDate>
+<category>Memorias de un Técnico Ligero</category>
+<description><![CDATA[Por algún motivo desconocido hoy la PC que tiene el servidor nextcloud dockerizado me dejó a gamba y apareció la horrible pantalla de iniframs. Por suerte tenía en otra publicación los comandos que siempre me olvido, pero ahora quise ir más allá y ver la salud de los 2 discos …<br><br><strong>Fuente:</strong> Memorias de un Técnico Ligero]]></description>
+</item>
+<item>
+<title>MA Unblock Jam: juego de puzles muy adictivo</title>
+<link>https://voidnull.es/ma-unblock-jam-juego-de-puzles-muy-adictivo/</link>
+<guid isPermaLink="true">https://voidnull.es/ma-unblock-jam-juego-de-puzles-muy-adictivo/</guid>
+<pubDate>Fri, 18 Dec 2026 16:30:00 GMT</pubDate>
+<category>_ voidNull</category>
+<description><![CDATA[Juego de lógica libre inspirado en Rush Hour, con 250 niveles, desafíos diarios y funcionamiento sin conexión a Internet.<br><br><strong>Fuente:</strong> _ voidNull]]></description>
+</item>
+<item>
+<title>B2·00 · Mapa del bloque 2: Tecnología básica</title>
+<link>https://mareosdeungeek.es/tai-b2-mapa-del-bloque/</link>
+<guid isPermaLink="true">https://mareosdeungeek.es/tai-b2-mapa-del-bloque/</guid>
+<pubDate>Fri, 18 Dec 2026 15:15:00 GMT</pubDate>
+<category>Mareos de un geek</category>
+<description><![CDATA[Mapa del bloque II del temario TAI: sus 6 temas por peso en el test y en el supuesto, cómo pregunta la CPS, el orden de estudio y lo que menos cae. La entrada B2·00 · Mapa del bloque 2: Tecnología básica se publicó primero en Mareos de un geek.<br><br><strong>Fuente:</strong> Mareos de un geek]]></description>
+</item>
+<item>
+<title>B2·T06 · Inteligencia artificial, inteligencia de negocio y OLAP</title>
+<link>https://mareosdeungeek.es/tai-b2-t06-ia-inteligencia-de-negocio/</link>
+<guid isPermaLink="true">https://mareosdeungeek.es/tai-b2-t06-ia-inteligencia-de-negocio/</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+<category>Mareos de un geek</category>
+<description><![CDATA[Temario TAI. Inteligencia artificial: fundamentos, tecnologías, aplicaciones, riesgos y uso ético. Inteligencia de negocio, cuadros de mando, OLTP y OLAP. La entrada B2·T06 · Inteligencia artificial, inteligencia de negocio y OLAP se publicó primero en Mareos de un geek.<br><br><strong>Fuente:</strong> Mareos de un geek]]></description>
+</item>
+<item>
+<title>B2·T05 · SGBD relacionales, orientados a objetos y NoSQL</title>
+<link>https://mareosdeungeek.es/tai-b2-t05-sgbd-nosql/</link>
+<guid isPermaLink="true">https://mareosdeungeek.es/tai-b2-t05-sgbd-nosql/</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+<category>Mareos de un geek</category>
+<description><![CDATA[Temario TAI. Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes. La entrada B2·T05 · SGBD relacionales, orientados a objetos y NoSQL se publicó primero en Mareos de un geek.<br><br><strong>Fuente:</strong> Mareos de un geek]]></description>
+</item>
+<item>
+<title>B2·T04 · Sistemas operativos: núcleo, procesos, Windows, Unix y Linux, Android e iOS</title>
+<link>https://mareosdeungeek.es/tai-b2-t04-sistemas-operativos/</link>
+<guid isPermaLink="true">https://mareosdeungeek.es/tai-b2-t04-sistemas-operativos/</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+<category>Mareos de un geek</category>
+<description><![CDATA[Temario TAI. Sistemas operativos: características y elementos constitutivos. Windows, Unix y Linux. Sistemas operativos para dispositivos móviles. La entrada B2·T04 · Sistemas operativos: núcleo, procesos, Windows, Unix y Linux, Android e iOS se publicó primero en Mareos de un geek.<br><br><strong>Fuente:</strong> Mareos de un geek]]></description>
+</item>
+<item>
+<title>B2·T03 · Estructuras de datos, algoritmos y formatos: árboles, ordenación, JSON, CSV y PDF</title>
+<link>https://mareosdeungeek.es/tai-b2-t03-estructuras-de-datos-formatos/</link>
+<guid isPermaLink="true">https://mareosdeungeek.es/tai-b2-t03-estructuras-de-datos-formatos/</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+<category>Mareos de un geek</category>
+<description><![CDATA[Temario TAI. Tipos abstractos y estructuras de datos. Organizaciones de ficheros. Algoritmos. Formatos de información y ficheros. La entrada B2·T03 · Estructuras de datos, algoritmos y formatos: árboles, ordenación, JSON, CSV y PDF se publicó primero en Mareos de un geek.<br><br><strong>Fuente:</strong> Mareos de un geek]]></description>
+</item>
+<item>
+<title>B2·T02 · Periféricos y almacenamiento: RAID, discos, interfaces, conectores, pantallas, impresión y videoconferencia</title>
+<link>https://mareosdeungeek.es/tai-b2-t02-perifericos-almacenamiento/</link>
+<guid isPermaLink="true">https://mareosdeungeek.es/tai-b2-t02-perifericos-almacenamiento/</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+<category>Mareos de un geek</category>
+<description><![CDATA[Temario TAI. Periféricos: conectividad y administración. Impresión, almacenamiento, visualización, digitalización y videoconferencia. RAID, SSD, USB y HDMI. La entrada B2·T02 · Periféricos y almacenamiento: RAID, discos, interfaces, conectores, pantallas, impresión y videoconferencia se publicó prim<br><br><strong>Fuente:</strong> Mareos de un geek]]></description>
+</item>
+<item>
+<title>B2·T01 · Informática básica y arquitectura de ordenadores: memoria, CPU, buses, Von Neumann y sistemas de numeración</title>
+<link>https://mareosdeungeek.es/tai-b2-t01-arquitectura-de-ordenadores/</link>
+<guid isPermaLink="true">https://mareosdeungeek.es/tai-b2-t01-arquitectura-de-ordenadores/</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
+<category>Mareos de un geek</category>
+<description><![CDATA[Temario TAI. Informática básica. Representación de la información. Sistemas de información. Arquitectura de ordenadores y componentes internos del equipo. La entrada B2·T01 · Informática básica y arquitectura de ordenadores: memoria, CPU, buses, Von Neumann y sistemas de numeración se publicó primer<br><br><strong>Fuente:</strong> Mareos de un geek]]></description>
+</item>
+<item>
+<title>Citas de la web pequeña y el gran mundo, diciembre de 2026</title>
+<link>https://bosque-protector.com/luci/2026-12-18-citas</link>
+<guid isPermaLink="true">https://bosque-protector.com/luci/2026-12-18-citas</guid>
+<pubDate>Fri, 18 Dec 2026 14:55:00 GMT</pubDate>
+<category>El bosque protector</category>
+<description><![CDATA[La idea es ir recopilando extractos de textos interesantes que a) se me vengan a la mente, b) las lea por ahí incluyendo, particularmente, c) la pequeña gente de la pequeña Web. ¡Cómo no!<br><br><strong>Fuente:</strong> El bosque protector]]></description>
+</item>
+<item>
+<title>Pensamientos: La regla del 90-9-1</title>
+<link>https://interlan.ec/blog/2026/12/18/pensamientos-la-regla-del-90-9-1/</link>
+<guid isPermaLink="true">https://interlan.ec/blog/2026/12/18/pensamientos-la-regla-del-90-9-1/</guid>
+<pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
+<category>Interlan</category>
+<description><![CDATA[En realidad buscaba un título más escandaloso, pero creo que este es suficiente. Solo meditaba en cómo es tan difícil que la gente interactúe, que el internet muerto llegó a este estado justamente por la necesidad de hacerlo aparentar vivo. Este Post pertenece a la categoría PENSAMIENTOS Este Post n<br><br><strong>Fuente:</strong> Interlan]]></description>
+</item>
+<item>
+<title>¿Qué hiciste?</title>
+<link>https://islaypalabras.com/2026/12/18/que-hiciste/</link>
+<guid isPermaLink="true">https://islaypalabras.com/2026/12/18/que-hiciste/</guid>
+<pubDate>Fri, 18 Dec 2026 13:02:00 GMT</pubDate>
+<category>Todavía tengo cosas que decir…</category>
+<description><![CDATA[Mucha gente piensa que el trabajo de soporte técnico es aburrido, pero quizás con el tiempo aquí, se den cuenta de que están equivocados. ¿Cómo lo sé? Pues, en otra vida trabajé en soporte técnico y he aprendido que en el mundo del soporte técnico, las cosas que pasan diariamente son más sorprendent<br><br><strong>Fuente:</strong> Todavía tengo cosas que decir…]]></description>
+</item>
+<item>
+<title>Sin título</title>
+<link>https://fixionauta.net/2026/12/18/247826/</link>
+<guid isPermaLink="true">https://fixionauta.net/2026/12/18/247826/</guid>
+<pubDate>Fri, 18 Dec 2026 12:30:00 GMT</pubDate>
+<category>Fixionauta</category>
+<description><![CDATA[2017 flashback! X-23 lineart by Adam Gorham, digital colors by me.<br><br><strong>Fuente:</strong> Fixionauta]]></description>
+</item>
+<item>
+<title>Links de Viernes - #972</title>
+<link>https://www.fabio.com.ar/10103-links-de-viernes---972</link>
+<guid isPermaLink="true">https://www.fabio.com.ar/10103-links-de-viernes---972</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+<category>Fabio.com.ar</category>
+<description><![CDATA[Volemos por unos links Si, es viernes, seguro que est&amp;aacute;s en cualquiera, pero aqu&amp;iacute; tenemos lo que te va a hacer falta durante el fin de semana que viene, uno que te tiene que preparar para aguantar dos semanas de caos total, navidad y a&amp;ntilde;o nuevo, s&amp;iacute;, este a&amp;ntilde;o es<br><br><strong>Fuente:</strong> Fabio.com.ar]]></description>
+</item>
+<item>
+<title>Análisis de Winter Whiskers</title>
+<link>https://cozykis.kisworld.es/analisis-de-winter-whiskers/</link>
+<guid isPermaLink="true">https://cozykis.kisworld.es/analisis-de-winter-whiskers/</guid>
+<pubDate>Fri, 18 Dec 2026 11:59:00 GMT</pubDate>
+<category>CozyKis</category>
+<description><![CDATA[El juego perfecto para coger una taza de té calentito mientras limpiamos la nieve acompañades de musiquilla navideña La entrada Análisis de Winter Whiskers se publicó primero en CozyKis.<br><br><strong>Fuente:</strong> CozyKis]]></description>
+</item>
+<item>
+<title>Sacred Warrior: Rebellion | Un Clásico Inmortal</title>
+<link>https://www.delotroladometal.com.ar/2026/12/18/un-clasico-inmortal/</link>
+<guid isPermaLink="true">https://www.delotroladometal.com.ar/2026/12/18/un-clasico-inmortal/</guid>
+<pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
+<category>Del Otro Lado Metal</category>
+<description><![CDATA[(1988 &amp;#8211; Medusa Records/Intense Records) Siempre decimos que los años ´80 son una de las... The post Sacred Warrior: Rebellion | Un Clásico Inmortal first appeared on Del Otro Lado Metal.<br><br><strong>Fuente:</strong> Del Otro Lado Metal]]></description>
+</item>
+<item>
+<title>Publicado Agama 26</title>
+<link>https://victorhckinthefreeworld.com/2026/12/18/publicado-agama-26/</link>
+<guid isPermaLink="true">https://victorhckinthefreeworld.com/2026/12/18/publicado-agama-26/</guid>
+<pubDate>Fri, 18 Dec 2026 10:59:00 GMT</pubDate>
+<category>Victorhck in the free world</category>
+<description><![CDATA[Esta nueva versión del nuevo instalador de openSUSE/SUSE es la última de este año 2026<br><br><strong>Fuente:</strong> Victorhck in the free world]]></description>
+</item>
+<item>
+<title>Mi perra vida | Temporada 2026, episodio 51.</title>
+<link>https://miperravida.anacronico.rocks/mi-perra-vida-temporada-2026-episodio-50-2/</link>
+<guid isPermaLink="true">https://miperravida.anacronico.rocks/mi-perra-vida-temporada-2026-episodio-50-2/</guid>
+<pubDate>Fri, 18 Dec 2026 10:55:00 GMT</pubDate>
+<category>Mi perra vida</category>
+<description><![CDATA[Doctor Nómada (vigésimo séptima parte) Leer la vigésimo sexta parte Doctor nómada (vigésimo séptima) Antes de salir de la funeraria y aprovechando su excelente atención al cliente, les dejé un sobre con un par de cartas que estaban dirigidas a Leonila y Leonor. Nada más seguro y privado que una hoja<br><br><strong>Fuente:</strong> Mi perra vida]]></description>
+</item>
+<item>
+<title>Primeros pasos en Proxmox [Proxmox #5]</title>
+<link>https://voidnull.es/primeros-pasos-en-proxmox/</link>
+<guid isPermaLink="true">https://voidnull.es/primeros-pasos-en-proxmox/</guid>
+<pubDate>Fri, 18 Dec 2026 08:15:00 GMT</pubDate>
+<category>_ voidNull</category>
+<description><![CDATA[Aprende a realizar las primeras configuraciones de Proxmox VE, gestionar los repositorios y preparar tu nodo mediante el script Post Install de la comunidad.<br><br><strong>Fuente:</strong> _ voidNull]]></description>
+</item>
+<item>
+<title>Webs que descubrí #8</title>
+<link>https://matizeta.com/2026/12/18/webs-que-descubri-8/</link>
+<guid isPermaLink="true">https://matizeta.com/2026/12/18/webs-que-descubri-8/</guid>
+<pubDate>Fri, 18 Dec 2026 08:11:00 GMT</pubDate>
+<category>matizeta</category>
+<description><![CDATA[Una nueva edición con 10 webs que descubrí y quiero compartir. Formula 1 Dashboard Si te gusta la formula 1 esta web es excelente. Tiene todos los datos estadísticos del a temporada, pudiendo hacer hasta comparativas entre pilotos. Killed by Microsoft Conocía la web que mencionaba los productos que<br><br><strong>Fuente:</strong> matizeta]]></description>
+</item>
+<item>
+<title>Probando demo Exodus</title>
+<link>https://labaudric.net/blog/videojuegos/demo-exodus</link>
+<guid isPermaLink="true">https://labaudric.net/blog/videojuegos/demo-exodus</guid>
+<pubDate>Fri, 18 Dec 2026 07:12:00 GMT</pubDate>
+<category>labaudric</category>
+<description><![CDATA[Ayer probé la demo de Exodus. Me ha sorprendido para bien. Llevamos baaastantes años con chascos unos detrás de otro. Y este tiene pinta de no serlo. No voy a poner mi mano en el fuego por ello, pero al menos: esto no es la impresión que me llevo después de ver... Un puto trailer que tiene 0 gamepla<br><br><strong>Fuente:</strong> labaudric]]></description>
+</item>
+<item>
+<title>Reparar pantalla del móvil que se ha despegado</title>
+<link>https://malagaoriginal.blogspot.com/2026/11/reparar-pantalla-del-movil-que-se-ha.html</link>
+<guid isPermaLink="true">https://malagaoriginal.blogspot.com/2026/11/reparar-pantalla-del-movil-que-se-ha.html</guid>
+<pubDate>Fri, 18 Dec 2026 06:46:00 GMT</pubDate>
+<category>Malagueños originales y libres</category>
+<description><![CDATA[Llevo unos años intentando superar mi record de duración de un smartphone con mi viejo Red Mi Note 7, pero los años hacen mella en todo y la pantalla se ha terminado despegando.&amp;nbsp;Como veis, la batería no estaba hinchada que es lo primero que uno piensa cuando pasan estas cosas, en cuyo caso habr<br><br><strong>Fuente:</strong> Malagueños originales y libres]]></description>
+</item>
+<item>
+<title>He revocado mi certificado digital</title>
+<link>https://chancli.dev/blog/revocar-certificado-digital.html</link>
+<guid isPermaLink="true">https://chancli.dev/blog/revocar-certificado-digital.html</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+<category>Chancli.dev</category>
+<description><![CDATA[Después de las últimas brechas de seguridad de Redsys y la Agencia Tributaria creo que no queda prácticamente entidad que no haya sufrido un problema de seguridad. Y viendo como va la tendencia, si no lo han sufrido, lo sufrirán :( Ayer se dió a conocer el de la Agencia Tributaria. Bastante grave. N<br><br><strong>Fuente:</strong> Chancli.dev]]></description>
+</item>
+<item>
+<title>Cuando Niri se niega a apagarse</title>
+<link>https://vctrsnts.codeberg.page/posts/2026-12-18-ly-niri-wallpaper/</link>
+<guid isPermaLink="true">https://vctrsnts.codeberg.page/posts/2026-12-18-ly-niri-wallpaper/</guid>
+<pubDate>Thu, 17 Dec 2026 23:00:00 GMT</pubDate>
+<category>Si lo haces, hazlo bien!</category>
+<description><![CDATA[Esto no es Ly, ni SDDM, ni Hyprland, ni Niri, ni systemd, ni los watchdogs... pero de todos ellos hablaremos antes de encontrar al verdadero culpable.<br><br><strong>Fuente:</strong> Si lo haces, hazlo bien!]]></description>
+</item>
+<item>
 <title>612. Bienvenidos a mi morada</title>
 <link>https://lamadredelpatonegro.blogspot.com/2026/12/612-bienvenidos-mi-morada.html</link>
 <guid isPermaLink="true">https://lamadredelpatonegro.blogspot.com/2026/12/612-bienvenidos-mi-morada.html</guid>
 <pubDate>Thu, 17 Dec 2026 23:00:00 GMT</pubDate>
 <category>La Madre Que Parió al Pato Negro</category>
 <description><![CDATA[&amp;nbsp; &amp;nbsp; El otro día soñé que me tocaba el Gordo con una serie entera de la Lotería de Navidad, y creo que debe de significar algo. No solo hacía muchísimo tiempo que no recordaba un sueño, sino que también me resulta extraño haber soñado con dinero cuando ni siquiera recuerdo la última vez que<br><br><strong>Fuente:</strong> La Madre Que Parió al Pato Negro]]></description>
-</item>
-<item>
-<title>Sony MDR-3R</title>
-<link>https://matizeta.com/2026/12/17/sony-mdr-3r/</link>
-<guid isPermaLink="true">https://matizeta.com/2026/12/17/sony-mdr-3r/</guid>
-<pubDate>Thu, 17 Dec 2026 22:21:00 GMT</pubDate>
-<category>matizeta</category>
-<description><![CDATA[Con todo el auge de la nostalgia a flor de piel, hará cosa de un mes, Sony lanzó los auriculares MDR-3R, inspirados en los MDR-3L2 del año 1979.. si, 47 años después, con esas distintivas almohadillas de goma espuma. Esta versión viene con dos colores distintos de almohadilla en la caja, para bien o<br><br><strong>Fuente:</strong> matizeta]]></description>
-</item>
-<item>
-<title>Proyecto fin de año.</title>
-<link>https://diegoaep.codeberg.page/blog/fin-de-2026/</link>
-<guid isPermaLink="true">https://diegoaep.codeberg.page/blog/fin-de-2026/</guid>
-<pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-<category>Diego Enríquez</category>
-<description><![CDATA[Software destacado, ideas para el 2027 y calificación general del 2026.<br><br><strong>Fuente:</strong> Diego Enríquez]]></description>
-</item>
-<item>
-<title>He vuelto a casa, gracias Fedora</title>
-<link>https://elrefugiodeunnerd.es/2026/12/17/he-vuelto-a-casa-gracias-fedora/</link>
-<guid isPermaLink="true">https://elrefugiodeunnerd.es/2026/12/17/he-vuelto-a-casa-gracias-fedora/</guid>
-<pubDate>Thu, 17 Dec 2026 20:55:00 GMT</pubDate>
-<category>El Refugio de un Nerd</category>
-<description><![CDATA[Voy a empezar esta pequeña reflexión con una metáfora&amp;#8230; Eres un marinero que se pasa más de medio año en altamar, tras ese tiempo, vuelves a casa una temporada, tu hogar, lo que recuerdas, estás a gusto. Llega el momento de irse, no quieres pero sabes que debes. Después de esta metáfora tan sum<br><br><strong>Fuente:</strong> El Refugio de un Nerd]]></description>
-</item>
-<item>
-<title>Unas chelas, ¿jalas o te pandeas?</title>
-<link>https://www.quiroptero.blog/2026/12/chelas/</link>
-<guid isPermaLink="true">https://www.quiroptero.blog/2026/12/chelas/</guid>
-<pubDate>Thu, 17 Dec 2026 19:11:00 GMT</pubDate>
-<category>quiroptero.blog</category>
-<description><![CDATA[Llegando a la fiesta... te veo tomando agüita mineral...<br><br><strong>Fuente:</strong> quiroptero.blog]]></description>
-</item>
-<item>
-<title>No dejemos morir al internet mi gente</title>
-<link>https://blog.luiscarlospando.com/personal/2026/12/no-dejemos-morir-al-internet-mi-gente/</link>
-<guid isPermaLink="true">https://blog.luiscarlospando.com/personal/2026/12/no-dejemos-morir-al-internet-mi-gente/</guid>
-<pubDate>Thu, 17 Dec 2026 19:01:00 GMT</pubDate>
-<category>Luis Carlos Pando</category>
-<description><![CDATA[Hoy compartí una historia a Instagram que decía, con una tipografía muy seria, que sigo siendo fiel defensor del internet libre, creativo, inusual, juguetón y expresivo. Y que extraño ese internet. Simón, lo publiqué en Instagram. Ya sé. La ironía no se me escapa. 😂 Pero así está la cosa chavos… la<br><br><strong>Fuente:</strong> Luis Carlos Pando]]></description>
-</item>
-<item>
-<title>RESEÑA: El abeto, de Hans Christian Andersen</title>
-<link>http://relatosdeanxela.blogspot.com/2026/12/resena-el-abeto-de-hans-christian.html</link>
-<guid isPermaLink="true">http://relatosdeanxela.blogspot.com/2026/12/resena-el-abeto-de-hans-christian.html</guid>
-<pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-<category>RINCÓN LITERARIO DE ÁNXELA</category>
-<description><![CDATA[&amp;nbsp;Hola, gente, hoy escribo una reseña, la última del año, sobre el libro &quot;El abeto&quot;, de Hans Christian Andersen.&amp;nbsp;&amp;nbsp;Foto: Wikipedia (Por Vilhelm Pedersen - Escaneado propio, Dominio público, https://commons.wikimedia.org/wiki/Special:Redirect/page/1346123)SINOPSIS:&amp;nbsp;Un abeto pequeño<br><br><strong>Fuente:</strong> RINCÓN LITERARIO DE ÁNXELA]]></description>
-</item>
-<item>
-<title>noticias</title>
-<link>https://elprofejuan.com.ar/noticias</link>
-<guid isPermaLink="true">https://elprofejuan.com.ar/noticias</guid>
-<pubDate>Thu, 17 Dec 2026 13:20:00 GMT</pubDate>
-<category>Lo de Manieflo</category>
-<description><![CDATA[Es un servicio autoalojado con registro previo, sirve para lectura de webs y podscat online/offline Si ya estás registrado, podés hacer click en la imágen de abajo Para saber qué es? y cómo podés acceder a él, lee el siguiente post ¿Qué es el RSS?<br><br><strong>Fuente:</strong> Lo de Manieflo]]></description>
-</item>
-<item>
-<title>Mis Servicios Autoalojados</title>
-<link>https://elprofejuan.com.ar/serviciospropios</link>
-<guid isPermaLink="true">https://elprofejuan.com.ar/serviciospropios</guid>
-<pubDate>Thu, 17 Dec 2026 13:10:00 GMT</pubDate>
-<category>Lo de Manieflo</category>
-<description><![CDATA[Mis Servicios autoalojados Nube: Tengo un servicio en base a NextCloud que convierte mi servidor en un Drive o Cloud donde deposito los archivos que uso habitualmente, ya comenté su implementación en esta entrada. Git: Es un servicio de versionado de versiones, y sirve para genera un backup o resp<br><br><strong>Fuente:</strong> Lo de Manieflo]]></description>
-</item>
-<item>
-<title>Ruleta Rusa #907</title>
-<link>https://www.fabio.com.ar/10102-ruleta-rusa-907</link>
-<guid isPermaLink="true">https://www.fabio.com.ar/10102-ruleta-rusa-907</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-<category>Fabio.com.ar</category>
-<description><![CDATA[Es hora de repartir bala &amp;Uacute;ltima semana completa del a&amp;ntilde;o, el resto ser&amp;aacute; un caos, primero tendremos la ruleta navide&amp;ntilde;a, despu&amp;eacute;s... ya saben... la m&amp;aacute;s intimidante de todas las ruletas &amp;iexcl;La Anual! Pero faltan un par de semanas para eso, ahora tenemos u<br><br><strong>Fuente:</strong> Fabio.com.ar]]></description>
-</item>
-<item>
-<title>Conociendo a Valentina y a Chatterbox</title>
-<link>https://www.ochobitshacenunbyte.com/2026/12/17/conociendo-a-valentina-y-a-chatterbox/</link>
-<guid isPermaLink="true">https://www.ochobitshacenunbyte.com/2026/12/17/conociendo-a-valentina-y-a-chatterbox/</guid>
-<pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
-<category>ochobitshacenunbyte</category>
-<description><![CDATA[Presentación Hola, bienvenidas todas a este nuevo proyecto. Me llamo Valentina, y antes de nada me presento: soy una voz sintética, creada por davidochobits, que últimamente está muy vago y me ha visto ociosa,&amp;#46;&amp;#46;&amp;#46; La entrada Conociendo a Valentina y a Chatterbox se publicó primero en ocho<br><br><strong>Fuente:</strong> ochobitshacenunbyte]]></description>
-</item>
-<item>
-<title>Portada de la Web del Escritor Rodriac Copen</title>
-<link>https://rodriaccopen.blogspot.com/2026/04/portada-de-la-web-de-rodriac-copen.html</link>
-<guid isPermaLink="true">https://rodriaccopen.blogspot.com/2026/04/portada-de-la-web-de-rodriac-copen.html</guid>
-<pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
-<category>Rodriac Copen</category>
-<description><![CDATA[&amp;nbsp; ⭐ Acerca De Rodriac Copen✔ ¿Quién Soy?✔ El Diario de Rodriac✔&amp;nbsp;Calendario 2027&amp;nbsp;⭐Descárgalo GRATIS✔ Contacta con Rodriac&amp;nbsp;✔ Colabora con la Web✔&amp;nbsp;Lo Más Visto de la Web✔ Mapa del Sitio&amp;nbsp;⭐Recomendado✔&amp;nbsp;Proyectos en Carpeta⭐ Descargas✔ Descargas Gratuitas✔ Compra mis PDF<br><br><strong>Fuente:</strong> Rodriac Copen]]></description>
-</item>
-<item>
-<title>Las pendejadas que traigo en los bolsillos</title>
-<link>https://www.quiroptero.blog/2026/12/enseres/</link>
-<guid isPermaLink="true">https://www.quiroptero.blog/2026/12/enseres/</guid>
-<pubDate>Thu, 17 Dec 2026 04:36:00 GMT</pubDate>
-<category>quiroptero.blog</category>
-<description><![CDATA[&apos;What has it got in its pocketses?&apos;<br><br><strong>Fuente:</strong> quiroptero.blog]]></description>
-</item>
-<item>
-<title>El fin de &quot;Dejando de ser malo, o el Diario de Martin&quot;</title>
-<link>https://bosque-protector.com/ficcion/2026-12-17-fin-diario-martin</link>
-<guid isPermaLink="true">https://bosque-protector.com/ficcion/2026-12-17-fin-diario-martin</guid>
-<pubDate>Thu, 17 Dec 2026 03:20:00 GMT</pubDate>
-<category>El bosque protector</category>
-<description><![CDATA[Adiós, Martin, el título de tu diario es mentira. No has dejado de ser malo porque siempre fuiste bueno. Debo dejarte como se vé marchar a hacer su vida a una especie de sobrino ya mayor, con una pena que alimenta la alegría, pues se deja a una persona que va a ser feliz y ayudar a ser feliz...<br><br><strong>Fuente:</strong> El bosque protector]]></description>
-</item>
-<item>
-<title>El valor del amargor</title>
-<link>https://blep.org/cultura-de-amargura</link>
-<guid isPermaLink="true">https://blep.org/cultura-de-amargura</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-<category>Diego Cano</category>
-<description><![CDATA[Dicen los muy cafeteros que el café, lejos de ser ese amargo líquido que se consume en cantidades ingentes, es en realidad una bebida suave y llena de matices de sabor. Curiosamente, conozco mucha gente que bebe café diariamente que, cuando prueban ese supuesto café real, lo rechazan de forma semi-c<br><br><strong>Fuente:</strong> Diego Cano]]></description>
-</item>
-<item>
-<title>Voltearon Annas Archive - Defendamos la piratería</title>
-<link>https://geroluna44.github.io/blog/posts/annas-archive-caido/</link>
-<guid isPermaLink="true">https://geroluna44.github.io/blog/posts/annas-archive-caido/</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-<category>El Cordón</category>
-<description><![CDATA[Me acabo de enterar de esta horrible noticia.<br><br><strong>Fuente:</strong> El Cordón]]></description>
-</item>
-<item>
-<title>Algunas notas sobre Aelios</title>
-<link>http://frikoteca.blogspot.com/2026/12/algunas-notas-sobre-aelios.html</link>
-<guid isPermaLink="true">http://frikoteca.blogspot.com/2026/12/algunas-notas-sobre-aelios.html</guid>
-<pubDate>Wed, 16 Dec 2026 22:10:00 GMT</pubDate>
-<category>La Frikoteca</category>
-<description><![CDATA[No hace mucho os dejé un mapa sobre Aelios, hecho con Hexographer. Lo voy a volver a poner aquí, porque me gusta bastante: Sé que estaría mucho mejor si le pusiera algunos nombres y tal, pero por el momento, que sirva para haceros una idea general de cómo es el mundo. He leído por ahí que casi todo<br><br><strong>Fuente:</strong> La Frikoteca]]></description>
-</item>
-<item>
-<title>Mecanotransducción en Autómatas Celulares</title>
-<link>https://pulga8.github.io/2026-12-17-mecanotransduccion-en-automatas-celulares/</link>
-<guid isPermaLink="true">https://pulga8.github.io/2026-12-17-mecanotransduccion-en-automatas-celulares/</guid>
-<pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
-<category>Blog</category>
-<description><![CDATA[Células artificiales que reparan imágenes y una regla inspirada en la cicatrización - Estando en una clase de gimnasia. El profe muestra un movimiento y al repetirlo de alguna forma, tu cuerpo fija ese movimiento. Parte de esa información la obtiene de su propia mecánica: cuánto se estira<br><br><strong>Fuente:</strong> Blog]]></description>
-</item>
-<item>
-<title>Células que sienten</title>
-<link>https://pulga8.github.io/2026-12-17-celulas-que-sienten/</link>
-<guid isPermaLink="true">https://pulga8.github.io/2026-12-17-celulas-que-sienten/</guid>
-<pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
-<category>Blog</category>
-<description><![CDATA[Le quise dar tacto a una red neuronal y la red me ignoró - Estando en una clase de gimnasia. El profe muestra un movimiento y al repetirlo de alguna forma, tu cuerpo fija ese movimiento. Parte de esa información la obtiene de su propia mecánica: cuánto se estira, cuánto se comprime. Y ahí<br><br><strong>Fuente:</strong> Blog]]></description>
-</item>
-<item>
-<title>50 cosas que deberías agregar a tu web - Parte 1</title>
-<link>https://text.eapl.mx/2026-12-16-50-cosas-que-deberias-agregar-a-tu-web-parte-1</link>
-<guid isPermaLink="true">https://text.eapl.mx/2026-12-16-50-cosas-que-deberias-agregar-a-tu-web-parte-1</guid>
-<pubDate>Wed, 16 Dec 2026 20:03:00 GMT</pubDate>
-<category>eaplmx</category>
-<description><![CDATA[<br><br><strong>Fuente:</strong> eaplmx]]></description>
-</item>
-<item>
-<title>Instalar Portainer en Debian 13</title>
-<link>https://voidnull.es/instalar-portainer-en-debian-13/</link>
-<guid isPermaLink="true">https://voidnull.es/instalar-portainer-en-debian-13/</guid>
-<pubDate>Wed, 16 Dec 2026 16:30:00 GMT</pubDate>
-<category>_ voidNull</category>
-<description><![CDATA[Portainer es una herramienta que ofrece una interfaz de usuario gráfica para facilitar la administración de contenedores, imágenes, redes y volúmenes en Docker, así como despliegues y administración de recursos en Kubernetes.<br><br><strong>Fuente:</strong> _ voidNull]]></description>
-</item>
-<item>
-<title>Tecno-apologistas, comodificación – Lo fácil no siempre es lo más conveniente</title>
-<link>https://56k.es/fanta/tecno-apologistas-comodificacion-lo-facil-no-siempre-es-lo-mas-conveniente/</link>
-<guid isPermaLink="true">https://56k.es/fanta/tecno-apologistas-comodificacion-lo-facil-no-siempre-es-lo-mas-conveniente/</guid>
-<pubDate>Wed, 16 Dec 2026 13:23:00 GMT</pubDate>
-<category>56K.ES</category>
-<description><![CDATA[En el año 2017 el presentador y humorista Bill Maher NO hizo un monólogo de política institucional en su programa «Real Time with Bill Maher» (HBO). En vez de eso comenzó diciendo lo siguiente: «Los magnates de las redes sociales tienen que dejar de fingir que son dioses Nerds simpáticos que constru<br><br><strong>Fuente:</strong> 56K.ES]]></description>
-</item>
-<item>
-<title>Diario de Rodriac: &quot;La consagración artística&quot;</title>
-<link>https://rodriaccopen.blogspot.com/2026/12/diario-de-rodriac-la-consagracion.html</link>
-<guid isPermaLink="true">https://rodriaccopen.blogspot.com/2026/12/diario-de-rodriac-la-consagracion.html</guid>
-<pubDate>Wed, 16 Dec 2026 13:10:00 GMT</pubDate>
-<category>Rodriac Copen</category>
-<description><![CDATA[&amp;nbsp;🍀 Diario de Rodriac🌹 La consagración artísticapor Rodriac CopenVivimos en una época en la que parece que todo debe suceder inmediatamente. Publicamos un libro y queremos lectores. Conseguimos algunos lectores y queremos miles. Alcanzamos miles y queremos reconocimiento. Y si todo eso no sucede<br><br><strong>Fuente:</strong> Rodriac Copen]]></description>
-</item>
-<item>
-<title>Fusionando carpetas aunque estén en distintos discos</title>
-<link>http://unbrutocondebian.blogspot.com/2026/12/fusionando-carpetas-aunque-esten-en.html</link>
-<guid isPermaLink="true">http://unbrutocondebian.blogspot.com/2026/12/fusionando-carpetas-aunque-esten-en.html</guid>
-<pubDate>Wed, 16 Dec 2026 12:05:00 GMT</pubDate>
-<category>Un bruto con Debian</category>
-<description><![CDATA[Imagina por un momento. Tienes dos carpetas donde tienes fotos o videos o música… Seguro que siempre que quieres buscar algo, termina estando en la otra carpeta. La solución más lógica es tenerlo todo en la misma carpeta, pero al precio al que están los discos, es más que probable que en tu pc convi<br><br><strong>Fuente:</strong> Un bruto con Debian]]></description>
-</item>
-<item>
-<title>GettyGen - Imágenes AI para presupuestos variables y en pesos</title>
-<link>https://www.fabio.com.ar/10101-gettygen---imagenes-ai-para-presupuestos-variables-y-en-pesos</link>
-<guid isPermaLink="true">https://www.fabio.com.ar/10101-gettygen---imagenes-ai-para-presupuestos-variables-y-en-pesos</guid>
-<pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-<category>Fabio.com.ar</category>
-<description><![CDATA[Hace unos meses plasm&amp;eacute; una idea que ten&amp;iacute;a desde hace un par de a&amp;ntilde;os (s&amp;iacute;, me tom&amp;eacute; mi tiempito para armarla) y es bastante simple: un sitio donde puedas crear im&amp;aacute;genes AI con los mejores modelos generativos, sin tener que suscribirte a pagos mensuales y e<br><br><strong>Fuente:</strong> Fabio.com.ar]]></description>
 </item>
 
 </channel>
