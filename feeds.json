@@ -1,5 +1,197 @@
 [
   {
+    "blog": "Memorias de un Técnico Ligero",
+    "titulo": "Salud de los discos con smartmontools",
+    "link": "https://tecnico-ligero.mooo.com/posts/2026/salud-de-los-discos-con-smartmontools.html",
+    "fecha": "18/12/2026 16:34",
+    "contenido": "Por algún motivo desconocido hoy la PC que tiene el servidor nextcloud dockerizado me dejó a gamba y apareció la horrible pantalla de iniframs. Por suerte tenía en otra publicación los comandos que siempre me olvido, pero ahora quise ir más allá y ver la salud de los 2 discos …",
+    "imagen": null
+  },
+  {
+    "blog": "_ voidNull",
+    "titulo": "MA Unblock Jam: juego de puzles muy adictivo",
+    "link": "https://voidnull.es/ma-unblock-jam-juego-de-puzles-muy-adictivo/",
+    "fecha": "18/12/2026 16:30",
+    "contenido": "Juego de lógica libre inspirado en Rush Hour, con 250 niveles, desafíos diarios y funcionamiento sin conexión a Internet.",
+    "imagen": "https://voidnull.es/content/images/2026/03/fdroid-2.png"
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B2·00 · Mapa del bloque 2: Tecnología básica",
+    "link": "https://mareosdeungeek.es/tai-b2-mapa-del-bloque/",
+    "fecha": "18/12/2026 15:15",
+    "contenido": "Mapa del bloque II del temario TAI: sus 6 temas por peso en el test y en el supuesto, cómo pregunta la CPS, el orden de estudio y lo que menos cae.\nLa entrada B2·00 · Mapa del bloque 2: Tecnología básica se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B2·T06 · Inteligencia artificial, inteligencia de negocio y OLAP",
+    "link": "https://mareosdeungeek.es/tai-b2-t06-ia-inteligencia-de-negocio/",
+    "fecha": "18/12/2026 15:00",
+    "contenido": "Temario TAI. Inteligencia artificial: fundamentos, tecnologías, aplicaciones, riesgos y uso ético. Inteligencia de negocio, cuadros de mando, OLTP y OLAP.\nLa entrada B2·T06 · Inteligencia artificial, inteligencia de negocio y OLAP se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B2·T05 · SGBD relacionales, orientados a objetos y NoSQL",
+    "link": "https://mareosdeungeek.es/tai-b2-t05-sgbd-nosql/",
+    "fecha": "18/12/2026 15:00",
+    "contenido": "Temario TAI. Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes.\nLa entrada B2·T05 · SGBD relacionales, orientados a objetos y NoSQL se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B2·T04 · Sistemas operativos: núcleo, procesos, Windows, Unix y Linux, Android e iOS",
+    "link": "https://mareosdeungeek.es/tai-b2-t04-sistemas-operativos/",
+    "fecha": "18/12/2026 15:00",
+    "contenido": "Temario TAI. Sistemas operativos: características y elementos constitutivos. Windows, Unix y Linux. Sistemas operativos para dispositivos móviles.\nLa entrada B2·T04 · Sistemas operativos: núcleo, procesos, Windows, Unix y Linux, Android e iOS se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B2·T03 · Estructuras de datos, algoritmos y formatos: árboles, ordenación, JSON, CSV y PDF",
+    "link": "https://mareosdeungeek.es/tai-b2-t03-estructuras-de-datos-formatos/",
+    "fecha": "18/12/2026 15:00",
+    "contenido": "Temario TAI. Tipos abstractos y estructuras de datos. Organizaciones de ficheros. Algoritmos. Formatos de información y ficheros.\nLa entrada B2·T03 · Estructuras de datos, algoritmos y formatos: árboles, ordenación, JSON, CSV y PDF se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B2·T02 · Periféricos y almacenamiento: RAID, discos, interfaces, conectores, pantallas, impresión y videoconferencia",
+    "link": "https://mareosdeungeek.es/tai-b2-t02-perifericos-almacenamiento/",
+    "fecha": "18/12/2026 15:00",
+    "contenido": "Temario TAI. Periféricos: conectividad y administración. Impresión, almacenamiento, visualización, digitalización y videoconferencia. RAID, SSD, USB y HDMI.\nLa entrada B2·T02 · Periféricos y almacenamiento: RAID, discos, interfaces, conectores, pantallas, impresión y videoconferencia se publicó prim",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "B2·T01 · Informática básica y arquitectura de ordenadores: memoria, CPU, buses, Von Neumann y sistemas de numeración",
+    "link": "https://mareosdeungeek.es/tai-b2-t01-arquitectura-de-ordenadores/",
+    "fecha": "18/12/2026 15:00",
+    "contenido": "Temario TAI. Informática básica. Representación de la información. Sistemas de información. Arquitectura de ordenadores y componentes internos del equipo.\nLa entrada B2·T01 · Informática básica y arquitectura de ordenadores: memoria, CPU, buses, Von Neumann y sistemas de numeración se publicó primer",
+    "imagen": null
+  },
+  {
+    "blog": "El bosque protector",
+    "titulo": "Citas de la web pequeña y el gran mundo, diciembre de 2026",
+    "link": "https://bosque-protector.com/luci/2026-12-18-citas",
+    "fecha": "18/12/2026 14:55",
+    "contenido": "La idea es ir recopilando extractos de textos interesantes que a) se me vengan a la mente, b) las lea por ahí incluyendo, particularmente, c) la pequeña gente de la pequeña Web. ¡Cómo no!",
+    "imagen": null
+  },
+  {
+    "blog": "Interlan",
+    "titulo": "Pensamientos: La regla del 90-9-1",
+    "link": "https://interlan.ec/blog/2026/12/18/pensamientos-la-regla-del-90-9-1/",
+    "fecha": "18/12/2026 14:00",
+    "contenido": "En realidad buscaba un título más escandaloso, pero creo que este es suficiente. Solo meditaba en cómo es tan difícil que la gente interactúe, que el internet muerto llegó a este estado justamente por la necesidad de hacerlo aparentar vivo. Este Post pertenece a la categoría PENSAMIENTOS Este Post n",
+    "imagen": null
+  },
+  {
+    "blog": "Todavía tengo cosas que decir…",
+    "titulo": "¿Qué hiciste?",
+    "link": "https://islaypalabras.com/2026/12/18/que-hiciste/",
+    "fecha": "18/12/2026 13:02",
+    "contenido": "Mucha gente piensa que el trabajo de soporte técnico es aburrido, pero quizás con el tiempo aquí, se den cuenta de que están equivocados. ¿Cómo lo sé? Pues, en otra vida trabajé en soporte técnico y he aprendido que en el mundo del soporte técnico, las cosas que pasan diariamente son más sorprendent",
+    "imagen": "https://2.gravatar.com/avatar/244c09ba6ca835d63ded2a762d7b0a2a6a314f73c4db293deea71f1432e36c16?s=96&d=initials&r=PG"
+  },
+  {
+    "blog": "Fixionauta",
+    "titulo": "",
+    "link": "https://fixionauta.net/2026/12/18/247826/",
+    "fecha": "18/12/2026 12:30",
+    "contenido": "2017 flashback! X-23 lineart by Adam Gorham, digital colors by me.",
+    "imagen": null
+  },
+  {
+    "blog": "Fabio.com.ar",
+    "titulo": "Links de Viernes - #972",
+    "link": "https://www.fabio.com.ar/10103-links-de-viernes---972",
+    "fecha": "18/12/2026 12:00",
+    "contenido": "     Volemos por unos links\nSi, es viernes, seguro que est&aacute;s en cualquiera, pero aqu&iacute; tenemos lo que te va a hacer falta durante el fin de semana que viene, uno que te tiene que preparar para aguantar dos semanas de caos total, navidad y a&ntilde;o nuevo, s&iacute;, este a&ntilde;o es ",
+    "imagen": "https://www.fabio.com.ar/images/reviews37/ldv972.jpg"
+  },
+  {
+    "blog": "CozyKis",
+    "titulo": "Análisis de Winter Whiskers",
+    "link": "https://cozykis.kisworld.es/analisis-de-winter-whiskers/",
+    "fecha": "18/12/2026 11:59",
+    "contenido": "El juego perfecto para coger una taza de té calentito mientras limpiamos la nieve acompañades de musiquilla navideña\nLa entrada Análisis de Winter Whiskers se publicó primero en CozyKis.",
+    "imagen": null
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Sacred Warrior: Rebellion | Un Clásico Inmortal",
+    "link": "https://www.delotroladometal.com.ar/2026/12/18/un-clasico-inmortal/",
+    "fecha": "18/12/2026 11:30",
+    "contenido": "(1988 &#8211; Medusa Records/Intense Records) Siempre decimos que los años ´80 son una de las...\nThe post Sacred Warrior: Rebellion | Un Clásico Inmortal first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
+    "blog": "Victorhck in the free world",
+    "titulo": "Publicado Agama 26",
+    "link": "https://victorhckinthefreeworld.com/2026/12/18/publicado-agama-26/",
+    "fecha": "18/12/2026 10:59",
+    "contenido": "Esta nueva versión del nuevo instalador de openSUSE/SUSE es la última de este año 2026",
+    "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
+  },
+  {
+    "blog": "Mi perra vida",
+    "titulo": "Mi perra vida | Temporada 2026, episodio 51.",
+    "link": "https://miperravida.anacronico.rocks/mi-perra-vida-temporada-2026-episodio-50-2/",
+    "fecha": "18/12/2026 10:55",
+    "contenido": "Doctor Nómada (vigésimo séptima parte)\nLeer la vigésimo sexta parte\nDoctor nómada (vigésimo séptima)\nAntes de salir de la funeraria y aprovechando su excelente atención al cliente, les dejé un sobre con un par de cartas que estaban dirigidas a Leonila y Leonor. Nada más seguro y privado que una hoja",
+    "imagen": "https://miperravida.anacronico.rocks/wp-content/uploads/2026/12/image_2026-12-12_20-26-45-1024x768.jpeg"
+  },
+  {
+    "blog": "_ voidNull",
+    "titulo": "Primeros pasos en Proxmox [Proxmox #5]",
+    "link": "https://voidnull.es/primeros-pasos-en-proxmox/",
+    "fecha": "18/12/2026 08:15",
+    "contenido": "Aprende a realizar las primeras configuraciones de Proxmox VE, gestionar los repositorios y preparar tu nodo mediante el script Post Install de la comunidad.",
+    "imagen": "https://voidnull.es/content/images/2022/01/proxmox.png"
+  },
+  {
+    "blog": "matizeta",
+    "titulo": "Webs que descubrí #8",
+    "link": "https://matizeta.com/2026/12/18/webs-que-descubri-8/",
+    "fecha": "18/12/2026 08:11",
+    "contenido": "Una nueva edición con 10 webs que descubrí y quiero compartir. Formula 1 Dashboard Si te gusta la formula 1 esta web es excelente. Tiene todos los datos estadísticos del a temporada, pudiendo hacer hasta comparativas entre pilotos. Killed by Microsoft Conocía la web que mencionaba los productos que ",
+    "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "Probando demo Exodus",
+    "link": "https://labaudric.net/blog/videojuegos/demo-exodus",
+    "fecha": "18/12/2026 07:12",
+    "contenido": "Ayer probé la demo de Exodus. Me ha sorprendido para bien. Llevamos baaastantes años con chascos unos detrás de otro. Y este tiene pinta de no serlo. No voy a poner mi mano en el fuego por ello, pero al menos: esto no es la impresión que me llevo después de ver... Un puto trailer que tiene 0 gamepla",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7012/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261218%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261218T171211Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=a1b2b0338ad0f9b9e374e59d03b31f22ba3c0a0e3920f493075463ad0a09bd19"
+  },
+  {
+    "blog": "Malagueños originales y libres",
+    "titulo": "Reparar pantalla del móvil que se ha despegado",
+    "link": "https://malagaoriginal.blogspot.com/2026/11/reparar-pantalla-del-movil-que-se-ha.html",
+    "fecha": "18/12/2026 06:46",
+    "contenido": "Llevo unos años intentando superar mi record de duración de un smartphone con mi viejo Red Mi Note 7, pero los años hacen mella en todo y la pantalla se ha terminado despegando.&nbsp;Como veis, la batería no estaba hinchada que es lo primero que uno piensa cuando pasan estas cosas, en cuyo caso habr",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0VFxmP08RAptjy90HSkR4aLcQRUr0l9mnuv0OQxABZ1PIZkJP6oPlYt_l49IYfi9QsyUp_2tCwy7bLYdBhEEjH-WKl6t-P4t6I9uMhorMyzDPQZJdfd36Pn24Gfgz31dy7hmekXZjuCNDCwpTmIHdecqVmkfSZYL7wW3lZLyoeJiJwN3tROFZ3dPa4QE/s72-w640-h480-c/photo_2026-10-02_23-05-28.jpg"
+  },
+  {
+    "blog": "Chancli.dev",
+    "titulo": "He revocado mi certificado digital",
+    "link": "https://chancli.dev/blog/revocar-certificado-digital.html",
+    "fecha": "18/12/2026 00:00",
+    "contenido": "Después de las últimas brechas de seguridad de Redsys y la Agencia Tributaria creo que no queda prácticamente entidad que no haya sufrido un problema de seguridad. Y viendo como va la tendencia, si no lo han sufrido, lo sufrirán :(\nAyer se dió a conocer el de la Agencia Tributaria. Bastante grave.\nN",
+    "imagen": null
+  },
+  {
+    "blog": "Si lo haces, hazlo bien!",
+    "titulo": "Cuando Niri se niega a apagarse",
+    "link": "https://vctrsnts.codeberg.page/posts/2026-12-18-ly-niri-wallpaper/",
+    "fecha": "17/12/2026 23:00",
+    "contenido": "Esto no es Ly, ni SDDM, ni Hyprland, ni Niri, ni systemd, ni los watchdogs... pero de todos ellos hablaremos antes de encontrar al verdadero culpable.",
+    "imagen": null
+  },
+  {
     "blog": "La Madre Que Parió al Pato Negro",
     "titulo": "612. Bienvenidos a mi morada",
     "link": "https://lamadredelpatonegro.blogspot.com/2026/12/612-bienvenidos-mi-morada.html",
@@ -44,7 +236,7 @@
     "titulo": "No dejemos morir al internet mi gente",
     "link": "https://blog.luiscarlospando.com/personal/2026/12/no-dejemos-morir-al-internet-mi-gente/",
     "fecha": "17/12/2026 19:01",
-    "contenido": "Hoy compartí una historia a Instagram que decía, con una tipografía muy seria, que sigo siendo fiel defensor del internet libre, creativo, inusual, juguetón y expresivo. Y que extraño ese internet. Simón, lo publiqué en Instagram. Ya sé. La ironía no se me escapa. 😂 Pero así está la cosa chavos… la ",
+    "contenido": "Hoy compartí una historia a Instagram que decía, con una tipografía muy seria, que sigo siendo fiel defensor del internet libre, creativo, inusual, juguetón y expresivo. Y que extraño ese internet. Simón, lo publiqué en Instagram. Ya sé. La ironía no se me escapa 😂, pero así está la cosa chavos… La ",
     "imagen": null
   },
   {
@@ -293,62 +485,6 @@
     "link": "https://mareosdeungeek.es/tai-b3-t08-accesibilidad-seguridad-desarrollo/",
     "fecha": "16/12/2026 08:00",
     "contenido": "Temario TAI. Accesibilidad, diseño universal y usabilidad. Confidencialidad y disponibilidad en el puesto de usuario. Seguridad en el desarrollo.\nLa entrada B3·T08 · Accesibilidad, usabilidad y seguridad en el desarrollo se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B3·T07 · Aplicaciones web: HTML, CSS, XML y JavaScript",
-    "link": "https://mareosdeungeek.es/tai-b3-t07-aplicaciones-web/",
-    "fecha": "16/12/2026 08:00",
-    "contenido": "Temario TAI. Aplicaciones web: front-end y servidor, multiplataforma y multidispositivo. HTML, XML y derivados. Navegadores, lenguajes web y de script.\nLa entrada B3·T07 · Aplicaciones web: HTML, CSS, XML y JavaScript se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B3·T06 · Cliente/servidor, multicapa y servicios web (SOAP, REST, OpenAPI)",
-    "link": "https://mareosdeungeek.es/tai-b3-t06-cliente-servidor-servicios-web/",
-    "fecha": "16/12/2026 08:00",
-    "contenido": "Temario TAI. Arquitectura de sistemas cliente/servidor y multicapas: componentes y operación. Arquitecturas de servicios web y protocolos asociados.\nLa entrada B3·T06 · Cliente/servidor, multicapa y servicios web (SOAP, REST, OpenAPI) se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B3·T04 · POO, patrones de diseño y UML",
-    "link": "https://mareosdeungeek.es/tai-b3-t04-poo-patrones-uml/",
-    "fecha": "16/12/2026 08:00",
-    "contenido": "Temario TAI. Programación orientada a objetos: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y UML.\nLa entrada B3·T04 · POO, patrones de diseño y UML se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B3·T03 · SQL: consultas, DDL, procedimientos y disparadores",
-    "link": "https://mareosdeungeek.es/tai-b3-t03-sql/",
-    "fecha": "16/12/2026 08:00",
-    "contenido": "Temario TAI. Lenguajes de interrogación de bases de datos. Estándar ANSI SQL. Procedimientos almacenados. Eventos y disparadores.\nLa entrada B3·T03 · SQL: consultas, DDL, procedimientos y disparadores se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B3·T02 · Lenguajes de programación: tipos, operadores, control y subprogramas",
-    "link": "https://mareosdeungeek.es/tai-b3-t02-lenguajes-de-programacion/",
-    "fecha": "16/12/2026 08:00",
-    "contenido": "Temario TAI. Lenguajes de programación: tipos de datos, operadores, condicionales, bucles y recursividad, funciones y parámetros, vectores y registros.\nLa entrada B3·T02 · Lenguajes de programación: tipos, operadores, control y subprogramas se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B3·T01 · Modelado de datos: E/R, modelo relacional y normalización",
-    "link": "https://mareosdeungeek.es/tai-b3-t01-modelado-de-datos/",
-    "fecha": "16/12/2026 08:00",
-    "contenido": "Temario TAI. Modelado de datos: entidades, atributos y relaciones. Diseño de bases de datos lógico y físico. El modelo relacional. Normalización.\nLa entrada B3·T01 · Modelado de datos: E/R, modelo relacional y normalización se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B3·T05 · Java EE/Jakarta EE y .NET",
-    "link": "https://mareosdeungeek.es/tai-b3-t05-java-dotnet/",
-    "fecha": "16/12/2026 08:00",
-    "contenido": "Temario TAI. Java EE/Jakarta EE y .NET: componentes, persistencia y seguridad. Características, lenguajes y funciones de ambos. Desarrollo de interfaces.\nLa entrada B3·T05 · Java EE/Jakarta EE y .NET se publicó primero en Mareos de un geek.",
     "imagen": null
   },
   {
@@ -725,7 +861,7 @@
     "link": "https://labaudric.net/videos/gta",
     "fecha": "13/12/2026 17:28",
     "contenido": " ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261218%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261218T032825Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=f31fee38a6d036c9997f19a7546887633d925ed224b46da4ba8b589d1fbd3b1f"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261218%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261218T171211Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=8450e36acdce5a1511b3d1ed01d3b932722a0a4f09f99ad94f6904863e5045f7"
   },
   {
     "blog": "matizeta",
@@ -910,133 +1046,5 @@
     "fecha": "11/12/2026 19:49",
     "contenido": "Martin, pasa de ser cuidado a cuidar",
     "imagen": null
-  },
-  {
-    "blog": "Victorhck in the free world",
-    "titulo": "Marknote 1.7. Estrenando la nueva edición de bloques",
-    "link": "https://victorhckinthefreeworld.com/2026/12/11/marknote-1-7-estrenando-la-nueva-edicion-de-bloques/",
-    "fecha": "11/12/2026 16:53",
-    "contenido": "Marknote es una aplicación de la comunidad KDE para tomar notas rápidas en formato Markdown pudiéndolas organizar por cuadernos y siempre accesibles en texto plano fuera del propio Marknote",
-    "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
-  },
-  {
-    "blog": "_ voidNull",
-    "titulo": "Instalación de Castafiore con Docker",
-    "link": "https://voidnull.es/instalacion-de-castafiore-con-docker/",
-    "fecha": "11/12/2026 16:30",
-    "contenido": "Castafiore es otro cliente musical de código abierto que permite acceder a nuestra biblioteca de Navidrome utilizando la API Subsonic.",
-    "imagen": "https://voidnull.es/content/images/2022/01/docker.png"
-  },
-  {
-    "blog": "Interlan",
-    "titulo": "Pensamientos: Se los dejamos en bandeja de plata",
-    "link": "https://interlan.ec/blog/2026/12/11/pensamientos-se-lo-dejamos-en-bandeja-de-plata/",
-    "fecha": "11/12/2026 14:00",
-    "contenido": "Hace mucho que existen movimientos en contra de los grandes monopolios, pero en teoría vivimos en un mundo democrático con derecho a elegir. El problema es que elegimos desde la comodidad. El self-hosting es caro y exige conocimientos técnicos que funcionan como una barrera de entrada. Frente a esa ",
-    "imagen": null
-  },
-  {
-    "blog": "Victorhck in the free world",
-    "titulo": "#openSUSE Tumbleweed revisión de la semana 50 de 2026",
-    "link": "https://victorhckinthefreeworld.com/2026/12/11/opensuse-tumbleweed-revision-de-la-semana-50-de-2026/",
-    "fecha": "11/12/2026 13:57",
-    "contenido": "Tumbleweed es una distribución de GNU/Linux \"Rolling Release\" o de actualización contínua. Aquí puedes estar al tanto de las últimas novedades.",
-    "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
-  },
-  {
-    "blog": "Todavía tengo cosas que decir…",
-    "titulo": "¿Qué pasa?",
-    "link": "https://islaypalabras.com/2026/12/11/que-pasa/",
-    "fecha": "11/12/2026 13:40",
-    "contenido": "Si has tenido clases de idiomas, sabes que hay muchas conversaciones sobre cosas aburridas. Es común aprender cómo pedir un cafecito, pedir ayuda, preguntar por direcciones, decir “lo siento”, “perdón” y “disculpa”. Claro, estas cosas son importantes, pero el mundo no existe solo en un café o restau",
-    "imagen": "https://2.gravatar.com/avatar/244c09ba6ca835d63ded2a762d7b0a2a6a314f73c4db293deea71f1432e36c16?s=96&d=initials&r=PG"
-  },
-  {
-    "blog": "Eitán el Mago",
-    "titulo": "Ulfvernhorn",
-    "link": "https://www.eitanelmago.gal/2026/12/ulfvernhorn.html",
-    "fecha": "11/12/2026 13:26",
-    "contenido": "Once soldados aburridos, pertenecientes al Martillo de Hierro (el gran ejército de los enanos) y olvidados en una fortaleza helada tras el Ragnarök, deciden comprobar si el cuerno mágico que custodian sigue funcionando.¡Barbas firmes!\n\n&amp;&amp;&amp;",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh76aewzdmVEXzedmaDlloeoZiVlluYYYREz2frL2aIfpYIEEDtqbvT6RtlCas_LVxWQJvck8-KAbXQ1WMo4X2zMtA4gziwF28HGIqaLqea_Im6q19FYLFk2qBFWFJKho9j_POa2b0HPrUYbtxpI1Dd5PotEOoBfBRjEq-2LFksoLbHoUyxj7Pggl6owyg/s72-c/fantasy-blog-chapter-cover.jpg"
-  },
-  {
-    "blog": "eaplmx",
-    "titulo": "re: Pedir disculpas",
-    "link": "https://text.eapl.mx/2026-12-11-re-pedir-disculpas",
-    "fecha": "11/12/2026 12:54",
-    "contenido": "",
-    "imagen": null
-  },
-  {
-    "blog": "CozyKis",
-    "titulo": "Análisis de The Last Winter Knight",
-    "link": "https://cozykis.kisworld.es/analisis-de-the-last-winter-knight/",
-    "fecha": "11/12/2026 12:13",
-    "contenido": "Una historia oscura en la que no solo tendremos que descubrir quienes somos, también el pasado de nuestra familia\nLa entrada Análisis de The Last Winter Knight se publicó primero en CozyKis.",
-    "imagen": null
-  },
-  {
-    "blog": "Fabio.com.ar",
-    "titulo": "Links de Viernes - #971",
-    "link": "https://www.fabio.com.ar/10098-links-de-viernes---971",
-    "fecha": "11/12/2026 12:00",
-    "contenido": "     Los links te abren el mundo\n\nLlegamos al viernes! Semanita corta, pero no por eso sin links, nah, para nada, hay de todo para ver y leer este finde y, entre calor y calor, pueden darse un momento para ustedes y olvidarse de los problemas cotidianos, disfruten de los links!&nbsp;Y si te parecen ",
-    "imagen": "https://www.fabio.com.ar/images/reviews37/ldv971.jpg"
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Sacerdotes Y Una Huella Difícil De Borrar | Un Pensamiento Urbano",
-    "link": "https://www.delotroladometal.com.ar/2026/12/11/un-pensamiento-urbano/",
-    "fecha": "11/12/2026 10:35",
-    "contenido": "El primer recuerdo que llega a mi mente proviene del festival &#8220;Cristo Rock&#8221;, si mal...\nThe post Sacerdotes Y Una Huella Difícil De Borrar | Un Pensamiento Urbano first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
-    "blog": "Mi perra vida",
-    "titulo": "Mi perra vida | Temporada 2026, episodio 50.",
-    "link": "https://miperravida.anacronico.rocks/mi-perra-vida-temporada-2026-episodio-50/",
-    "fecha": "11/12/2026 10:21",
-    "contenido": "Doctor Nómada (vigésimo sexta parte)\nLeer la vigésimo quinta parte\nDoctor Nómada (vigésimo sexta)\nApenas nos comenzamos a mover, me acomodé entre mi asiento y el contiguo, recostarme parecía extraño, pero le dije al chofer que estaba muy cansado, él, tan sólo asintió. Saqué la frazada que me había d",
-    "imagen": "https://miperravida.anacronico.rocks/wp-content/uploads/2026/12/2026-10-08-23-22-55-198-768x1024-1.jpg"
-  },
-  {
-    "blog": "matizeta",
-    "titulo": "El problema de las redes (y porque nunca me sentí cómodo dentro de ellas)",
-    "link": "https://matizeta.com/2026/12/11/el-problema-de-las-redes-y-porque-nunca-me-senti-comodo-dentro-de-ellas/",
-    "fecha": "11/12/2026 08:50",
-    "contenido": "El post de Manuel Moreale sobre redes sociales privadas me dio a pensar sobre la exposición de las redes sociales y cuál es esa incomodidad que siento ante cierta exposición. Publicás un foto en una fiesta con tus amigos.. ¿realmente quieres que lo que subas lo vea un compañero de trabajo, un famili",
-    "imagen": null
-  },
-  {
-    "blog": "_ voidNull",
-    "titulo": "Instalación de Zabbix 8.x en Debian 13",
-    "link": "https://voidnull.es/instalacion-de-zabbix-8-x-en-debian-13/",
-    "fecha": "11/12/2026 08:10",
-    "contenido": "Zabbix es un software de monitoreo de infraestructura bajo licencia GPLv3, muy popular y con muchas funcionalidades desarrollado en PHP.",
-    "imagen": "https://voidnull.es/content/images/2022/01/zabbix.png"
-  },
-  {
-    "blog": "PanicError",
-    "titulo": "El blog cumple 5 años",
-    "link": "http://panicerror.org/blog/quinto-aniversario.md.html",
-    "fecha": "11/12/2026 07:30",
-    "contenido": "Este mes de diciembre se cumplen 5 años desde que abrí el blog y comencé de nuevo a escribir. Durante este tiempo parece que no ha cambiado nada y sin embargo, mi vida personal si ha tenido suficientes altibajos como para que los temas sobre los que me plantee escribir y sobre los que últimamente es",
-    "imagen": null
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "El diario de Guille",
-    "link": "https://bosque.neocities.org/ficcion/2026-12-11-diario-guille-ficcion",
-    "fecha": "11/12/2026 05:57",
-    "contenido": "Una nueva obra de ficción post-apocalíptica, pero con esperanza",
-    "imagen": null
-  },
-  {
-    "blog": "Malagueños originales y libres",
-    "titulo": "1984, el emulador de Amstrad CPC",
-    "link": "https://malagaoriginal.blogspot.com/2026/11/1984-el-emulador-de-amstrad-cpc.html",
-    "fecha": "11/12/2026 05:52",
-    "contenido": "1984, por el nombre podíamos pensar que se trata de un programa de privacidad por la famosa novela de Orwell, pero no, se trata de un nuevo emulador de Amstrad CPC, toma el nombre del año de los primeros CPC que se comercializaron.Este emulador soporta:Medios: imágenes DSK, CDT, etc...&nbsp;Interfac",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjr53lGL4bPup8bNHx5R1IElkDpy722pHcJ6PfNbazVevINwVoUwgcnAr2Yw4T5eDvxBlJuPgwy_BSE8XMuPXF1g4YJWp2lyDhVpcgkeXAcpMiACxtd6Cw70kRpuvcHnKvqXi28Q_XEx9MdnBwCZ8a0fcZ-4e3g3NMl9rHx4XgyW1dqtuuIc17tGxvGBqY/s72-c/1984.png"
   }
 ]
