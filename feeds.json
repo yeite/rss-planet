@@ -1,19 +1,139 @@
 [
   {
+    "blog": "El bosque protector",
+    "titulo": "Programita chiquito para añadir una entrada nueva a un feed atom",
+    "link": "https://bosque-protector.com/code/2026-12-19-crea-entrada-atom.html",
+    "fecha": "19/12/2026 15:47",
+    "contenido": "Un sencillo script de python que usa Jinja2. Ver título.",
+    "imagen": null
+  },
+  {
+    "blog": "Aquí Radio Rebelde!",
+    "titulo": "El fin de año, sin pan dulce",
+    "link": "https://www.radiorebelde.org/el-fin-de-ano-sin-pan-dulce/",
+    "fecha": "19/12/2026 14:59",
+    "contenido": "En el hemisferio que Washington reclama, ya no se gobiernan países: se administran capturas.",
+    "imagen": "https://www.radiorebelde.org/content/images/2026-12/el-fin-de-ano-tambien-se-administra.png"
+  },
+  {
+    "blog": "Eitán el Mago",
+    "titulo": "Pintor Nevado GL",
+    "link": "https://www.eitanelmago.gal/2026/12/pintor-nevado-gl.html",
+    "fecha": "19/12/2026 14:56",
+    "contenido": "Na praza hai un boneco de neve do que caen pingas que reflicten cores. Só os nenos parecen ver que hai maxia niso. Unha fada diminuta que \"deten o tempo un pouquiño\" garda un segredo que ninguén máis quere lembrar.\n\n\n\n\n  ❄❅❆❄❅❆\n  \n  \n    Pintor Nevado\n    🎄 ❄ 🎄\n  \n\n  \n    Na primeira mañá de decembr",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbnwC2fcF1734xR8SwcJ18JG8VKWvvglyqW7S006QVk6KQmdnCkJttcIbhOBU4MgCTWZfnQDmj1hjp_DGmQ_GYYsj708C923KlWM3KYvQLr-Jj-ifHKf7NouJJ9ZxdA7wmZy61gGGCYHBMVt1ApkONUYq9Hnx0ZwVlyLPZm5GmJYZZQ0KUdNUGaKvD4UA/s72-c/pintornevadopng.png"
+  },
+  {
+    "blog": "Sin nombre",
+    "titulo": "¿Dónde está el escritor?",
+    "link": "https://martinvukovic.com/posts/2026/12-19-escritor.html",
+    "fecha": "19/12/2026 14:30",
+    "contenido": "El camino hacia el descanso.",
+    "imagen": null
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Nuevo Disco Y Festival Light The Dark | Se Viene Un 2027 Cargado Para Angelic Forces",
+    "link": "https://www.delotroladometal.com.ar/2026/12/19/se-viene-un-2027-cargado-para-angelic-forces/",
+    "fecha": "19/12/2026 12:00",
+    "contenido": "Formados en 2015, la banda holandesa Angelic Forces viene mostrando desde hace varios años el...\nThe post Nuevo Disco Y Festival Light The Dark | Se Viene Un 2027 Cargado Para Angelic Forces first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 2 videos en Stellar Blade",
+    "link": "https://labaudric.net/videos/stellar-blade",
+    "fecha": "19/12/2026 10:54",
+    "contenido": " ",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7015/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261219%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261219T162050Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=5c513bcfbdbf23299eb21c487a527fe686159f51555c7c710dc4ff0f13e42c72"
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales del TAI: índice",
+    "link": "https://mareosdeungeek.es/tai-anexo-preguntas-oficiales/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Índice del anexo de preguntas oficiales del TAI: 871 preguntas de 2014 a 2026 en siete entradas, cómo estudiar desde la pregunta y cómo cambió el examen.\nLa entrada Anexo · Preguntas oficiales del TAI: índice se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales de 2026, acceso libre (mayo)",
+    "link": "https://mareosdeungeek.es/tai-anexo-2026-libre/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Las 135 preguntas oficiales del TAI de acceso libre de mayo de 2026 (modelo A), con la respuesta de la plantilla definitiva y dónde se explican.\nLa entrada Anexo · Preguntas oficiales de 2026, acceso libre (mayo) se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales de 2026, acceso libre (llamamiento extraordinario)",
+    "link": "https://mareosdeungeek.es/tai-anexo-2026-libre-extraordinario/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Las 135 preguntas oficiales del TAI de julio de 2026, llamamiento extraordinario: respuesta de la plantilla definitiva y dónde se estudia cada una.\nLa entrada Anexo · Preguntas oficiales de 2026, acceso libre (llamamiento extraordinario) se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales de 2024, acceso libre",
+    "link": "https://mareosdeungeek.es/tai-anexo-2024-libre/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Las 135 preguntas oficiales del TAI de acceso libre de 2024, con la respuesta de la plantilla definitiva y el apartado del temario donde se explican.\nLa entrada Anexo · Preguntas oficiales de 2024, acceso libre se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales de 2022, acceso libre",
+    "link": "https://mareosdeungeek.es/tai-anexo-2022-libre/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Las 135 preguntas oficiales del TAI de 2022, acceso libre: respuesta de la plantilla definitiva, las seis anuladas explicadas y dónde se estudia cada una.\nLa entrada Anexo · Preguntas oficiales de 2022, acceso libre se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales de 2019, promoción interna",
+    "link": "https://mareosdeungeek.es/tai-anexo-2019-pi/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Las 85 preguntas oficiales del TAI de promoción interna de 2019, con la respuesta de la plantilla definitiva y el apartado del temario donde se explican.\nLa entrada Anexo · Preguntas oficiales de 2019, promoción interna se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales de 2019, acceso libre",
+    "link": "https://mareosdeungeek.es/tai-anexo-2019-libre/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Las 135 preguntas oficiales del TAI de 2019, acceso libre, con la respuesta de la plantilla definitiva y el apartado del temario donde se explica cada una.\nLa entrada Anexo · Preguntas oficiales de 2019, acceso libre se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales de 2014, promoción interna",
+    "link": "https://mareosdeungeek.es/tai-anexo-2014-pi/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Las 111 preguntas oficiales del TAI de promoción interna de 2014, con la respuesta de la plantilla definitiva y el apartado del temario donde se explican.\nLa entrada Anexo · Preguntas oficiales de 2014, promoción interna se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "pedrolr blog",
+    "titulo": "Enlaces que me he guardado en los últimos días (2026-12-19)",
+    "link": "https://pedrolr.es/blog/enlaces-que-me-he-guardado-en-los-ultimos-15-dias-2026-12-09/",
+    "fecha": "19/12/2026 07:58",
+    "contenido": "Pongo los enlaces según esas categorías con un desplegable abierto (con summary y details para que se puedan colapsar) y el número total de enlaces. Para cada enlace añado el título con el que me lo guardo tipo hiperenlace (llevan target=\"_blank\" y rel=\"noopener noreferrer\"), y entre paréntesis la p",
+    "imagen": null
+  },
+  {
+    "blog": "Rodriac Copen",
+    "titulo": "Portada de la Web del Escritor Rodriac Copen",
+    "link": "https://rodriaccopen.blogspot.com/2026/04/portada-de-la-web-de-rodriac-copen.html",
+    "fecha": "19/12/2026 06:00",
+    "contenido": "&nbsp; ⭐ Acerca De Rodriac Copen✔ ¿Quién Soy?✔ El Diario de Rodriac✔&nbsp;Calendario 2027&nbsp;⭐Descárgalo GRATIS✔ Contacta con Rodriac&nbsp;✔ Colabora con la Web✔&nbsp;Lo Más Visto de la Web✔ Mapa del Sitio&nbsp;⭐Recomendado✔&nbsp;Proyectos en Carpeta⭐ Descargas✔ Descargas Gratuitas✔ Compra mis PDF",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlz2atQN9zlqvt7Cn27q5INM-LdWN3VhvP-cFASD98E5aF4-fhjNDSZhIgxRhv4t0APvMSDl186xJfFHtto86Qs-gkHqKweZIayLRNtmi6OqvnVzxl07CKZx_FWwM9ZDXVcq_-yR6re-Bnus5Zb12gpsdp9Geg28rXSvPf1I5SVd_dZLjY438M_IlaaY0/s72-c/Portada%20General%20650px.jpg"
+  },
+  {
     "blog": "CozyKis",
     "titulo": "Rebajas de Invierno de Steam",
     "link": "https://cozykis.kisworld.es/rebajas-de-invierno-de-steam/",
     "fecha": "18/12/2026 18:56",
     "contenido": "Todos los juegos por menos de 5€ que podrás encontrar en las rebajas de Invierno en Steam\nLa entrada Rebajas de Invierno de Steam se publicó primero en CozyKis.",
     "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "audric subió I. Stellar Blade - Intro hasta el primer campamento en Stellar Blade",
-    "link": "https://labaudric.net/videos/stellar-blade/7014",
-    "fecha": "18/12/2026 18:55",
-    "contenido": "",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7014/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261219%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261219T032328Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=90eb22b052037bcca10ba44748596512395abcae5525b276a3a911c0bab343aa"
   },
   {
     "blog": "Victorhck in the free world",
@@ -40,6 +160,14 @@
     "imagen": "https://voidnull.es/content/images/2026/03/fdroid-2.png"
   },
   {
+    "blog": "Rodriac Copen",
+    "titulo": "La SciFi Que Nadie Te Contó: \"Ninfa de la Oscuridad\"",
+    "link": "https://rodriaccopen.blogspot.com/2026/12/la-scifi-que-nadie-te-conto-ninfa-de-la.html",
+    "fecha": "18/12/2026 15:17",
+    "contenido": "&nbsp;☀️ La SciFi Que Nadie Te Contó / Arqueología Literaria🌹 Ninfa de la Oscuridad&nbsp;por Rodriac Copen&nbsp;¿Por qué rescatar \"Nymph of Darkness\"?Hay trabajos que uno emprende por curiosidad y termina convirtiendo en pequeñas expediciones arqueológicas. Este es uno de ellos.Elegí \"Ninfa de la Os",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAnbmjPLjcZruVkVxEdC9O_zOQHktvukpPp3ifNvb2bNDHvd476F-p1k3gRCc8hYrmwwC8GOl8miBalTmg1k0skp6Z_lQoIqgTZbgx8TN8qf39sDJrsMUtIUoZ2nIiTtSL8dvQvODC7K6vRfJdrmgqR6hkedv0hBgKBdGf8b-nZfyrrQkf0SYQ0qpxGIE/s72-c/Blogger.jpg"
+  },
+  {
     "blog": "Mareos de un geek",
     "titulo": "B2·00 · Mapa del bloque 2: Tecnología básica",
     "link": "https://mareosdeungeek.es/tai-b2-mapa-del-bloque/",
@@ -53,46 +181,6 @@
     "link": "https://mareosdeungeek.es/tai-b2-t06-ia-inteligencia-de-negocio/",
     "fecha": "18/12/2026 15:00",
     "contenido": "Temario TAI. Inteligencia artificial: fundamentos, tecnologías, aplicaciones, riesgos y uso ético. Inteligencia de negocio, cuadros de mando, OLTP y OLAP.\nLa entrada B2·T06 · Inteligencia artificial, inteligencia de negocio y OLAP se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B2·T05 · SGBD relacionales, orientados a objetos y NoSQL",
-    "link": "https://mareosdeungeek.es/tai-b2-t05-sgbd-nosql/",
-    "fecha": "18/12/2026 15:00",
-    "contenido": "Temario TAI. Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes.\nLa entrada B2·T05 · SGBD relacionales, orientados a objetos y NoSQL se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B2·T04 · Sistemas operativos: núcleo, procesos, Windows, Unix y Linux, Android e iOS",
-    "link": "https://mareosdeungeek.es/tai-b2-t04-sistemas-operativos/",
-    "fecha": "18/12/2026 15:00",
-    "contenido": "Temario TAI. Sistemas operativos: características y elementos constitutivos. Windows, Unix y Linux. Sistemas operativos para dispositivos móviles.\nLa entrada B2·T04 · Sistemas operativos: núcleo, procesos, Windows, Unix y Linux, Android e iOS se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B2·T03 · Estructuras de datos, algoritmos y formatos: árboles, ordenación, JSON, CSV y PDF",
-    "link": "https://mareosdeungeek.es/tai-b2-t03-estructuras-de-datos-formatos/",
-    "fecha": "18/12/2026 15:00",
-    "contenido": "Temario TAI. Tipos abstractos y estructuras de datos. Organizaciones de ficheros. Algoritmos. Formatos de información y ficheros.\nLa entrada B2·T03 · Estructuras de datos, algoritmos y formatos: árboles, ordenación, JSON, CSV y PDF se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B2·T02 · Periféricos y almacenamiento: RAID, discos, interfaces, conectores, pantallas, impresión y videoconferencia",
-    "link": "https://mareosdeungeek.es/tai-b2-t02-perifericos-almacenamiento/",
-    "fecha": "18/12/2026 15:00",
-    "contenido": "Temario TAI. Periféricos: conectividad y administración. Impresión, almacenamiento, visualización, digitalización y videoconferencia. RAID, SSD, USB y HDMI.\nLa entrada B2·T02 · Periféricos y almacenamiento: RAID, discos, interfaces, conectores, pantallas, impresión y videoconferencia se publicó prim",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B2·T01 · Informática básica y arquitectura de ordenadores: memoria, CPU, buses, Von Neumann y sistemas de numeración",
-    "link": "https://mareosdeungeek.es/tai-b2-t01-arquitectura-de-ordenadores/",
-    "fecha": "18/12/2026 15:00",
-    "contenido": "Temario TAI. Informática básica. Representación de la información. Sistemas de información. Arquitectura de ordenadores y componentes internos del equipo.\nLa entrada B2·T01 · Informática básica y arquitectura de ordenadores: memoria, CPU, buses, Von Neumann y sistemas de numeración se publicó primer",
     "imagen": null
   },
   {
@@ -181,7 +269,7 @@
     "link": "https://labaudric.net/blog/videojuegos/demo-exodus",
     "fecha": "18/12/2026 07:12",
     "contenido": "Ayer probé la demo de Exodus. Me ha sorprendido para bien. Llevamos baaastantes años con chascos unos detrás de otro. Y este tiene pinta de no serlo. No voy a poner mi mano en el fuego por ello, pero al menos: esto no es la impresión que me llevo después de ver... Un puto trailer que tiene 0 gamepla",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7012/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261219%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261219T032328Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=9b37b1619aa165f6e821cd614f69dbfa5ef6935ddf54d2bbd13b1cf506aa1b52"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7012/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261219%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261219T162050Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=ba4f64808e9d36cc1091bc647f6d36dc576e89cacca4d4a7f2104101d10adc3b"
   },
   {
     "blog": "Malagueños originales y libres",
@@ -294,14 +382,6 @@
     "fecha": "17/12/2026 08:00",
     "contenido": "Presentación Hola, bienvenidas todas a este nuevo proyecto. Me llamo Valentina, y antes de nada me presento: soy una voz sintética, creada por davidochobits, que últimamente está muy vago y me ha visto ociosa,&#46;&#46;&#46;\nLa entrada Conociendo a Valentina y a Chatterbox se publicó primero en ocho",
     "imagen": null
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "Portada de la Web del Escritor Rodriac Copen",
-    "link": "https://rodriaccopen.blogspot.com/2026/04/portada-de-la-web-de-rodriac-copen.html",
-    "fecha": "17/12/2026 06:00",
-    "contenido": "&nbsp; ⭐ Acerca De Rodriac Copen✔ ¿Quién Soy?✔ El Diario de Rodriac✔&nbsp;Calendario 2027&nbsp;⭐Descárgalo GRATIS✔ Contacta con Rodriac&nbsp;✔ Colabora con la Web✔&nbsp;Lo Más Visto de la Web✔ Mapa del Sitio&nbsp;⭐Recomendado✔&nbsp;Proyectos en Carpeta⭐ Descargas✔ Descargas Gratuitas✔ Compra mis PDF",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlz2atQN9zlqvt7Cn27q5INM-LdWN3VhvP-cFASD98E5aF4-fhjNDSZhIgxRhv4t0APvMSDl186xJfFHtto86Qs-gkHqKweZIayLRNtmi6OqvnVzxl07CKZx_FWwM9ZDXVcq_-yR6re-Bnus5Zb12gpsdp9Geg28rXSvPf1I5SVd_dZLjY438M_IlaaY0/s72-c/Portada%20General%20650px.jpg"
   },
   {
     "blog": "quiroptero.blog",
@@ -472,35 +552,11 @@
     "imagen": null
   },
   {
-    "blog": "Mareos de un geek",
-    "titulo": "B3·00 · Mapa del bloque 3: Desarrollo de sistemas",
-    "link": "https://mareosdeungeek.es/tai-b3-mapa-del-bloque/",
-    "fecha": "16/12/2026 08:10",
-    "contenido": "Mapa del bloque III del temario TAI: sus 9 temas por peso en el test y en el supuesto, cómo pregunta la CPS, el orden de estudio y lo que menos cae.\nLa entrada B3·00 · Mapa del bloque 3: Desarrollo de sistemas se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
     "blog": "Guillermo Latorre | Feed RSS",
     "titulo": "La enmierdificación de los buscadores",
     "link": "https://guillermolatorre.com/clips/la-enmierdificacion-de-los-buscadores",
     "fecha": "16/12/2026 08:00",
     "contenido": "Un buen repaso al estado actual de los buscadores, con un panorama poco alentador. Nombra a Google, Bing, DuckDuckGo, Ecosia, Qwant, Brave Search y Kagi, y ninguno sale bien parado: unos saturados de anuncios y de resúmenes de IA, otros dependen de los grandes y otros arrastran decisiones difíciles ",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B3·T09 · Metodologías, pruebas y control de versiones",
-    "link": "https://mareosdeungeek.es/tai-b3-t09-metodologias-pruebas-git/",
-    "fecha": "16/12/2026 08:00",
-    "contenido": "Temario TAI. Repositorios, código y documentación. Metodologías clásicas y ágiles. Integración continua, pruebas y control de versiones.\nLa entrada B3·T09 · Metodologías, pruebas y control de versiones se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B3·T08 · Accesibilidad, usabilidad y seguridad en el desarrollo",
-    "link": "https://mareosdeungeek.es/tai-b3-t08-accesibilidad-seguridad-desarrollo/",
-    "fecha": "16/12/2026 08:00",
-    "contenido": "Temario TAI. Accesibilidad, diseño universal y usabilidad. Confidencialidad y disponibilidad en el puesto de usuario. Seguridad en el desarrollo.\nLa entrada B3·T08 · Accesibilidad, usabilidad y seguridad en el desarrollo se publicó primero en Mareos de un geek.",
     "imagen": null
   },
   {
@@ -877,7 +933,7 @@
     "link": "https://labaudric.net/videos/gta",
     "fecha": "13/12/2026 17:28",
     "contenido": " ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261219%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261219T032328Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=fe8120a41fa6f478ed723b467ce226ba6f77567d7c80bc8a55a5d2682c62d1ad"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261219%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261219T162050Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=28841974ddd9394005492831dd16f15e49511eae5fd55ac66a432a4c3182b53a"
   },
   {
     "blog": "matizeta",
@@ -998,37 +1054,5 @@
     "fecha": "12/12/2026 17:10",
     "contenido": "Al imperio no le sirve un Mercosur vivo: le sirve el cadáver, porque del cadáver se desuellan los países de a uno.",
     "imagen": "https://www.radiorebelde.org/content/images/2026-12/thumb-mercosur-muerto.png"
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Jernlov: Redemption | El Moño Final De Una Trilogía",
-    "link": "https://www.delotroladometal.com.ar/2026/12/12/el-mono-final-de-una-trilogia/",
-    "fecha": "12/12/2026 10:35",
-    "contenido": "(2026 &#8211; Nordic Mission) Y si, Jernlov lo hizo de vuelta. Si su anterior álbum...\nThe post Jernlov: Redemption | El Moño Final De Una Trilogía first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
-    "blog": "CozyKis",
-    "titulo": "Análisis de Sushi On Wheels",
-    "link": "https://cozykis.kisworld.es/analisis-de-sushi-on-wheels/",
-    "fecha": "12/12/2026 10:24",
-    "contenido": "Acabamos de heredar el puesto de sushi de nuestra abuela, de nosotres dependerá que vuelva a recuperar su esplendor\nLa entrada Análisis de Sushi On Wheels se publicó primero en CozyKis.",
-    "imagen": null
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "DSM 40 La competición nacional",
-    "link": "https://diario-martin.neocities.org/cap40",
-    "fecha": "12/12/2026 07:19",
-    "contenido": "Martin participa en la competición nacional, pero nada va como debería ir",
-    "imagen": null
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "Bajo la manta, haiku",
-    "link": "https://bosque.neocities.org/poemas/#bajo-manta",
-    "fecha": "12/12/2026 04:22",
-    "contenido": "Bajo la manta - Las llamas crepitan - Hasta resurgir",
-    "imagen": null
   }
 ]
