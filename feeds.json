@@ -1,5 +1,37 @@
 [
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Kamikaze: 3 | Un Acto De Justicia",
+    "link": "https://www.delotroladometal.com.ar/2026/12/20/un-acto-de-justicia/",
+    "fecha": "20/12/2026 11:08",
+    "contenido": "(1991/2026 &#8211; 2M Producciones) Kamikaze es una de las grandes bandas de Argentina. Parte fundamental...\nThe post Kamikaze: 3 | Un Acto De Justicia first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Bitchat: mensajería sin Internet",
+    "link": "https://mareosdeungeek.es/bitchat/",
+    "fecha": "20/12/2026 09:00",
+    "contenido": "Bitchat, la aplicación de mensajería de Jack Dorsey que funciona por Bluetooth, sin Internet ni cuentas: qué es, cómo funciona y dónde se ha usado.\nLa entrada Bitchat: mensajería sin Internet se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Pepógrafo",
+    "titulo": "Las cosas que me gustan ya no huelen como antes",
+    "link": "https://pepografo.com/la-verdad-es-que-mi-amigo/",
+    "fecha": "20/12/2026 08:00",
+    "contenido": "Camilo se jubila y decide recuperar las ilusiones de su infancia. Un relato con humor sobre el paso del tiempo y las cosas que no hicimos cuando tocaba.\nLa entrada Las cosas que me gustan ya no huelen como antes se publicó primero en Pepógrafo.",
+    "imagen": "https://i0.wp.com/pepografo.com/wp-content/uploads/2026/12/camilo-triciclo.jpg?fit=1600%2C900&ssl=1"
+  },
+  {
+    "blog": "El bosque protector",
+    "titulo": "Poemas - Velo de nieblas",
+    "link": "https://bosque-protector.com/poemas/",
+    "fecha": "20/12/2026 03:29",
+    "contenido": "Añado el Haikú «velo de nieblas».",
+    "imagen": null
+  },
+  {
     "blog": "Si lo haces, hazlo bien!",
     "titulo": "Más tiburones que peces",
     "link": "https://vctrsnts.codeberg.page/posts/2026-12-20-opinion-semana/",
@@ -29,7 +61,7 @@
     "link": "https://labaudric.net/videos/stellar-blade",
     "fecha": "19/12/2026 20:44",
     "contenido": "   ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7025/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261220%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261220T030256Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=10e921df6b571ad02cb98fd10763ffb74879c11abd4a082abf409fb9fd94e717"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7025/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261220%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261220T163612Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=0b7c1bd30ad6ef706b7c2a91737c7182d0dee76629bf5cccc3ddb3c4cda871e0"
   },
   {
     "blog": "labaudric",
@@ -164,7 +196,7 @@
     "titulo": "Enlaces que me he guardado en los últimos días (2026-12-19)",
     "link": "https://pedrolr.es/blog/enlaces-que-me-he-guardado-en-los-ultimos-15-dias-2026-12-09/",
     "fecha": "19/12/2026 07:58",
-    "contenido": "Pongo los enlaces según esas categorías con un desplegable abierto (con summary y details para que se puedan colapsar) y el número total de enlaces. Para cada enlace añado el título con el que me lo guardo tipo hiperenlace (llevan target=\"_blank\" y rel=\"noopener noreferrer\"), y entre paréntesis la p",
+    "contenido": "Pongo los enlaces según unas categorías con un desplegable abierto (con summary y details para que se puedan colapsar) y el número total de enlaces. Para cada enlace añado el título con el que me lo guardo tipo hiperenlace (llevan target=\"_blank\" y rel=\"noopener noreferrer\"), y entre paréntesis la p",
     "imagen": null
   },
   {
@@ -221,14 +253,6 @@
     "link": "https://mareosdeungeek.es/tai-b2-mapa-del-bloque/",
     "fecha": "18/12/2026 15:15",
     "contenido": "Mapa del bloque II del temario TAI: sus 6 temas por peso en el test y en el supuesto, cómo pregunta la CPS, el orden de estudio y lo que menos cae.\nLa entrada B2·00 · Mapa del bloque 2: Tecnología básica se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B2·T06 · Inteligencia artificial, inteligencia de negocio y OLAP",
-    "link": "https://mareosdeungeek.es/tai-b2-t06-ia-inteligencia-de-negocio/",
-    "fecha": "18/12/2026 15:00",
-    "contenido": "Temario TAI. Inteligencia artificial: fundamentos, tecnologías, aplicaciones, riesgos y uso ético. Inteligencia de negocio, cuadros de mando, OLTP y OLAP.\nLa entrada B2·T06 · Inteligencia artificial, inteligencia de negocio y OLAP se publicó primero en Mareos de un geek.",
     "imagen": null
   },
   {
@@ -317,7 +341,7 @@
     "link": "https://labaudric.net/blog/videojuegos/demo-exodus",
     "fecha": "18/12/2026 07:12",
     "contenido": "Ayer probé la demo de Exodus. Me ha sorprendido para bien. Llevamos baaastantes años con chascos unos detrás de otro. Y este tiene pinta de no serlo. No voy a poner mi mano en el fuego por ello, pero al menos: esto no es la impresión que me llevo después de ver... Un puto trailer que tiene 0 gamepla",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7012/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261220%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261220T030256Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=afeda51c30771e070bcdfc56e599072bafccc89c2bbeb49f1ae214282105eb56"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7012/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261220%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261220T163612Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=9f7770f0e74e5e624cdb904a6b83b2d8a501af521e886df0cb72c9aa1bfcf60b"
   },
   {
     "blog": "Malagueños originales y libres",
@@ -912,6 +936,14 @@
     "imagen": null
   },
   {
+    "blog": "El Blog de Lázaro",
+    "titulo": "Los podcasts que escucho",
+    "link": "https://elblogdelazaro.org/notas/mis-podcast-de-tecnologia-2026",
+    "fecha": "14/12/2026 04:00",
+    "contenido": "Comparto mi lista de podcasts, agrupados por temáticas y separando los que siguen publicando habitualmente de aquellos que llevan tiempo sin hacerlo.",
+    "imagen": "https://elblogdelazaro.org/media/2026/12/podcast-01-db9f8f.png"
+  },
+  {
     "blog": "Diego Cano",
     "titulo": "Broncas laborales",
     "link": "https://blep.org/broncas-laborales",
@@ -973,7 +1005,7 @@
     "link": "https://labaudric.net/videos/gta",
     "fecha": "13/12/2026 17:28",
     "contenido": " ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261220%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261220T030256Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=306807f0facd5b6387b6baa004b669b77aebc95c3be53d29c45b47a13f8063de"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261220%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261220T163612Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=d04bc15c64966c038f328c89955d7d52ebd940d28000fc188a56639d234864c2"
   },
   {
     "blog": "matizeta",
@@ -982,77 +1014,5 @@
     "fecha": "13/12/2026 17:02",
     "contenido": "Hoy me hice un tiempo para actualizar la lista de los blogs que recibí estas últimas semanas para incorporarse al directorio de blogs personales en el español ¡Blog!¡Blog!. Estos son los que se añadieron, ¡Gracias por enviármelos. Dos horas después Aquí Radio Rebelde! Todavía tengo cosas que decir… ",
     "imagen": null
-  },
-  {
-    "blog": "Adrián Perales",
-    "titulo": "Un final para esta etapa del blog",
-    "link": "https://adrianperales.com/2026/12/un-final-para-esta-etapa-del-blog/",
-    "fecha": "13/12/2026 14:40",
-    "contenido": "Llevo muchos años pensando qué hacer con este blog y por fin he tomado una decisión en firme. Esta es la última entrada de AdrianPerales.com en su etapa entre 2013 y 2026. Ya contaré la motivación, las decisiones y los cambios cuando vuelva a abrir el blog, en algún momento de 2027. Felices fiestas ",
-    "imagen": null
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "Miss Grant, perdón",
-    "link": "https://diario-martin.neocities.org/cap41",
-    "fecha": "13/12/2026 12:14",
-    "contenido": "Martin, por fin, se enfrenta a su petición de perdón",
-    "imagen": null
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "RE:RE:Pedir disculpas",
-    "link": "https://bosque-protector.com/luci/2026-12-13-re-re-pedir-disculpas",
-    "fecha": "13/12/2026 11:30",
-    "contenido": "El perdón es para hacer bien a la persona ofendida",
-    "imagen": null
-  },
-  {
-    "blog": "_ voidNull",
-    "titulo": "Ping #34: Actualizaciones, novedades y ranking de distros",
-    "link": "https://voidnull.es/ping-34/",
-    "fecha": "13/12/2026 11:00",
-    "contenido": "Aquí encontrarás las distribuciones más recientes, paquetes actualizados y el ranking de las distros más descargadas. 🚀",
-    "imagen": "https://voidnull.es/content/images/2025/02/ping-1.png"
-  },
-  {
-    "blog": "blog.davidlozanolucas.com",
-    "titulo": "Cómo bloquear un canal de YouTube para tus hijos",
-    "link": "https://blog.davidlozanolucas.com/?id=161",
-    "fecha": "13/12/2026 10:40",
-    "contenido": "Se puede bloquear un canal concreto de YouTube para un ni&ntilde;o, pero Google lo ha escondido donde nadie lo buscar&iacute;a. No est&aacute; en Family Link ni en el Centro Familiar de YouTube: est&aacute; dentro del men&uacute; &laquo;Denunciar usuario&raquo; de la ficha del canal. Me cost&oacute;",
-    "imagen": "https://feeds.feedburner.com/img/youtube-bloquear-canal-1-ficha.webp"
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Un Adelanto De \"Amen\", Su Próximo Álbum | Vaakevandring Publica El Single “Some Day”",
-    "link": "https://www.delotroladometal.com.ar/2026/12/13/vaakevandring-publica-el-single-some-day/",
-    "fecha": "13/12/2026 10:35",
-    "contenido": "Hace algún tiempo se anunciaba la vuelta de una verdadera leyenda del Black Metal Noruego;...\nThe post Un Adelanto De \"Amen\", Su Próximo Álbum | Vaakevandring Publica El Single “Some Day” first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
-    "blog": "56K.ES",
-    "titulo": "Suscripción indefinida a tus recuerdos – La Heroína de nuestro tiempo",
-    "link": "https://56k.es/fanta/suscripcion-indefinida-a-tus-recuerdos-la-heroina-de-nuestro-tiempo/",
-    "fecha": "13/12/2026 10:28",
-    "contenido": "Borrar cosas en el smartphone no es sencillo y cada vez es más complicado. Borrar fotos/vídeos/&#8230; del smartphone genera en mucha gente con FOMO (miedo a perderse algo) ansiedad y es algo desagradable que no quieren que ocurra. Hemos pasado por muchas generaciones de teléfonos durante décadas pa",
-    "imagen": null
-  },
-  {
-    "blog": "El cuarto de GatoOscuro",
-    "titulo": "Estamos condenados a vivir comprometidos",
-    "link": "https://gatooscuro.xyz/estamos-condenados-a-vivir-comprometidos/",
-    "fecha": "13/12/2026 10:18",
-    "contenido": "Desde hace muchos años me considero un lector asiduo de noticias sobre seguridad, privacidad, anonimato y, en general, todo lo que tiene que ver con Internet. Pienso que somos lo\nSeguir leyendo  Estamos condenados a vivir comprometidos\nEl cargo Estamos condenados a vivir comprometidos apareció prime",
-    "imagen": null
-  },
-  {
-    "blog": "Pepógrafo",
-    "titulo": "¿Hay que respetar todas las opiniones? Pues yo no",
-    "link": "https://pepografo.com/respetar-todas-las-opiniones/",
-    "fecha": "13/12/2026 08:00",
-    "contenido": "¿Hay que respetar todas las opiniones? Señá Marcela, una madeja de lana y la llegada a la Luna inspiran esta sátira sobre creencias, culturas y tradiciones.\nLa entrada ¿Hay que respetar todas las opiniones? Pues yo no se publicó primero en Pepógrafo.",
-    "imagen": "https://i0.wp.com/pepografo.com/wp-content/uploads/2026/12/cartel-estanco-tabacalera.webp?fit=1287%2C899&ssl=1"
   }
 ]
