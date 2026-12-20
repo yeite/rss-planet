@@ -1,10 +1,66 @@
 [
   {
+    "blog": "Si lo haces, hazlo bien!",
+    "titulo": "Más tiburones que peces",
+    "link": "https://vctrsnts.codeberg.page/posts/2026-12-20-opinion-semana/",
+    "fecha": "19/12/2026 23:00",
+    "contenido": "Esto no es informática, ni tecnología, ni una auditoría de seguridad... pero hoy toca hablar de tiburones, brechas de seguridad y algún que otro despiste",
+    "imagen": null
+  },
+  {
+    "blog": "Erica Fustero",
+    "titulo": "Analog vs digital",
+    "link": "https://www.ericafustero.com/2026-12-analog-vs-digital",
+    "fecha": "19/12/2026 22:06",
+    "contenido": "Esta semana vi un documental bastante entrañable sobre el resurgir de la fotografía analógica. Se llama Analog, está dirigido por Henry Thong y se puede ver en YouTube. Toca muchos temas y creo que hace un buen trabajo representando lo diversa que es la comunidad de fotografía analógica.Grain: Analo",
+    "imagen": null
+  },
+  {
+    "blog": "CozyKis",
+    "titulo": "Análisis de Greenhearth Necromancer",
+    "link": "https://cozykis.kisworld.es/analisis-de-greenhearth-necromancer/",
+    "fecha": "19/12/2026 21:21",
+    "contenido": "Nos permite crear y cuidar nuestro jardín virtual mientras hacemos otras tareas y conocemos al vecindario\nLa entrada Análisis de Greenhearth Necromancer se publicó primero en CozyKis.",
+    "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 4 videos en Stellar Blade",
+    "link": "https://labaudric.net/videos/stellar-blade",
+    "fecha": "19/12/2026 20:44",
+    "contenido": "   ",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7025/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261220%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261220T030256Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=10e921df6b571ad02cb98fd10763ffb74879c11abd4a082abf409fb9fd94e717"
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 8 imágenes en Stellar Blade",
+    "link": "https://labaudric.net/galeria/stellar-blade",
+    "fecha": "19/12/2026 18:15",
+    "contenido": "      +2 más",
+    "imagen": "https://labaudric.net/gallery-thumb/stellar_blade/20261219165434_1.webp"
+  },
+  {
+    "blog": "quiroptero.blog",
+    "titulo": "Una propuesta para la web independiente en español",
+    "link": "https://www.quiroptero.blog/2026/12/diagonales/",
+    "fecha": "19/12/2026 16:00",
+    "contenido": "Lancé paginasdiagonales.net,\nun «menú» de páginas diagonales inspirado en slashpages.net,\npara la web independiente en español",
+    "imagen": null
+  },
+  {
     "blog": "El bosque protector",
     "titulo": "Programita chiquito para añadir una entrada nueva a un feed atom",
     "link": "https://bosque-protector.com/code/2026-12-19-crea-entrada-atom.html",
     "fecha": "19/12/2026 15:47",
     "contenido": "Un sencillo script de python que usa Jinja2. Ver título.",
+    "imagen": null
+  },
+  {
+    "blog": "El Cordón",
+    "titulo": "Juegos multijugador en Linux",
+    "link": "https://geroluna44.github.io/blog/posts/multijugador-linux/",
+    "fecha": "19/12/2026 15:00",
+    "contenido": "Pequeña reflexión y lista de juegos que se pueden jugar en Linux que son multijugador",
     "imagen": null
   },
   {
@@ -38,14 +94,6 @@
     "fecha": "19/12/2026 12:00",
     "contenido": "Formados en 2015, la banda holandesa Angelic Forces viene mostrando desde hace varios años el...\nThe post Nuevo Disco Y Festival Light The Dark | Se Viene Un 2027 Cargado Para Angelic Forces first appeared on Del Otro Lado Metal.",
     "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "audric subió 2 videos en Stellar Blade",
-    "link": "https://labaudric.net/videos/stellar-blade",
-    "fecha": "19/12/2026 10:54",
-    "contenido": " ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7015/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261219%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261219T162050Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=5c513bcfbdbf23299eb21c487a527fe686159f51555c7c710dc4ff0f13e42c72"
   },
   {
     "blog": "Mareos de un geek",
@@ -148,7 +196,7 @@
     "titulo": "Salud de los discos con smartmontools",
     "link": "https://tecnico-ligero.mooo.com/posts/2026/salud-de-los-discos-con-smartmontools.html",
     "fecha": "18/12/2026 16:34",
-    "contenido": "Por algún motivo desconocido hoy la PC que tiene el servidor nextcloud dockerizado me dejó a gamba y apareció la horrible pantalla de iniframs. Por suerte tenía en otra publicación los comandos que siempre me olvido, pero ahora quise ir más allá y ver la salud de los 2 discos …",
+    "contenido": "Por algún motivo desconocido hoy la PC que tiene el servidor nextcloud dockerizado me dejó a gamba y apareció la horrible pantalla de initramfs. Por suerte tenía en otra publicación los comandos que siempre suelo olvidarme, pero ahora quise ir más allá y ver la salud de los 2 discos …",
     "imagen": null
   },
   {
@@ -269,7 +317,7 @@
     "link": "https://labaudric.net/blog/videojuegos/demo-exodus",
     "fecha": "18/12/2026 07:12",
     "contenido": "Ayer probé la demo de Exodus. Me ha sorprendido para bien. Llevamos baaastantes años con chascos unos detrás de otro. Y este tiene pinta de no serlo. No voy a poner mi mano en el fuego por ello, pero al menos: esto no es la impresión que me llevo después de ver... Un puto trailer que tiene 0 gamepla",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7012/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261219%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261219T162050Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=ba4f64808e9d36cc1091bc647f6d36dc576e89cacca4d4a7f2104101d10adc3b"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7012/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261220%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261220T030256Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=afeda51c30771e070bcdfc56e599072bafccc89c2bbeb49f1ae214282105eb56"
   },
   {
     "blog": "Malagueños originales y libres",
@@ -864,14 +912,6 @@
     "imagen": null
   },
   {
-    "blog": "El Blog de Lázaro",
-    "titulo": "Los podcasts que escucho",
-    "link": "https://elblogdelazaro.org/notas/mis-podcast-de-tecnologia-2026",
-    "fecha": "14/12/2026 04:00",
-    "contenido": "Comparto mi lista de podcasts, agrupados por temáticas y separando los que siguen publicando habitualmente de aquellos que llevan tiempo sin hacerlo.",
-    "imagen": "https://elblogdelazaro.org/media/2026/12/podcast-01-db9f8f.png"
-  },
-  {
     "blog": "Diego Cano",
     "titulo": "Broncas laborales",
     "link": "https://blep.org/broncas-laborales",
@@ -933,7 +973,7 @@
     "link": "https://labaudric.net/videos/gta",
     "fecha": "13/12/2026 17:28",
     "contenido": " ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261219%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261219T162050Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=28841974ddd9394005492831dd16f15e49511eae5fd55ac66a432a4c3182b53a"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7010/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261220%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261220T030256Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=306807f0facd5b6387b6baa004b669b77aebc95c3be53d29c45b47a13f8063de"
   },
   {
     "blog": "matizeta",
@@ -1014,45 +1054,5 @@
     "fecha": "13/12/2026 08:00",
     "contenido": "¿Hay que respetar todas las opiniones? Señá Marcela, una madeja de lana y la llegada a la Luna inspiran esta sátira sobre creencias, culturas y tradiciones.\nLa entrada ¿Hay que respetar todas las opiniones? Pues yo no se publicó primero en Pepógrafo.",
     "imagen": "https://i0.wp.com/pepografo.com/wp-content/uploads/2026/12/cartel-estanco-tabacalera.webp?fit=1287%2C899&ssl=1"
-  },
-  {
-    "blog": "56K.ES",
-    "titulo": "Módulos musicales XM/Mod –  Fast Tracker Compilation Vol. 01",
-    "link": "https://56k.es/fanta/modulos-musicales-xm-mod-fast-tracker-compilation-vol-01/",
-    "fecha": "12/12/2026 23:11",
-    "contenido": "El otro día escribí un post en el que comentaba que existe un clon libre de Fast Tracker II que es una maravilla.  La cosa es que en redes sociales una persona me dijo que esto no sirve de nada sin contenido, como que la gente no sabe ni por donde empezar si no se [&#8230;]",
-    "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "Breakdown (1996) - Takao Saito",
-    "link": "https://labaudric.net/blog/manga/breakdown",
-    "fecha": "12/12/2026 21:00",
-    "contenido": "\nIntroducción\nBreakdown, de Takao Saito, 4 tomos de 346 páginas, escritos en 1996. Aunque honestamente, parece que sea anterior a eso. La obra tiene un olor a... Vinilo, teles de primera generación, en fin, un aire a post segunda guerra mundial. Y no me refiero únicamente al mundo, sino al dibujo, l",
-    "imagen": "https://labaudric.net/img/breakdown/01.jpg"
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "La SciFi que Nadie Te Contó: \"The Jameson Satellite\"",
-    "link": "https://rodriaccopen.blogspot.com/2026/12/la-scifi-que-nadie-te-conto-jameson.html",
-    "fecha": "12/12/2026 19:00",
-    "contenido": "&nbsp;✨ La SciFi que Nadie Te Contó - Proyecto Arqueología Literaria🌺 The Jameson Satellitepor Rodriac CopenImagen de tapa de la Revista Amazing Storiesde Julio de 1930Publicado en Julio de 1931 en la revista Amazing Stories, \"The Jameson Satellite\", de Neil R. Jones, fue uno de esos relatos que dej",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhySiO2SVxyd_C4uKG6BrllKCurX0CUlpIq38K7S5T24e-DKTH5Nb9SbsO5idShjkWqHUNPLbOB3e0E6nzr2IVah2wPPzTjyY3n-cqLPi_pN4BBBgWXYwyOLWHCVf0DqjhyphenhyphenWjfN7gs-NYjD-Sm7Y79jTvqeUAoBN3lgpG6YNnhQh2M6-4Vd3bCNOjpKweQ/s72-c/Blogger.jpg"
-  },
-  {
-    "blog": "Estás Interfiriendo con mi Zen.",
-    "titulo": "Episodio 101",
-    "link": "https://edgarmtoro.wordpress.com/2026/12/12/episodio-101/",
-    "fecha": "12/12/2026 18:05",
-    "contenido": "Ciber-Ataque a refrigeradores de Supermercados en Europa, afecta a supermercados Franceses, los refrigeradores son Danfoss (Dinamarca). También se reportan ataques a las neveras de supermercados Holandeses. Igualmente afecta a los supermercados de Bases Militares en Estados Unidos. Ahora hay que pon",
-    "imagen": "https://0.gravatar.com/avatar/69ce9cd72b15e77acb9cdfa1c226ae3aa716d7416ce9a4bdea5c853842f3b840?s=96&d=identicon&r=G"
-  },
-  {
-    "blog": "Aquí Radio Rebelde!",
-    "titulo": "El único Mercosur bueno es el Mercosur muerto",
-    "link": "https://www.radiorebelde.org/el-unico-mercosur-bueno-es-el-mercosur-muerto/",
-    "fecha": "12/12/2026 17:10",
-    "contenido": "Al imperio no le sirve un Mercosur vivo: le sirve el cadáver, porque del cadáver se desuellan los países de a uno.",
-    "imagen": "https://www.radiorebelde.org/content/images/2026-12/thumb-mercosur-muerto.png"
   }
 ]
