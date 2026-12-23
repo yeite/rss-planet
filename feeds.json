@@ -1,5 +1,29 @@
 [
   {
+    "blog": "ENTRE DRAGONES Y PINGÜINOS",
+    "titulo": "Marknote evoluciona con Pele",
+    "link": "https://angelesbroullon.gitlab.io/entredragonesypinguinos/2026/12/23/20261223-kde-marknote-pele/",
+    "fecha": "23/12/2026 09:00",
+    "contenido": "Como aficionada a los sistemas de notas en markdown, no puedo dejar de pasar por alto la reciente evolución de <a",
+    "imagen": null
+  },
+  {
+    "blog": "Un blog",
+    "titulo": "El problema no es (sólo) Netanyahu",
+    "link": "https://nachof.blog/posts/2026/el-problema-no-es-netanyahu/",
+    "fecha": "22/12/2026 23:30",
+    "contenido": "Finalmente se fue Netanyahu. No sabemos si va a ser permanente, pero al menos por ahora no está más. Y hay un montón de esperanza de que signifique un final al genocidio, pero la verdad es que no va a pasar. No vamos a hacer de cuenta que el gobierno entrante de Eisenkot es igual de malo que el de N",
+    "imagen": null
+  },
+  {
+    "blog": "matizeta",
+    "titulo": "",
+    "link": "https://matizeta.com/2026/12/22/69736/",
+    "fecha": "22/12/2026 21:17",
+    "contenido": "Miguel le dedicó una simpática entrada dentro su blog&#160;El Bosque Protector, al proyecto ¡Blog!Blog!. Me gustó esa analogía entre la web pequeña y los bosques protectores -sombríos pero no oscuros-.",
+    "imagen": null
+  },
+  {
     "blog": "Aquí Radio Rebelde!",
     "titulo": "El Corolario Trump, un año después: un imperio que castiga y no puede ordenar",
     "link": "https://www.radiorebelde.org/el-corolario-trump-un-ano-despues/",
@@ -72,6 +96,14 @@
     "imagen": "https://www.fabio.com.ar/images/reviews37/hoygan2026/hoygan2026.jpg"
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Una Nueva Banda Con Single Y Álbum Debut | Aparece Sanctus Vita",
+    "link": "https://www.delotroladometal.com.ar/2026/12/22/aparece-sanctus-vita/",
+    "fecha": "22/12/2026 10:50",
+    "contenido": "Un nuevo proyecto asoma en la escena y se trata de Sanctus Vita, un nuevo...\nThe post Una Nueva Banda Con Single Y Álbum Debut | Aparece Sanctus Vita first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
     "blog": "eaplmx",
     "titulo": "eapl Wrapped 2026",
     "link": "https://text.eapl.mx/2026-12-22-eapl-wrapped-2026",
@@ -104,6 +136,14 @@
     "imagen": null
   },
   {
+    "blog": "Si dios te da limones",
+    "titulo": "Estimado 2027...",
+    "link": "https://sidiostedalimones.com/blog/2026/estimado-2027/",
+    "fecha": "22/12/2026 00:00",
+    "contenido": "",
+    "imagen": null
+  },
+  {
     "blog": "NevatBlog",
     "titulo": "Flatpak: limpiando runtimes huérfanos",
     "link": "https://nevat.neocities.org/flatpak_22122026.html",
@@ -133,6 +173,46 @@
     "link": "https://56k.es/fanta/supreme-ntm-paris-sous-les-bombes-vinilo-de-1995/",
     "fecha": "21/12/2026 20:33",
     "contenido": "El grupo de música Suprême NTM (Kool Shen y Joeystarr) es uno de los más míticos de los años 90 en Francia. Se fundó en 1989 y desapareció en 1999 (10 años). NTM significa «Me follo a tu madre» (Nique Ta Mère) y el vinilo que vengo a compartir es Paris sous les bombes (París [&#8230;]",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Técnicas · Cómo te intenta engañar la CPS: catálogo de trampas",
+    "link": "https://mareosdeungeek.es/tai-tecnicas-trampas-cps/",
+    "fecha": "21/12/2026 17:00",
+    "contenido": "Las seis trampas de la CPS en el examen TAI, contadas sobre 859 preguntas oficiales: ejemplos reales, la regla para desactivar cada una y dónde practicar.\nLa entrada Técnicas · Cómo te intenta engañar la CPS: catálogo de trampas se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Técnicas · Cómo se resuelve un supuesto práctico",
+    "link": "https://mareosdeungeek.es/tai-tecnicas-supuesto-practico/",
+    "fecha": "21/12/2026 17:00",
+    "contenido": "Método para resolver el supuesto práctico del TAI: leer el caso, mapa de datos, dos pasadas, código y comandos, reservas y cuándo dejar en blanco.\nLa entrada Técnicas · Cómo se resuelve un supuesto práctico se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Técnicas · Estudiar menos horas y recordar más: técnicas con evidencia",
+    "link": "https://mareosdeungeek.es/tai-tecnicas-de-estudio/",
+    "fecha": "21/12/2026 17:00",
+    "contenido": "Técnicas de estudio con evidencia para el TAI: recuperación activa, repaso espaciado, intercalado, cómo montar Anki en 10 minutos y qué no funciona.\nLa entrada Técnicas · Estudiar menos horas y recordar más: técnicas con evidencia se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "SP-IV · Supuesto guiado de los bloques II y IV: INSPECCIONA, la red de la Agencia de Inspección Viaria",
+    "link": "https://mareosdeungeek.es/tai-sp-iv-supuesto-guiado/",
+    "fecha": "21/12/2026 17:00",
+    "contenido": "Supuesto práctico del TAI de los bloques II y IV, resuelto paso a paso: subredes, VLAN, Linux, Docker, cortafuegos y Active Directory en 25 preguntas.\nLa entrada SP-IV · Supuesto guiado de los bloques II y IV: INSPECCIONA, la red de la Agencia de Inspección Viaria se publicó primero en Mareos de un ",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "SP-III · Supuesto guiado de los bloques II y III: REFUGIA, reservas en refugios de montaña",
+    "link": "https://mareosdeungeek.es/tai-sp-iii-supuesto-guiado/",
+    "fecha": "21/12/2026 17:00",
+    "contenido": "Supuesto práctico del TAI de los bloques II y III, resuelto paso a paso: SQL, Java, C#, HTTP, XML y OLAP en 25 preguntas, con su hoja de respuestas.\nLa entrada SP-III · Supuesto guiado de los bloques II y III: REFUGIA, reservas en refugios de montaña se publicó primero en Mareos de un geek.",
     "imagen": null
   },
   {
@@ -184,6 +264,22 @@
     "imagen": "https://www.fabio.com.ar/images/reviews37/censura_ai/censura-ai-01.jpg"
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "La Banda Americana Además Anuncia Nuevo Disco | Halcyon Way Firma Con Rottweiler Records",
+    "link": "https://www.delotroladometal.com.ar/2026/12/21/halcyon-way-firma-con-rottweiler-records/",
+    "fecha": "21/12/2026 10:35",
+    "contenido": "A esta altura del año, ya las cosas empiezan a moverse y proyectarse hacia 2027....\nThe post La Banda Americana Además Anuncia Nuevo Disco | Halcyon Way Firma Con Rottweiler Records first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
+    "blog": "alt43",
+    "titulo": "Guía visual: Starlink como respaldo en un apagón",
+    "link": "https://alt43.es/guia-visual-starlink-como-respaldo-en-un-apagon/",
+    "fecha": "21/12/2026 08:30",
+    "contenido": "Starlink como opción de respaldo en un apagón, cinco sencillas infografías: cómo funciona, cómo conectarlo a tu router, cuánto cuesta y cuánto dura con batería.",
+    "imagen": null
+  },
+  {
     "blog": "matizeta",
     "titulo": "Las películas del 2026",
     "link": "https://matizeta.com/2026/12/21/las-peliculas-del-2026/",
@@ -198,6 +294,22 @@
     "fecha": "21/12/2026 08:10",
     "contenido": "Descubre OpenPanel, un panel de control moderno y ligero para servidores GNU/Linux. Con entornos aislados por usuario, soporte para múltiples tecnologías y una interfaz personalizable, es la alternativa perfecta a cPanel o Plesk.",
     "imagen": "https://voidnull.es/content/images/2025/05/openpanel-1.png"
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 15 imágenes en Stellar Blade",
+    "link": "https://labaudric.net/galeria/stellar-blade",
+    "fecha": "21/12/2026 08:07",
+    "contenido": "      +9 más",
+    "imagen": "https://labaudric.net/gallery-thumb/stellar_blade/20261220194353_1.webp"
+  },
+  {
+    "blog": "pedrolr blog",
+    "titulo": "Mi \"2026 in the books\" en BookWyrm, la literatura como \"pócima mágica\" o \"alucinógeno escondido\" y mi \"libro de libros\"",
+    "link": "https://pedrolr.es/blog/mi-2026-in-the-books-en-bookwyrm-la-literatura-como-pocima-magica-o-alucinogeno-escondido-y-mi-libro-de-libros/",
+    "fecha": "21/12/2026 07:17",
+    "contenido": "Vi en BookWyrm mi 2026 in the books y me gustó la visualización de mis lecturas en 2026 (enlace). ¡Cuántas páginas! En total: 8.846 en 58 libros. Supongo que todas son cifras aproximadas y aún quedan 10 días de 2026 sin clases: siempre leo más en vacaciones. Llevo tiempo sin beber alcohol y mis lect",
+    "imagen": null
   },
   {
     "blog": "El bosque protector",
@@ -264,12 +376,44 @@
     "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhxshrGt_BhjUj_QhbZ4HNXJwYE8D2CXVOCRMpuj__68o3KAOm4ciss_K6mcMwsZOWRl0Tn2Eas_-zGXiYSO4jOARiHIch5OtsMBNuM2DWxTXl_8Rs1MaJq2M0yeVWK-YkFcuPt3rpgjpdXBXEzB_G2rnZpjatAo12mvum48AnGKd-Mt6OcUzW132r9Jrw/s72-w300-h400-c/izabellart-basement-8754343.png"
   },
   {
+    "blog": "Carlos Draper Giggs",
+    "titulo": "Lo que escuché en Noviembre de 2026",
+    "link": "https://drapergiggs.com/2026/12/20/lo-que-escuche-en-noviembre-de-2026/",
+    "fecha": "20/12/2026 21:37",
+    "contenido": "Supongo que el problema que tengo con M83 es que me gusta tanto el universo que crea que estoy dentro con cualquier mínima cosa que saque. Puede ser un álbum synthpop, puede ser una banda sonora para el Rally Dakar o puede ser un álbum probando texturas y arreglos. Yo me lo meriendo y me quedo a gus",
+    "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 5 videos en Stellar Blade",
+    "link": "https://labaudric.net/videos/stellar-blade",
+    "fecha": "20/12/2026 19:04",
+    "contenido": "    ",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7026/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261223%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261223T041654Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=5df6bf35fff8f358bca7f7e3735cf712402a86bb95640e1c5752fd07e708ed21"
+  },
+  {
     "blog": "Papel y poesía",
     "titulo": "High heels. Tacones altos 2",
     "link": "https://papelypoesia.blogspot.com/2026/12/high-heels-tacones-altos-2.html",
     "fecha": "20/12/2026 16:58",
     "contenido": "&nbsp;Siempre me han gustado los tacones altos.",
     "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiqt-J7asfSELjhvMXBQaPtb2fXUuO7vdriPDyVqOC-trMgnTG1mLi-07CrrJ_rSWDdx2zh147ZS37JG_plm9fhYJvBzZKz5W0MizCTIH5HFpF1PKc0-fEuHrJvZiTknBJtEZAX7cTq2K7u86B3nokVopS6jjoQCHSQDWdUdUrZ5eTEkQM8-C324M7O2wv/s72-c/20261220_173602.jpg"
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Kamikaze: 3 | Un Acto De Justicia",
+    "link": "https://www.delotroladometal.com.ar/2026/12/20/un-acto-de-justicia/",
+    "fecha": "20/12/2026 11:08",
+    "contenido": "(1991/2026 &#8211; 2M Producciones) Kamikaze es una de las grandes bandas de Argentina. Parte fundamental...\nThe post Kamikaze: 3 | Un Acto De Justicia first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Bitchat: mensajería sin Internet",
+    "link": "https://mareosdeungeek.es/bitchat/",
+    "fecha": "20/12/2026 09:00",
+    "contenido": "Bitchat, la aplicación de mensajería de Jack Dorsey que funciona por Bluetooth, sin Internet ni cuentas: qué es, cómo funciona y dónde se ha usado.\nLa entrada Bitchat: mensajería sin Internet se publicó primero en Mareos de un geek.",
+    "imagen": null
   },
   {
     "blog": "Pepógrafo",
@@ -310,6 +454,14 @@
     "fecha": "19/12/2026 21:21",
     "contenido": "Nos permite crear y cuidar nuestro jardín virtual mientras hacemos otras tareas y conocemos al vecindario\nLa entrada Análisis de Greenhearth Necromancer se publicó primero en CozyKis.",
     "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 8 imágenes en Stellar Blade",
+    "link": "https://labaudric.net/galeria/stellar-blade",
+    "fecha": "19/12/2026 18:15",
+    "contenido": "      +2 más",
+    "imagen": "https://labaudric.net/gallery-thumb/stellar_blade/20261219165434_1.webp"
   },
   {
     "blog": "quiroptero.blog",
@@ -357,6 +509,54 @@
     "link": "https://martinvukovic.com/posts/2026/12-19-escritor.html",
     "fecha": "19/12/2026 14:30",
     "contenido": "El camino hacia el descanso.",
+    "imagen": null
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Nuevo Disco Y Festival Light The Dark | Se Viene Un 2027 Cargado Para Angelic Forces",
+    "link": "https://www.delotroladometal.com.ar/2026/12/19/se-viene-un-2027-cargado-para-angelic-forces/",
+    "fecha": "19/12/2026 12:00",
+    "contenido": "Formados en 2015, la banda holandesa Angelic Forces viene mostrando desde hace varios años el...\nThe post Nuevo Disco Y Festival Light The Dark | Se Viene Un 2027 Cargado Para Angelic Forces first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales del TAI: índice",
+    "link": "https://mareosdeungeek.es/tai-anexo-preguntas-oficiales/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Índice del anexo de preguntas oficiales del TAI: 871 preguntas de 2014 a 2026 en siete entradas, cómo estudiar desde la pregunta y cómo cambió el examen.\nLa entrada Anexo · Preguntas oficiales del TAI: índice se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales de 2026, acceso libre (mayo)",
+    "link": "https://mareosdeungeek.es/tai-anexo-2026-libre/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Las 135 preguntas oficiales del TAI de acceso libre de mayo de 2026 (modelo A), con la respuesta de la plantilla definitiva y dónde se explican.\nLa entrada Anexo · Preguntas oficiales de 2026, acceso libre (mayo) se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales de 2026, acceso libre (llamamiento extraordinario)",
+    "link": "https://mareosdeungeek.es/tai-anexo-2026-libre-extraordinario/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Las 135 preguntas oficiales del TAI de julio de 2026, llamamiento extraordinario: respuesta de la plantilla definitiva y dónde se estudia cada una.\nLa entrada Anexo · Preguntas oficiales de 2026, acceso libre (llamamiento extraordinario) se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Anexo · Preguntas oficiales de 2024, acceso libre",
+    "link": "https://mareosdeungeek.es/tai-anexo-2024-libre/",
+    "fecha": "19/12/2026 08:00",
+    "contenido": "Las 135 preguntas oficiales del TAI de acceso libre de 2024, con la respuesta de la plantilla definitiva y el apartado del temario donde se explican.\nLa entrada Anexo · Preguntas oficiales de 2024, acceso libre se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "pedrolr blog",
+    "titulo": "Enlaces que me he guardado en los últimos días (2026-12-19)",
+    "link": "https://pedrolr.es/blog/enlaces-que-me-he-guardado-en-los-ultimos-15-dias-2026-12-09/",
+    "fecha": "19/12/2026 07:58",
+    "contenido": "Pongo los enlaces según unas categorías con un desplegable abierto (con summary y details para que se puedan colapsar) y el número total de enlaces. Para cada enlace añado el título con el que me lo guardo tipo hiperenlace (llevan target=\"_blank\" y rel=\"noopener noreferrer\"), y entre paréntesis la p",
     "imagen": null
   },
   {
@@ -456,6 +656,14 @@
     "imagen": null
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Sacred Warrior: Rebellion | Un Clásico Inmortal",
+    "link": "https://www.delotroladometal.com.ar/2026/12/18/un-clasico-inmortal/",
+    "fecha": "18/12/2026 11:30",
+    "contenido": "(1988 &#8211; Medusa Records/Intense Records) Siempre decimos que los años ´80 son una de las...\nThe post Sacred Warrior: Rebellion | Un Clásico Inmortal first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
     "blog": "Victorhck in the free world",
     "titulo": "Publicado Agama 26",
     "link": "https://victorhckinthefreeworld.com/2026/12/18/publicado-agama-26/",
@@ -486,6 +694,14 @@
     "fecha": "18/12/2026 08:11",
     "contenido": "Una nueva edición con 10 webs que descubrí y quiero compartir. Formula 1 Dashboard Si te gusta la formula 1 esta web es excelente. Tiene todos los datos estadísticos del a temporada, pudiendo hacer hasta comparativas entre pilotos. Killed by Microsoft Conocía la web que mencionaba los productos que ",
     "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "Probando demo Exodus",
+    "link": "https://labaudric.net/blog/videojuegos/demo-exodus",
+    "fecha": "18/12/2026 07:12",
+    "contenido": "Ayer probé la demo de Exodus. Me ha sorprendido para bien. Llevamos baaastantes años con chascos unos detrás de otro. Y este tiene pinta de no serlo. No voy a poner mi mano en el fuego por ello, pero al menos: esto no es la impresión que me llevo después de ver... Un puto trailer que tiene 0 gamepla",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7012/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261223%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261223T041654Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=2b35381e493c2184ba5f0afe8bd4d9ec15ee20ca5326e6d2ce722173a3114b14"
   },
   {
     "blog": "Malagueños originales y libres",
@@ -533,6 +749,14 @@
     "link": "https://diegoaep.codeberg.page/blog/fin-de-2026/",
     "fecha": "17/12/2026 21:00",
     "contenido": "Software destacado, ideas para el 2027 y calificación general del 2026.",
+    "imagen": null
+  },
+  {
+    "blog": "El Refugio de un Nerd",
+    "titulo": "He vuelto a casa, gracias Fedora",
+    "link": "https://elrefugiodeunnerd.es/2026/12/17/he-vuelto-a-casa-gracias-fedora/",
+    "fecha": "17/12/2026 20:55",
+    "contenido": "Voy a empezar esta pequeña reflexión con una metáfora&#8230; Eres un marinero que se pasa más de medio año en altamar, tras ese tiempo, vuelves a casa una temporada, tu hogar, lo que recuerdas, estás a gusto. Llega el momento de irse, no quieres pero sabes que debes. Después de esta metáfora tan sum",
     "imagen": null
   },
   {
@@ -712,6 +936,14 @@
     "imagen": null
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "\"Heterodoxia\" Ya Se Encuentra Disponible | Tribal Presenta Su Nuevo Trabajo",
+    "link": "https://www.delotroladometal.com.ar/2026/12/16/tribal-presenta-su-nuevo-trabajo/",
+    "fecha": "16/12/2026 10:35",
+    "contenido": "Como siempre decimos, recorrer Argentina musicalmente es un trabajo árduo pero satisfactorio. Uno se puede...\nThe post \"Heterodoxia\" Ya Se Encuentra Disponible | Tribal Presenta Su Nuevo Trabajo first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
     "blog": "Erica Fustero",
     "titulo": "kissabō Christmas market",
     "link": "https://www.ericafustero.com/2026-12-kissabo-christmas-market",
@@ -757,30 +989,6 @@
     "link": "https://bosque-protector.com/luci/2026-12-16-cuadernos-temas-comunes",
     "fecha": "16/12/2026 06:24",
     "contenido": "El fin es ir recogiendo las perlas de sabiduría que encuentres, añadiendo si procede tus propias reflexiones.",
-    "imagen": null
-  },
-  {
-    "blog": "Chancli.dev",
-    "titulo": "La gran ciudad no es para mí",
-    "link": "https://chancli.dev/blog/la-gran-ciudad-no-es-para-mi.html",
-    "fecha": "16/12/2026 00:00",
-    "contenido": "Estos días he tenido que venir a Madrid por trabajo, y aunque no dejo de reconocer que es una ciudad que puede ser alucinante, definitivamente no es para mí.\nVengo de una ciudad de poco más de 120.000 habitantes. Yo no vivo en el centro, pero estoy acostumbrado a que cuando quiero ir al centro, bast",
-    "imagen": null
-  },
-  {
-    "blog": "CozyKis",
-    "titulo": "Análisis de Tavern Talk 2: Dreamwalker",
-    "link": "https://cozykis.kisworld.es/analisis-de-tavern-talk-2-dreamwalker/",
-    "fecha": "15/12/2026 20:51",
-    "contenido": "Entre servir bebidas mágicas, cotillear conversaciones y preparar misiones iremos descubriendo una historia de fantasía\nLa entrada Análisis de Tavern Talk 2: Dreamwalker se publicó primero en CozyKis.",
-    "imagen": null
-  },
-  {
-    "blog": "productor de sostenibilidad",
-    "titulo": "Consejos antes de comprar un ebook de segunda mano.",
-    "link": "https://productordesostenibilidad.es/2026/12/consejos-antes-de-comprar-un-ebook-de-segunda-mano/",
-    "fecha": "15/12/2026 20:00",
-    "contenido": "Si sigues este blog sabrás que me encanta cacharrear con dispositivos electrónicos. Y que últimamente he andado curioseando con lectores de libros digitales. Por diversas circunstancias me he visto abriendo, buscando repuestos y reparando un par de ebooks. Y reflexionando sobre si merecía la pena. D",
     "imagen": null
   }
 ]
