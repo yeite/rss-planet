@@ -1,10 +1,146 @@
 [
   {
+    "blog": "Diego Enríquez",
+    "titulo": "Creando Software. Taskc.",
+    "link": "https://diegoaep.codeberg.page/blog/creando-software/",
+    "fecha": "23/12/2026 21:00",
+    "contenido": "Primera version usable de Taskc, un CLI para administrar tareas. Todavía en desarrollo.",
+    "imagen": null
+  },
+  {
+    "blog": "56K.ES",
+    "titulo": "Broken Sword – Visitando en París las localizaciones reales del juego",
+    "link": "https://56k.es/fanta/broken-sword-visitando-en-paris-las-localizaciones-reales-del-juego/",
+    "fecha": "23/12/2026 17:23",
+    "contenido": "Revolution Software hicieron grandes aventuras gráficas. En 1992 sacaron «Lure of the Temptress», en 1994 «Beneath a Steel Sky» y en 1996 el primer «Broken Sword». Yo disfruté mucho Lure of The Temptress y Beneath a Steel Sky pero cuando salió «Broken Sword: La leyenda de los templarios» flipé mucho",
+    "imagen": null
+  },
+  {
+    "blog": "El bosque protector",
+    "titulo": "Estrategia para apuntes: mini-taquigrafía",
+    "link": "https://bosque-protector.com/luci/2026-12-23-mini-taquigrafia",
+    "fecha": "23/12/2026 16:59",
+    "contenido": "Un método sencillo para escribir a mano rápidamente.",
+    "imagen": null
+  },
+  {
+    "blog": "_ voidNull",
+    "titulo": "sync: sincroniza los datos pendientes de escritura",
+    "link": "https://voidnull.es/sync-sincroniza-los-datos-pendientes-de-escritura/",
+    "fecha": "23/12/2026 16:30",
+    "contenido": "Aprende a sincronizar los datos pendientes de escritura, trabajar con archivos y sistemas de archivos específicos y reducir el riesgo de pérdida de datos.",
+    "imagen": "https://voidnull.es/content/images/2022/01/cli.png"
+  },
+  {
+    "blog": "56K.ES",
+    "titulo": "Mike Oldfield: Moonlight Shadow – Vinilo de 1983",
+    "link": "https://56k.es/fanta/mike-oldfield-moonlight-shadow-vinilo-de-1983/",
+    "fecha": "23/12/2026 15:49",
+    "contenido": "Este sencillo contiene la famosa canción de Mike Oldfield «Moonlight Shadow» con la voz de por aquel entonces una joven Maggie Reilly (Escocia) que hacía sus primeros pinitos en la música profesional. Las canciones de este disco sencillo son: Cara A: Moonlight Shadow Cara B: Rite of Man Es posible d",
+    "imagen": null
+  },
+  {
+    "blog": "Diego Enríquez",
+    "titulo": "Mis videojuegos favoritos este 2026.",
+    "link": "https://diegoaep.codeberg.page/blog/videojuegos-2026/",
+    "fecha": "23/12/2026 15:00",
+    "contenido": "Un pequeño top con lo que he jugado este año.",
+    "imagen": null
+  },
+  {
+    "blog": "Manu Mateos",
+    "titulo": "He intentado arreglar un Kindle y ahora no funciona",
+    "link": "https://www.macram.es/posts/2026/12/he-intentado-arreglar-un-kindle-y-ahora-no-funciona/",
+    "fecha": "23/12/2026 13:19",
+    "contenido": "A mi padre se le estropeó su Kindle. Mostraba un icono de problemas con la batería. Mi primera reacción fue &ldquo;bueno, si es la batería, vamos a cambiarla por otra nueva y así le intentamos sacar unos años más al lector&rdquo;. Entré en mi tienda asiática de confianza, compré una batería que me c",
+    "imagen": null
+  },
+  {
+    "blog": "CozyKis",
+    "titulo": "Análisis de Oomi’s Nook",
+    "link": "https://cozykis.kisworld.es/analisis-de-oomis-nook/",
+    "fecha": "23/12/2026 12:05",
+    "contenido": "Abre el libro de pegatinas y prepárate para pasar un rato tranquilo completando bonitos escenarios llenos de vida\nLa entrada Análisis de Oomi’s Nook se publicó primero en CozyKis.",
+    "imagen": null
+  },
+  {
+    "blog": "Daniel Omar Cignacco",
+    "titulo": "El Universo no ensaya",
+    "link": "https://danielomarcignacco.blogspot.com/2026/12/el-universo-no-ensaya.html",
+    "fecha": "23/12/2026 12:00",
+    "contenido": "\n\n\n\n\n\n\nEL UNIVERSONO ENSAYA\n50 composiciones para una realidad sin director\nDaniel Omar Cignacco\n\n\nI. EL SILENCIO TAMBIÉN COMPONE\n\n\n1. Partitura para un acontecimiento que no ocurrió\nEl músico levanta las manos.\n\nUna mosca atraviesa\nla distancia entre dos sonidos.\n\nNadie la ha escrito\nen la partitur",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiq-eB4Y6w4kp1cHU4zc9tOjLGTpYrblStDkcqEMBcGfEApJJKu5H5fyMxAXqp7AOxN8mlNy1xNArkAt9_uyo1eZhP4Lb_CVorR_UQPGsDStF2_a8ZsOE4LuDaP-rW_Ew2sB6NMcZ0ulrjrDq33IBXFvnkFE_BtlpiBaUVgTLnjtVV0eOp19MCts5v7Q3Yg/s72-c/El%20universo%20no%20ensaya_%20poes%C3%ADa%20experimental.png"
+  },
+  {
+    "blog": "Fabio.com.ar",
+    "titulo": "Volvimos al \"Mi sobrino me hizo la página con Front Page\" con ChatGPT",
+    "link": "https://www.fabio.com.ar/10106-volvimos-al-mi-sobrino-me-hizo-la-pagina-con-front-page-con-chatgpt",
+    "fecha": "23/12/2026 12:00",
+    "contenido": "    \nUso AI para trabajar todos los d&iacute;as, pero este auge del uso masivo me trajo recuerdos!\nA&ntilde;o 2000, lidiando con clientes para poder venderles la p&aacute;gina web de su negocio, escrib&iacute;amos el c&oacute;digo HTML a mano, un poco de Photoshop, Paint Shop Pro o algo as&iacute; p",
+    "imagen": "https://www.fabio.com.ar/images/reviews37/chagepete.jpg"
+  },
+  {
+    "blog": "El escritorio de McAllus",
+    "titulo": "¿A qué videojuegos he viciado este 2026?",
+    "link": "https://escritura.social/mcallus/a-que-videojuegos-he-viciado-este-2026",
+    "fecha": "23/12/2026 10:06",
+    "contenido": "",
+    "imagen": null
+  },
+  {
+    "blog": "AsturGeek V3",
+    "titulo": "Un año con mi servidor casero",
+    "link": "https://asturgeek.eu/2026/12/23/un-ano-con-mi-servidor-casero/",
+    "fecha": "23/12/2026 09:30",
+    "contenido": "En 2025 me lancé al autoalojamiento con una Raspberry Pi 4. Aquella experiencia me hizo querer más. Me hice con un minipc por septiembre ya lo reflejé en éste post en éste mismo blog. Sin embargo, dejarlo como yo quería (o aspiraba) me hizo volver a la dura realidad y no pude hacerlo realidad hasta.",
+    "imagen": null
+  },
+  {
+    "blog": "56K.ES",
+    "titulo": "¿Terminará WinRAR liberando el software?",
+    "link": "https://56k.es/fanta/terminara-winrar-liberando-el-software/",
+    "fecha": "23/12/2026 09:15",
+    "contenido": "Un tipo llamado Luca D&#8217;Amico decidió pagar por la versión Full de Winrar cuando el tiempo de la versión trial llegó a su fin. Creo que WinRar deja igualmente que aunque se llega al fin se pueda seguir usando el software pero Luca decidió pagar sus 25 euros. La cuenta de WinRAR se hizo eco [&#8",
+    "imagen": null
+  },
+  {
     "blog": "ENTRE DRAGONES Y PINGÜINOS",
     "titulo": "Marknote evoluciona con Pele",
     "link": "https://angelesbroullon.gitlab.io/entredragonesypinguinos/2026/12/23/20261223-kde-marknote-pele/",
     "fecha": "23/12/2026 09:00",
     "contenido": "Como aficionada a los sistemas de notas en markdown, no puedo dejar de pasar por alto la reciente evolución de <a",
+    "imagen": null
+  },
+  {
+    "blog": "_ voidNull",
+    "titulo": "Exportar un mundo de Minetest (Luanti) a nuestro ordenador",
+    "link": "https://voidnull.es/exportar-un-mundo-de-minetest-luanti-a-nuestro-ordenador/",
+    "fecha": "23/12/2026 08:12",
+    "contenido": "Hoy vamos a aprender como exportar un mundo de Luanti e importarlo en nuestro ordenador local",
+    "imagen": "https://voidnull.es/content/images/2026/12/luanti-1.png"
+  },
+  {
+    "blog": "Rodriac Copen",
+    "titulo": "Portada de la Web del Escritor Rodriac Copen",
+    "link": "https://rodriaccopen.blogspot.com/2026/04/portada-de-la-web-de-rodriac-copen.html",
+    "fecha": "23/12/2026 06:00",
+    "contenido": "&nbsp; ⭐ Acerca De Rodriac Copen✔ ¿Quién Soy?✔ El Diario de Rodriac✔&nbsp;Calendario 2027&nbsp;⭐Descárgalo GRATIS✔ Contacta con Rodriac&nbsp;✔ Colabora con la Web✔&nbsp;Lo Más Visto de la Web✔ Mapa del Sitio&nbsp;⭐Recomendado✔&nbsp;Proyectos en Carpeta⭐ Descargas✔ Descargas Gratuitas✔ Compra mis PDF",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlz2atQN9zlqvt7Cn27q5INM-LdWN3VhvP-cFASD98E5aF4-fhjNDSZhIgxRhv4t0APvMSDl186xJfFHtto86Qs-gkHqKweZIayLRNtmi6OqvnVzxl07CKZx_FWwM9ZDXVcq_-yR6re-Bnus5Zb12gpsdp9Geg28rXSvPf1I5SVd_dZLjY438M_IlaaY0/s72-c/Portada%20General%20650px.jpg"
+  },
+  {
+    "blog": "La cosa infinita (Daniel Omar Cignacco)",
+    "titulo": "Concierto para una galaxia y cuatro cucharas",
+    "link": "https://danielomarcignacco.mataroa.blog/blog/concierto-para-una-galaxia-y-cuatro-cucharas/",
+    "fecha": "23/12/2026 00:00",
+    "contenido": "Concierto para una galaxia y cuatro cucharas\nEXPERIMENTO VIII · CONTRAPUNTO DE ESCALAS\nI. GALAXIA\n............................\nII. CUCHARA\nCLINC.\nIII. GALAXIA\n............................\nIV. CUCHARA\nCLINC CLINC.\nV. GALAXIA\n............................\nVI. CUCHARA\nCLINC.\nVII. INDICACIÓN\nRepetir la s",
+    "imagen": "https://mataroa.blog/images/5eafcb69.png"
+  },
+  {
+    "blog": "El blog es mío",
+    "titulo": "Hacer lo que te dé la gana",
+    "link": "https://alex.corcoles.net/2026/12/hacer-lo-que-te-de-la-gana",
+    "fecha": "23/12/2026 00:00",
+    "contenido": "\n  Envidio profundamente a Garci por conseguir que le paguemos por charlar con sus colegas de sus pelis preferidas, pero debo agradecerle por ayudarme a encontrar mis gustos. Tengo un vivo recuerdo de decidir tras la tertulia sobre El Jinete P&#225;lido que esa ser&#237;a mi pel&#237;cula favorita. ",
     "imagen": null
   },
   {
@@ -32,6 +168,14 @@
     "imagen": "https://www.radiorebelde.org/content/images/2026/12/doc-monroe-1.jpg"
   },
   {
+    "blog": "Rodriac Copen",
+    "titulo": "El Diario de Rodriac: \"El Último Sueño de tu Vida\"",
+    "link": "https://rodriaccopen.blogspot.com/2026/12/el-diario-de-rodriac-el-ultimo-sueno-de.html",
+    "fecha": "22/12/2026 15:59",
+    "contenido": "&nbsp;🌺 El Diario de Rodriac&nbsp;🌹 El Último Sueño de tu Vidapor Rodriac CopenCuando somos jóvenes tenemos miles de sueños.Soñamos con cambiar el mundo, con encontrar el amor de nuestra vida, conquistar territorios desconocidos, hacer algo extraordinario. Soñamos con ser felices, con ser importante",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGsYvs_neqfT8mVjMmALIZcHrh-2-elND47xeYSqvobM_zHO6cR0dY8Ltmwll5FaPahXFyD_u1qthDUSVOrXPRV3LwSzLf3-YZ-UwMNFaqdjWJA0PepPmkE0GP6ZjkBXmlOMRuydQv4rjSNQVk9ez9ip_2pgZ7wInuxJTXvyIYzVA8E4FW87UNtJ6pHYM/s72-c/Blogger.jpg"
+  },
+  {
     "blog": "matizeta",
     "titulo": "Lecturas Recomendadas #13",
     "link": "https://matizeta.com/2026/12/22/lecturas-recomendadas-13/",
@@ -46,6 +190,14 @@
     "fecha": "22/12/2026 15:00",
     "contenido": "Hoy Nintendo presentó mediante su formato \"Nintendo Direct\" el primer adelanto de la película de The Legend of Zelda. A estrenarse en abril de 2027, es la primera vez que nos muestran cómo se va a ver Hyrule en la pantalla grande con actores de carne y hueso (y polígonos para los efectos especiales)",
     "imagen": null
+  },
+  {
+    "blog": "Rodriac Copen",
+    "titulo": "Taller de Escritores Modernos: \"Productoras y Estafas\"",
+    "link": "https://rodriaccopen.blogspot.com/2026/12/taller-de-escritores-modernos.html",
+    "fecha": "22/12/2026 14:26",
+    "contenido": "&nbsp;✨ Taller de Escritores Modernos⚠️ Productoras y Estafaspor Rodriac Copen...🚨 ¿Hollywood quiere adaptar tu novela?&nbsp;&nbsp; &nbsp; &nbsp; ¿Un agente literario promete convertirte en una estrella?&nbsp;&nbsp; &nbsp; &nbsp; ¡Cuidado!Las estafas dirigidas a escritores independientes están creci",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUlfMqPOezTpfnXxuGxt7BNSoHwLK38MQ34d7f2IMCWxvUUSEWD1zjdXdhZVjc12bC2rHlRg-Aqzq8ZKMFOPzGsTd6dJ89PwKmjB6jGfz3xeAydlzcTQjwP6IiI2IOGWxLiIrm1G1-KS47MMUqbOoB4b6uu4xLc6WoGHbiwfttkXDcg3vziHzZS4xqKQY/s72-c/Blogger.jpg"
   },
   {
     "blog": "Daniel Omar Cignacco",
@@ -94,14 +246,6 @@
     "fecha": "22/12/2026 12:00",
     "contenido": "    \nOtro a&ntilde;o y el amor de la gente de Internet no pod&iacute;a pasar desapercibido, tenemos unos cuantos Hoygans para este ciclo!\nAlgunas capturas son muy anchas y posiblemente no se vean bien en m&oacute;viles, aviso.Creative Commons (CC) 2002-2026, Fabio Baccaglioni [Hoygan]",
     "imagen": "https://www.fabio.com.ar/images/reviews37/hoygan2026/hoygan2026.jpg"
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Una Nueva Banda Con Single Y Álbum Debut | Aparece Sanctus Vita",
-    "link": "https://www.delotroladometal.com.ar/2026/12/22/aparece-sanctus-vita/",
-    "fecha": "22/12/2026 10:50",
-    "contenido": "Un nuevo proyecto asoma en la escena y se trata de Sanctus Vita, un nuevo...\nThe post Una Nueva Banda Con Single Y Álbum Debut | Aparece Sanctus Vita first appeared on Del Otro Lado Metal.",
-    "imagen": null
   },
   {
     "blog": "eaplmx",
@@ -176,46 +320,6 @@
     "imagen": null
   },
   {
-    "blog": "Mareos de un geek",
-    "titulo": "Técnicas · Cómo te intenta engañar la CPS: catálogo de trampas",
-    "link": "https://mareosdeungeek.es/tai-tecnicas-trampas-cps/",
-    "fecha": "21/12/2026 17:00",
-    "contenido": "Las seis trampas de la CPS en el examen TAI, contadas sobre 859 preguntas oficiales: ejemplos reales, la regla para desactivar cada una y dónde practicar.\nLa entrada Técnicas · Cómo te intenta engañar la CPS: catálogo de trampas se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "Técnicas · Cómo se resuelve un supuesto práctico",
-    "link": "https://mareosdeungeek.es/tai-tecnicas-supuesto-practico/",
-    "fecha": "21/12/2026 17:00",
-    "contenido": "Método para resolver el supuesto práctico del TAI: leer el caso, mapa de datos, dos pasadas, código y comandos, reservas y cuándo dejar en blanco.\nLa entrada Técnicas · Cómo se resuelve un supuesto práctico se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "Técnicas · Estudiar menos horas y recordar más: técnicas con evidencia",
-    "link": "https://mareosdeungeek.es/tai-tecnicas-de-estudio/",
-    "fecha": "21/12/2026 17:00",
-    "contenido": "Técnicas de estudio con evidencia para el TAI: recuperación activa, repaso espaciado, intercalado, cómo montar Anki en 10 minutos y qué no funciona.\nLa entrada Técnicas · Estudiar menos horas y recordar más: técnicas con evidencia se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "SP-IV · Supuesto guiado de los bloques II y IV: INSPECCIONA, la red de la Agencia de Inspección Viaria",
-    "link": "https://mareosdeungeek.es/tai-sp-iv-supuesto-guiado/",
-    "fecha": "21/12/2026 17:00",
-    "contenido": "Supuesto práctico del TAI de los bloques II y IV, resuelto paso a paso: subredes, VLAN, Linux, Docker, cortafuegos y Active Directory en 25 preguntas.\nLa entrada SP-IV · Supuesto guiado de los bloques II y IV: INSPECCIONA, la red de la Agencia de Inspección Viaria se publicó primero en Mareos de un ",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "SP-III · Supuesto guiado de los bloques II y III: REFUGIA, reservas en refugios de montaña",
-    "link": "https://mareosdeungeek.es/tai-sp-iii-supuesto-guiado/",
-    "fecha": "21/12/2026 17:00",
-    "contenido": "Supuesto práctico del TAI de los bloques II y III, resuelto paso a paso: SQL, Java, C#, HTTP, XML y OLAP en 25 preguntas, con su hoja de respuestas.\nLa entrada SP-III · Supuesto guiado de los bloques II y III: REFUGIA, reservas en refugios de montaña se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
     "blog": "_ voidNull",
     "titulo": "Instalación de Zabbix Agent 8.0 en Debian 13",
     "link": "https://voidnull.es/instalacion-de-zabbix-agent-8-0-en-debian-13/",
@@ -264,22 +368,6 @@
     "imagen": "https://www.fabio.com.ar/images/reviews37/censura_ai/censura-ai-01.jpg"
   },
   {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "La Banda Americana Además Anuncia Nuevo Disco | Halcyon Way Firma Con Rottweiler Records",
-    "link": "https://www.delotroladometal.com.ar/2026/12/21/halcyon-way-firma-con-rottweiler-records/",
-    "fecha": "21/12/2026 10:35",
-    "contenido": "A esta altura del año, ya las cosas empiezan a moverse y proyectarse hacia 2027....\nThe post La Banda Americana Además Anuncia Nuevo Disco | Halcyon Way Firma Con Rottweiler Records first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
-    "blog": "alt43",
-    "titulo": "Guía visual: Starlink como respaldo en un apagón",
-    "link": "https://alt43.es/guia-visual-starlink-como-respaldo-en-un-apagon/",
-    "fecha": "21/12/2026 08:30",
-    "contenido": "Starlink como opción de respaldo en un apagón, cinco sencillas infografías: cómo funciona, cómo conectarlo a tu router, cuánto cuesta y cuánto dura con batería.",
-    "imagen": null
-  },
-  {
     "blog": "matizeta",
     "titulo": "Las películas del 2026",
     "link": "https://matizeta.com/2026/12/21/las-peliculas-del-2026/",
@@ -294,22 +382,6 @@
     "fecha": "21/12/2026 08:10",
     "contenido": "Descubre OpenPanel, un panel de control moderno y ligero para servidores GNU/Linux. Con entornos aislados por usuario, soporte para múltiples tecnologías y una interfaz personalizable, es la alternativa perfecta a cPanel o Plesk.",
     "imagen": "https://voidnull.es/content/images/2025/05/openpanel-1.png"
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "audric subió 15 imágenes en Stellar Blade",
-    "link": "https://labaudric.net/galeria/stellar-blade",
-    "fecha": "21/12/2026 08:07",
-    "contenido": "      +9 más",
-    "imagen": "https://labaudric.net/gallery-thumb/stellar_blade/20261220194353_1.webp"
-  },
-  {
-    "blog": "pedrolr blog",
-    "titulo": "Mi \"2026 in the books\" en BookWyrm, la literatura como \"pócima mágica\" o \"alucinógeno escondido\" y mi \"libro de libros\"",
-    "link": "https://pedrolr.es/blog/mi-2026-in-the-books-en-bookwyrm-la-literatura-como-pocima-magica-o-alucinogeno-escondido-y-mi-libro-de-libros/",
-    "fecha": "21/12/2026 07:17",
-    "contenido": "Vi en BookWyrm mi 2026 in the books y me gustó la visualización de mis lecturas en 2026 (enlace). ¡Cuántas páginas! En total: 8.846 en 58 libros. Supongo que todas son cifras aproximadas y aún quedan 10 días de 2026 sin clases: siempre leo más en vacaciones. Llevo tiempo sin beber alcohol y mis lect",
-    "imagen": null
   },
   {
     "blog": "El bosque protector",
@@ -376,44 +448,12 @@
     "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhxshrGt_BhjUj_QhbZ4HNXJwYE8D2CXVOCRMpuj__68o3KAOm4ciss_K6mcMwsZOWRl0Tn2Eas_-zGXiYSO4jOARiHIch5OtsMBNuM2DWxTXl_8Rs1MaJq2M0yeVWK-YkFcuPt3rpgjpdXBXEzB_G2rnZpjatAo12mvum48AnGKd-Mt6OcUzW132r9Jrw/s72-w300-h400-c/izabellart-basement-8754343.png"
   },
   {
-    "blog": "Carlos Draper Giggs",
-    "titulo": "Lo que escuché en Noviembre de 2026",
-    "link": "https://drapergiggs.com/2026/12/20/lo-que-escuche-en-noviembre-de-2026/",
-    "fecha": "20/12/2026 21:37",
-    "contenido": "Supongo que el problema que tengo con M83 es que me gusta tanto el universo que crea que estoy dentro con cualquier mínima cosa que saque. Puede ser un álbum synthpop, puede ser una banda sonora para el Rally Dakar o puede ser un álbum probando texturas y arreglos. Yo me lo meriendo y me quedo a gus",
-    "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "audric subió 5 videos en Stellar Blade",
-    "link": "https://labaudric.net/videos/stellar-blade",
-    "fecha": "20/12/2026 19:04",
-    "contenido": "    ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7026/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261223%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261223T041654Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=5df6bf35fff8f358bca7f7e3735cf712402a86bb95640e1c5752fd07e708ed21"
-  },
-  {
     "blog": "Papel y poesía",
     "titulo": "High heels. Tacones altos 2",
     "link": "https://papelypoesia.blogspot.com/2026/12/high-heels-tacones-altos-2.html",
     "fecha": "20/12/2026 16:58",
     "contenido": "&nbsp;Siempre me han gustado los tacones altos.",
     "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiqt-J7asfSELjhvMXBQaPtb2fXUuO7vdriPDyVqOC-trMgnTG1mLi-07CrrJ_rSWDdx2zh147ZS37JG_plm9fhYJvBzZKz5W0MizCTIH5HFpF1PKc0-fEuHrJvZiTknBJtEZAX7cTq2K7u86B3nokVopS6jjoQCHSQDWdUdUrZ5eTEkQM8-C324M7O2wv/s72-c/20261220_173602.jpg"
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Kamikaze: 3 | Un Acto De Justicia",
-    "link": "https://www.delotroladometal.com.ar/2026/12/20/un-acto-de-justicia/",
-    "fecha": "20/12/2026 11:08",
-    "contenido": "(1991/2026 &#8211; 2M Producciones) Kamikaze es una de las grandes bandas de Argentina. Parte fundamental...\nThe post Kamikaze: 3 | Un Acto De Justicia first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "Bitchat: mensajería sin Internet",
-    "link": "https://mareosdeungeek.es/bitchat/",
-    "fecha": "20/12/2026 09:00",
-    "contenido": "Bitchat, la aplicación de mensajería de Jack Dorsey que funciona por Bluetooth, sin Internet ni cuentas: qué es, cómo funciona y dónde se ha usado.\nLa entrada Bitchat: mensajería sin Internet se publicó primero en Mareos de un geek.",
-    "imagen": null
   },
   {
     "blog": "Pepógrafo",
@@ -440,28 +480,12 @@
     "imagen": null
   },
   {
-    "blog": "Erica Fustero",
-    "titulo": "Analog vs digital",
-    "link": "https://www.ericafustero.com/2026-12-analog-vs-digital",
-    "fecha": "19/12/2026 22:06",
-    "contenido": "Esta semana vi un documental bastante entrañable sobre el resurgir de la fotografía analógica. Se llama Analog, está dirigido por Henry Thong y se puede ver en YouTube. Toca muchos temas y creo que hace un buen trabajo representando lo diversa que es la comunidad de fotografía analógica.Grain: Analo",
-    "imagen": null
-  },
-  {
     "blog": "CozyKis",
     "titulo": "Análisis de Greenhearth Necromancer",
     "link": "https://cozykis.kisworld.es/analisis-de-greenhearth-necromancer/",
     "fecha": "19/12/2026 21:21",
     "contenido": "Nos permite crear y cuidar nuestro jardín virtual mientras hacemos otras tareas y conocemos al vecindario\nLa entrada Análisis de Greenhearth Necromancer se publicó primero en CozyKis.",
     "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "audric subió 8 imágenes en Stellar Blade",
-    "link": "https://labaudric.net/galeria/stellar-blade",
-    "fecha": "19/12/2026 18:15",
-    "contenido": "      +2 más",
-    "imagen": "https://labaudric.net/gallery-thumb/stellar_blade/20261219165434_1.webp"
   },
   {
     "blog": "quiroptero.blog",
@@ -510,62 +534,6 @@
     "fecha": "19/12/2026 14:30",
     "contenido": "El camino hacia el descanso.",
     "imagen": null
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Nuevo Disco Y Festival Light The Dark | Se Viene Un 2027 Cargado Para Angelic Forces",
-    "link": "https://www.delotroladometal.com.ar/2026/12/19/se-viene-un-2027-cargado-para-angelic-forces/",
-    "fecha": "19/12/2026 12:00",
-    "contenido": "Formados en 2015, la banda holandesa Angelic Forces viene mostrando desde hace varios años el...\nThe post Nuevo Disco Y Festival Light The Dark | Se Viene Un 2027 Cargado Para Angelic Forces first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "Anexo · Preguntas oficiales del TAI: índice",
-    "link": "https://mareosdeungeek.es/tai-anexo-preguntas-oficiales/",
-    "fecha": "19/12/2026 08:00",
-    "contenido": "Índice del anexo de preguntas oficiales del TAI: 871 preguntas de 2014 a 2026 en siete entradas, cómo estudiar desde la pregunta y cómo cambió el examen.\nLa entrada Anexo · Preguntas oficiales del TAI: índice se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "Anexo · Preguntas oficiales de 2026, acceso libre (mayo)",
-    "link": "https://mareosdeungeek.es/tai-anexo-2026-libre/",
-    "fecha": "19/12/2026 08:00",
-    "contenido": "Las 135 preguntas oficiales del TAI de acceso libre de mayo de 2026 (modelo A), con la respuesta de la plantilla definitiva y dónde se explican.\nLa entrada Anexo · Preguntas oficiales de 2026, acceso libre (mayo) se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "Anexo · Preguntas oficiales de 2026, acceso libre (llamamiento extraordinario)",
-    "link": "https://mareosdeungeek.es/tai-anexo-2026-libre-extraordinario/",
-    "fecha": "19/12/2026 08:00",
-    "contenido": "Las 135 preguntas oficiales del TAI de julio de 2026, llamamiento extraordinario: respuesta de la plantilla definitiva y dónde se estudia cada una.\nLa entrada Anexo · Preguntas oficiales de 2026, acceso libre (llamamiento extraordinario) se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "Anexo · Preguntas oficiales de 2024, acceso libre",
-    "link": "https://mareosdeungeek.es/tai-anexo-2024-libre/",
-    "fecha": "19/12/2026 08:00",
-    "contenido": "Las 135 preguntas oficiales del TAI de acceso libre de 2024, con la respuesta de la plantilla definitiva y el apartado del temario donde se explican.\nLa entrada Anexo · Preguntas oficiales de 2024, acceso libre se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "pedrolr blog",
-    "titulo": "Enlaces que me he guardado en los últimos días (2026-12-19)",
-    "link": "https://pedrolr.es/blog/enlaces-que-me-he-guardado-en-los-ultimos-15-dias-2026-12-09/",
-    "fecha": "19/12/2026 07:58",
-    "contenido": "Pongo los enlaces según unas categorías con un desplegable abierto (con summary y details para que se puedan colapsar) y el número total de enlaces. Para cada enlace añado el título con el que me lo guardo tipo hiperenlace (llevan target=\"_blank\" y rel=\"noopener noreferrer\"), y entre paréntesis la p",
-    "imagen": null
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "Portada de la Web del Escritor Rodriac Copen",
-    "link": "https://rodriaccopen.blogspot.com/2026/04/portada-de-la-web-de-rodriac-copen.html",
-    "fecha": "19/12/2026 06:00",
-    "contenido": "&nbsp; ⭐ Acerca De Rodriac Copen✔ ¿Quién Soy?✔ El Diario de Rodriac✔&nbsp;Calendario 2027&nbsp;⭐Descárgalo GRATIS✔ Contacta con Rodriac&nbsp;✔ Colabora con la Web✔&nbsp;Lo Más Visto de la Web✔ Mapa del Sitio&nbsp;⭐Recomendado✔&nbsp;Proyectos en Carpeta⭐ Descargas✔ Descargas Gratuitas✔ Compra mis PDF",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlz2atQN9zlqvt7Cn27q5INM-LdWN3VhvP-cFASD98E5aF4-fhjNDSZhIgxRhv4t0APvMSDl186xJfFHtto86Qs-gkHqKweZIayLRNtmi6OqvnVzxl07CKZx_FWwM9ZDXVcq_-yR6re-Bnus5Zb12gpsdp9Geg28rXSvPf1I5SVd_dZLjY438M_IlaaY0/s72-c/Portada%20General%20650px.jpg"
   },
   {
     "blog": "CozyKis",
@@ -656,14 +624,6 @@
     "imagen": null
   },
   {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Sacred Warrior: Rebellion | Un Clásico Inmortal",
-    "link": "https://www.delotroladometal.com.ar/2026/12/18/un-clasico-inmortal/",
-    "fecha": "18/12/2026 11:30",
-    "contenido": "(1988 &#8211; Medusa Records/Intense Records) Siempre decimos que los años ´80 son una de las...\nThe post Sacred Warrior: Rebellion | Un Clásico Inmortal first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
     "blog": "Victorhck in the free world",
     "titulo": "Publicado Agama 26",
     "link": "https://victorhckinthefreeworld.com/2026/12/18/publicado-agama-26/",
@@ -694,14 +654,6 @@
     "fecha": "18/12/2026 08:11",
     "contenido": "Una nueva edición con 10 webs que descubrí y quiero compartir. Formula 1 Dashboard Si te gusta la formula 1 esta web es excelente. Tiene todos los datos estadísticos del a temporada, pudiendo hacer hasta comparativas entre pilotos. Killed by Microsoft Conocía la web que mencionaba los productos que ",
     "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "Probando demo Exodus",
-    "link": "https://labaudric.net/blog/videojuegos/demo-exodus",
-    "fecha": "18/12/2026 07:12",
-    "contenido": "Ayer probé la demo de Exodus. Me ha sorprendido para bien. Llevamos baaastantes años con chascos unos detrás de otro. Y este tiene pinta de no serlo. No voy a poner mi mano en el fuego por ello, pero al menos: esto no es la impresión que me llevo después de ver... Un puto trailer que tiene 0 gamepla",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7012/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261223%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261223T041654Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=2b35381e493c2184ba5f0afe8bd4d9ec15ee20ca5326e6d2ce722173a3114b14"
   },
   {
     "blog": "Malagueños originales y libres",
@@ -749,14 +701,6 @@
     "link": "https://diegoaep.codeberg.page/blog/fin-de-2026/",
     "fecha": "17/12/2026 21:00",
     "contenido": "Software destacado, ideas para el 2027 y calificación general del 2026.",
-    "imagen": null
-  },
-  {
-    "blog": "El Refugio de un Nerd",
-    "titulo": "He vuelto a casa, gracias Fedora",
-    "link": "https://elrefugiodeunnerd.es/2026/12/17/he-vuelto-a-casa-gracias-fedora/",
-    "fecha": "17/12/2026 20:55",
-    "contenido": "Voy a empezar esta pequeña reflexión con una metáfora&#8230; Eres un marinero que se pasa más de medio año en altamar, tras ese tiempo, vuelves a casa una temporada, tu hogar, lo que recuerdas, estás a gusto. Llega el momento de irse, no quieres pero sabes que debes. Después de esta metáfora tan sum",
     "imagen": null
   },
   {
@@ -869,126 +813,6 @@
     "link": "https://text.eapl.mx/2026-12-16-50-cosas-que-deberias-agregar-a-tu-web-parte-1",
     "fecha": "16/12/2026 20:03",
     "contenido": "",
-    "imagen": null
-  },
-  {
-    "blog": "_ voidNull",
-    "titulo": "Instalar Portainer en Debian 13",
-    "link": "https://voidnull.es/instalar-portainer-en-debian-13/",
-    "fecha": "16/12/2026 16:30",
-    "contenido": "Portainer es una herramienta que ofrece una interfaz de usuario gráfica para facilitar la administración de contenedores, imágenes, redes y volúmenes en Docker, así como despliegues y administración de recursos en Kubernetes.",
-    "imagen": "https://voidnull.es/content/images/2024/05/portainer-1.png"
-  },
-  {
-    "blog": "56K.ES",
-    "titulo": "Tecno-apologistas, comodificación – Lo fácil no siempre es lo más conveniente",
-    "link": "https://56k.es/fanta/tecno-apologistas-comodificacion-lo-facil-no-siempre-es-lo-mas-conveniente/",
-    "fecha": "16/12/2026 13:23",
-    "contenido": "En el año 2017 el presentador y humorista Bill Maher NO hizo un monólogo de política institucional en su programa «Real Time with Bill Maher» (HBO). En vez de eso comenzó diciendo lo siguiente: «Los magnates de las redes sociales tienen que dejar de fingir que son dioses Nerds simpáticos que constru",
-    "imagen": null
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "Diario de Rodriac: \"La consagración artística\"",
-    "link": "https://rodriaccopen.blogspot.com/2026/12/diario-de-rodriac-la-consagracion.html",
-    "fecha": "16/12/2026 13:10",
-    "contenido": "&nbsp;🍀 Diario de Rodriac🌹 La consagración artísticapor Rodriac CopenVivimos en una época en la que parece que todo debe suceder inmediatamente. Publicamos un libro y queremos lectores. Conseguimos algunos lectores y queremos miles. Alcanzamos miles y queremos reconocimiento. Y si todo eso no sucede",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMXzjp9lUSuV4Ot7DfXdiwTU9o7ll3UeRJTujsykfMhrYju2wLtixjSChjbUl2Q1Busr86L7aBe6MkED_9ocGo4Jqcep35NR_rvrawDHLESngE__Aldl6Egs2bIO_I_-MF9DnPv1AAx3hAJaOtrBC3GJ7Wj7I5s0oO2FbEHib_3e-4ieIPNl2LpldOpvg/s72-c/Blogger.jpg"
-  },
-  {
-    "blog": "Un bruto con Debian",
-    "titulo": "Fusionando carpetas aunque estén en distintos discos",
-    "link": "http://unbrutocondebian.blogspot.com/2026/12/fusionando-carpetas-aunque-esten-en.html",
-    "fecha": "16/12/2026 12:05",
-    "contenido": "Imagina por un momento. Tienes dos carpetas donde tienes fotos o videos o música… Seguro que siempre que quieres buscar algo, termina estando en la otra carpeta. La solución más lógica es tenerlo todo en la misma carpeta, pero al precio al que están los discos, es más que probable que en tu pc convi",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEns3Bu-kVveOqYnwZRjtKsXZcN9pLPSp4jms7f04JAvTf5MOsFKrfUKmakfMdEarPumkhVdj64kJKb3C8Xjm2dgC6Mvn5egCDw0-5HT-tA2rYvsR1qVMmcoGAGNALyQ2tRuopnjtVnxUfnkloBs2yuZK8y_WDmc0Gijfpl9PEBa5_NH9ybAqqoCXlJs8/s72-w164-h128-c/logo.png"
-  },
-  {
-    "blog": "Fabio.com.ar",
-    "titulo": "GettyGen - Imágenes AI para presupuestos variables y en pesos",
-    "link": "https://www.fabio.com.ar/10101-gettygen---imagenes-ai-para-presupuestos-variables-y-en-pesos",
-    "fecha": "16/12/2026 12:00",
-    "contenido": "    \nHace unos meses plasm&eacute; una idea que ten&iacute;a desde hace un par de a&ntilde;os (s&iacute;, me tom&eacute; mi tiempito para armarla) y es bastante simple: un sitio donde puedas crear im&aacute;genes AI con los mejores modelos generativos, sin tener que suscribirte a pagos mensuales y e",
-    "imagen": "https://www.fabio.com.ar/images/reviews37/gettygen/gettygen.jpg"
-  },
-  {
-    "blog": "El escritorio de McAllus",
-    "titulo": "Para siempre",
-    "link": "https://escritura.social/mcallus/para-siempre",
-    "fecha": "16/12/2026 11:58",
-    "contenido": "",
-    "imagen": null
-  },
-  {
-    "blog": "CozyKis",
-    "titulo": "Análisis de Apple Crumble",
-    "link": "https://cozykis.kisworld.es/analisis-de-apple-crumble/",
-    "fecha": "16/12/2026 11:56",
-    "contenido": "Una cena con una familia de lo más variopinta que esconde muchos secretos y lugares por cotillear\nLa entrada Análisis de Apple Crumble se publicó primero en CozyKis.",
-    "imagen": null
-  },
-  {
-    "blog": "56K.ES",
-    "titulo": "Debian 16 se llamará Gabby",
-    "link": "https://56k.es/fanta/debian-16-se-llamara-gabby/",
-    "fecha": "16/12/2026 11:17",
-    "contenido": "Debian 16 se llamará «Gabby». Recordemos que las versiones de Debian se basan siempre en nombres de juguetes de las películas de Toy Story: Debian 13 &#8211; Trixie Debian 14 &#8211; Forky Debian 15 &#8211; Duke Debian 16 &#8211; Gabby Y recordemos que la versión estable actual es la 13 (escrito est",
-    "imagen": null
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "\"Heterodoxia\" Ya Se Encuentra Disponible | Tribal Presenta Su Nuevo Trabajo",
-    "link": "https://www.delotroladometal.com.ar/2026/12/16/tribal-presenta-su-nuevo-trabajo/",
-    "fecha": "16/12/2026 10:35",
-    "contenido": "Como siempre decimos, recorrer Argentina musicalmente es un trabajo árduo pero satisfactorio. Uno se puede...\nThe post \"Heterodoxia\" Ya Se Encuentra Disponible | Tribal Presenta Su Nuevo Trabajo first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
-    "blog": "Erica Fustero",
-    "titulo": "kissabō Christmas market",
-    "link": "https://www.ericafustero.com/2026-12-kissabo-christmas-market",
-    "fecha": "16/12/2026 09:24",
-    "contenido": "Si estás en Berlín, todavía estás a tiempo de visitar el mercado de Navidad de kissabō, donde encontrarás una selección cuidada de tés y creaciones artesanales de Berlín y más allá. If you're in Berlin, there's still time to visit kissabō's Christmas market, where you'll find a curated selection of ",
-    "imagen": null
-  },
-  {
-    "blog": "ENTRE DRAGONES Y PINGÜINOS",
-    "titulo": "Malentendidos sobre la tipografía Sans-IA",
-    "link": "https://angelesbroullon.gitlab.io/entredragonesypinguinos/2026/12/16/20261216-sans-ia-font/",
-    "fecha": "16/12/2026 09:00",
-    "contenido": "Se está dando mucha promoción a la tipografía Sans-IA, que hace bastante daño y poco bien",
-    "imagen": null
-  },
-  {
-    "blog": "_ voidNull",
-    "titulo": "Reproducir Blu-Ray en GNU/Linux",
-    "link": "https://voidnull.es/reproducir-blu-ray-en-gnu-linux/",
-    "fecha": "16/12/2026 08:12",
-    "contenido": "Aprende a reproducir discos Blu-ray en GNU/Linux utilizando VLC e instalando las bibliotecas necesarias para disfrutar de tu colección de películas en formato físico.",
-    "imagen": "https://voidnull.es/content/images/2026/12/bluray-1.png"
-  },
-  {
-    "blog": "matizeta",
-    "titulo": "Reglas básicas para ser un gentleman usando el móvil",
-    "link": "https://matizeta.com/2026/12/16/reglas-basicas-para-ser-un-gentleman-usando-el-movil/",
-    "fecha": "16/12/2026 08:11",
-    "contenido": "Un conjunto de 26 reglas de etiqueta digital a tener en cuenta para comportarte como un caballero o una dama.",
-    "imagen": null
-  },
-  {
-    "blog": "Guillermo Latorre | Feed RSS",
-    "titulo": "La enmierdificación de los buscadores",
-    "link": "https://guillermolatorre.com/clips/la-enmierdificacion-de-los-buscadores",
-    "fecha": "16/12/2026 08:00",
-    "contenido": "Un buen repaso al estado actual de los buscadores, con un panorama poco alentador. Nombra a Google, Bing, DuckDuckGo, Ecosia, Qwant, Brave Search y Kagi, y ninguno sale bien parado: unos saturados de anuncios y de resúmenes de IA, otros dependen de los grandes y otros arrastran decisiones difíciles ",
-    "imagen": null
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "Cuadernos de temas comunes",
-    "link": "https://bosque-protector.com/luci/2026-12-16-cuadernos-temas-comunes",
-    "fecha": "16/12/2026 06:24",
-    "contenido": "El fin es ir recogiendo las perlas de sabiduría que encuentres, añadiendo si procede tus propias reflexiones.",
     "imagen": null
   }
 ]
