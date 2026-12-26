@@ -1,6 +1,54 @@
 [
   {
     "blog": "El bosque protector",
+    "titulo": "Vivir y Sonreír -3- Mi familia de vivos y fantasmas",
+    "link": "https://bosque-protector.com/ficcion/vivir/003",
+    "fecha": "26/12/2026 03:04",
+    "contenido": "Querida Alma Desconocida, hoy te presentaré a mi familia de vivos y fantasmas. Fantasmas: los primos, los tíos, los abuelos, un hermanito al que no pusimos nombre pero yo digo que se llama Pío porque es pequeño y bonito, y Fantasma Papá. Todos murieron de las muertes menos a papá, que lo mataron. Sa",
+    "imagen": null
+  },
+  {
+    "blog": "Manu Mateos",
+    "titulo": "Apetecer la nada",
+    "link": "https://www.macram.es/posts/2026/12/apetecer-la-nada/",
+    "fecha": "25/12/2026 23:22",
+    "contenido": "No es lo mismo que no te apetezca nada a que te apetezca nada. No es lo mismo que no te apetezca salir a que te apetezca no salir. O sí. Pero no. Es como en el anuncio de Rocío Jurado: es lo mismo pero no es lo mismo.",
+    "imagen": null
+  },
+  {
+    "blog": "El condón roto de GNU",
+    "titulo": "Lanzamiento Ubuntu Touch 24.04-1.7",
+    "link": "https://elcondonrotodegnu.wordpress.com/2026/12/25/lanzamiento-ubuntu-touch-24-04-1-7/",
+    "fecha": "25/12/2026 21:15",
+    "contenido": "Lanzamiento Ubuntu Touch 24.04-1.6\nCorrecciones de seguridad",
+    "imagen": "https://elcondonrotodegnu.wordpress.com/wp-content/uploads/2026/12/lanzamiento-ubuntu-touch-24.04-1.7-correcciones-en-las-notificaciones-push.png"
+  },
+  {
+    "blog": "El cuarto de GatoOscuro",
+    "titulo": "Charlando con artistas – Julie Swans",
+    "link": "https://gatooscuro.xyz/charlando-con-artistas-julie-swans/",
+    "fecha": "25/12/2026 20:29",
+    "contenido": "Meses atrás venía teniendo la idea de conversar con diferentes artistas de mi entorno. Lamentablemente, dicha idea se ha venido retrasando junto con otras. ¡El tiempo es muy limitado! Y\nSeguir leyendo  Charlando con artistas &#8211; Julie Swans\nEl cargo Charlando con artistas &#8211; Julie Swans apa",
+    "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 5 imágenes en Stellar Blade",
+    "link": "https://labaudric.net/galeria/stellar-blade",
+    "fecha": "25/12/2026 18:16",
+    "contenido": "    ",
+    "imagen": "https://labaudric.net/gallery-thumb/stellar_blade/20261225123130_1.webp"
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 3 videos en Stellar Blade",
+    "link": "https://labaudric.net/videos/stellar-blade",
+    "fecha": "25/12/2026 18:02",
+    "contenido": "  ",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7053/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261226%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261226T040033Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=d49e79b00ab514aaa1451a9620b3e754445ba26da1fb894cbb20a5a02ea4dd63"
+  },
+  {
+    "blog": "El bosque protector",
     "titulo": "Feliz Navidad 2026",
     "link": "https://bosque-protector.com/luci/2026-12-25-feliz-navidad",
     "fecha": "25/12/2026 17:30",
@@ -112,14 +160,6 @@
     "imagen": null
   },
   {
-    "blog": "labaudric",
-    "titulo": "audric subió VI. Stellar Blade - Un desierto sin electricidad en Stellar Blade",
-    "link": "https://labaudric.net/videos/stellar-blade/7046",
-    "fecha": "24/12/2026 20:09",
-    "contenido": "",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7046/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261225%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261225T180951Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=a7afe3d108bf76cbd7abf31246dd016e11cc0e3684e89d993f9c5aa589631e47"
-  },
-  {
     "blog": "Diana                                                   Laurencich",
     "titulo": "¿Por qué el 25 de diciembre decimos que es Navidad?",
     "link": "https://dianalaurencich.wordpress.com/2026/12/24/por-que-el-25-de-diciembre-decimos-que-es-navidad/",
@@ -206,6 +246,14 @@
     "fecha": "24/12/2026 05:52",
     "contenido": "brillan las ventanas - las oficinas muertas - ¡niños jugando!",
     "imagen": null
+  },
+  {
+    "blog": "Chancli.dev",
+    "titulo": "Mi mejor foto de 2026",
+    "link": "https://chancli.dev/blog/foto-mas-epica-2026.html",
+    "fecha": "24/12/2026 00:00",
+    "contenido": "A poco menos de una semana para que acabe este 2026, sin duda, después de todo lo pasado esta va a ser mi foto más épica de todo 2026.\n",
+    "imagen": "https://ik.imagekit.io/9rmw96z6f/chanclidev/IMG_3395__1__Y4WZG8_AZ.jpeg"
   },
   {
     "blog": "La Madre Que Parió al Pato Negro",
@@ -781,7 +829,7 @@
     "link": "https://labaudric.net/videos/stellar-blade",
     "fecha": "20/12/2026 19:04",
     "contenido": "    ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7026/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261225%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261225T180951Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=d17bbe9f2b031741ed4e37db97eb59b016238443cc1be336b9b4ace7173a5dac"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7026/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261226%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261226T040033Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=5bf7ff49ba6caa51fb842383a0e4b829b451eebab474def0ee63a8c0cca74356"
   },
   {
     "blog": "Papel y poesía",
@@ -856,14 +904,6 @@
     "imagen": null
   },
   {
-    "blog": "El bosque protector",
-    "titulo": "Programita chiquito para añadir una entrada nueva a un feed atom",
-    "link": "https://bosque-protector.com/code/2026-12-19-crea-entrada-atom.html",
-    "fecha": "19/12/2026 15:47",
-    "contenido": "Un sencillo script de python que usa Jinja2. Ver título.",
-    "imagen": null
-  },
-  {
     "blog": "El Cordón",
     "titulo": "Juegos multijugador en Linux",
     "link": "https://geroluna44.github.io/blog/posts/multijugador-linux/",
@@ -910,21 +950,5 @@
     "fecha": "19/12/2026 07:58",
     "contenido": "Pongo los enlaces según unas categorías con un desplegable abierto (con summary y details para que se puedan colapsar) y el número total de enlaces. Para cada enlace añado el título con el que me lo guardo tipo hiperenlace (llevan target=\"_blank\" y rel=\"noopener noreferrer\"), y entre paréntesis la p",
     "imagen": null
-  },
-  {
-    "blog": "CozyKis",
-    "titulo": "Rebajas de Invierno de Steam",
-    "link": "https://cozykis.kisworld.es/rebajas-de-invierno-de-steam/",
-    "fecha": "18/12/2026 18:56",
-    "contenido": "Todos los juegos por menos de 5€ que podrás encontrar en las rebajas de Invierno en Steam\nLa entrada Rebajas de Invierno de Steam se publicó primero en CozyKis.",
-    "imagen": null
-  },
-  {
-    "blog": "Victorhck in the free world",
-    "titulo": "#openSUSE Tumbleweed revisión de la semana 51 de 2026",
-    "link": "https://victorhckinthefreeworld.com/2026/12/18/opensuse-tumbleweed-revision-de-la-semana-51-de-2026/",
-    "fecha": "18/12/2026 18:51",
-    "contenido": "Tumbleweed es una distribución de GNU/Linux \"Rolling Release\" o de actualización contínua. Aquí puedes estar al tanto de las últimas novedades.",
-    "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
   }
 ]
