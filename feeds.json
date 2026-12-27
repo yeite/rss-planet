@@ -1,5 +1,29 @@
 [
   {
+    "blog": "El condón roto de GNU",
+    "titulo": "Lanzamiento Ubuntu Touch 24.04-2.3",
+    "link": "https://elcondonrotodegnu.wordpress.com/2026/12/26/lanzamiento-ubuntu-touch-24-04-2-3/",
+    "fecha": "26/12/2026 21:48",
+    "contenido": "Lanzamiento Ubuntu Touch 24.04-2.3\nCorrecciones en las notificaciones push, la batería en modo de espera, la mensajería y el navegador Morph",
+    "imagen": "https://elcondonrotodegnu.wordpress.com/wp-content/uploads/2026/12/lanzamiento-ubuntu-touch-24.04-2.3-correcciones-en-las-notificaciones-push-la-bateria-en-modo-de-espera-la-mensajeria-y-el-navegador-morph.png"
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 12 imágenes en Stellar Blade, Cloudpunk",
+    "link": "https://labaudric.net/galeria/stellar-blade",
+    "fecha": "26/12/2026 20:01",
+    "contenido": "      +6 más",
+    "imagen": "https://labaudric.net/gallery-thumb/cloudpunk/20261226204545_1.webp"
+  },
+  {
+    "blog": "El Refugio de un Nerd",
+    "titulo": "Aprendiendo C | I",
+    "link": "https://elrefugiodeunnerd.es/2026/12/26/aprendiendo-c-i/",
+    "fecha": "26/12/2026 17:41",
+    "contenido": "04/09/26 Llevo meses queriendo entrar a esto del porting de ROMs para Android, Halium y todo este tema. Como todo,tengo que tener unos conocimientos antes, y por lo que se ve, uno de ellos es tener un nivel básico de C. Esto es debido a que Android, al tomar base del kernel de Linux, usa [&#8230;]",
+    "imagen": null
+  },
+  {
     "blog": "Tecno y Soft - Tecno y Soft",
     "titulo": "Internet Muerto, cuando nadie lee a nadie",
     "link": "https://tecnoysoft.com/2026/12/26/internet-muerto-cuando-nadie-lee-a-nadie/",
@@ -30,6 +54,14 @@
     "fecha": "26/12/2026 15:05",
     "contenido": "Tokamak no es solo una propuesta para modificar el diseño de Plasma, también ofrece propuestas para expandir las funcionalidades del escritorio de KDE con muchas y buenas propuestas",
     "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 4 videos en Stellar Blade",
+    "link": "https://labaudric.net/videos/stellar-blade",
+    "fecha": "26/12/2026 14:41",
+    "contenido": "   ",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7061/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261227%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261227T034349Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=3ce31a4ff2ac9b8daf0532aa184f2bdac058289bcf08e7ccc674bff18a036656"
   },
   {
     "blog": "Fixionauta",
@@ -65,19 +97,19 @@
   },
   {
     "blog": "labaudric",
-    "titulo": "audric subió 11 imágenes en Stellar Blade",
-    "link": "https://labaudric.net/galeria/stellar-blade",
-    "fecha": "26/12/2026 12:16",
-    "contenido": "      +5 más",
-    "imagen": "https://labaudric.net/gallery-thumb/stellar_blade/20261226112104_1.webp"
-  },
-  {
-    "blog": "labaudric",
     "titulo": "Actividades Diciembre 2026",
     "link": "https://labaudric.net/blog/noticias/actividades-diciembre-2026",
     "fecha": "26/12/2026 09:54",
     "contenido": "¡Otro mes, otra entrada!\n\n\nEste mes si hubieron novedades en el backend de la web. Destaca lo que añadí hace apenas unos días, un &quot;BotGuard&quot;, así se llama el modulo. Vibecodeado, como todo el resto de la web.\nMe estaba cansando seriamente de ver los contadores de visitas, de todos los elem",
     "imagen": "https://labaudric.net/gallery-watermarked/stellar_blade/20261225122748_1.webp"
+  },
+  {
+    "blog": "Rodriac Copen",
+    "titulo": "Portada de la Web del Escritor Rodriac Copen",
+    "link": "https://rodriaccopen.blogspot.com/2026/04/portada-de-la-web-de-rodriac-copen.html",
+    "fecha": "26/12/2026 06:00",
+    "contenido": "&nbsp; ⭐ Acerca De Rodriac Copen✔ ¿Quién Soy?✔ El Diario de Rodriac✔&nbsp;Calendario 2027&nbsp;⭐Descárgalo GRATIS✔ Contacta con Rodriac&nbsp;✔ Colabora con la Web✔&nbsp;Lo Más Visto de la Web✔ Mapa del Sitio&nbsp;⭐Recomendado✔&nbsp;Proyectos en Carpeta⭐ Descargas✔ Descargas Gratuitas✔ Compra mis PDF",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlz2atQN9zlqvt7Cn27q5INM-LdWN3VhvP-cFASD98E5aF4-fhjNDSZhIgxRhv4t0APvMSDl186xJfFHtto86Qs-gkHqKweZIayLRNtmi6OqvnVzxl07CKZx_FWwM9ZDXVcq_-yR6re-Bnus5Zb12gpsdp9Geg28rXSvPf1I5SVd_dZLjY438M_IlaaY0/s72-c/Portada%20General%20650px.jpg"
   },
   {
     "blog": "El bosque protector",
@@ -96,6 +128,14 @@
     "imagen": null
   },
   {
+    "blog": "Rodriac Copen",
+    "titulo": "Ensayo Especulativo Hard SciFi: \"Expansión Humana al Espacio\"",
+    "link": "https://rodriaccopen.blogspot.com/2026/12/ensayo-especulativo-hard-scifi.html",
+    "fecha": "25/12/2026 21:41",
+    "contenido": "&nbsp;🍀 Ensayo Especulativo de Ciencia Ficción Dura🌹 Expansión Humana al Espaciopor Rodriac CopenMucho se especula sobre los posibles viajes interplanetarios, colonizaciones futuras, nacimientos de humanos durante viajes interestelares o en nuevas colonias humanas, hibernación prolongada&nbsp; y otr",
+    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8yANnn08wxBXMBXVcJLboGfcrhaAF0g2xHwJTumAH8UV-KU-712-lWCEiV0ISCR4-heH5aYVeTRFwwOIaymyAQliWw3WKCXbQ47TtLVhxq8wJUMfr0XsQDkscufhG4PnJEpNbwoC-AoK0Ud2VNjVNocOHYej5JPHUI1xMwc52iZv5fis-Vr_puFBmoDQ/s72-c/Blogger.jpg"
+  },
+  {
     "blog": "El condón roto de GNU",
     "titulo": "Lanzamiento Ubuntu Touch 24.04-1.7",
     "link": "https://elcondonrotodegnu.wordpress.com/2026/12/25/lanzamiento-ubuntu-touch-24-04-1-7/",
@@ -110,14 +150,6 @@
     "fecha": "25/12/2026 20:29",
     "contenido": "Meses atrás venía teniendo la idea de conversar con diferentes artistas de mi entorno. Lamentablemente, dicha idea se ha venido retrasando junto con otras. ¡El tiempo es muy limitado! Y\nSeguir leyendo  Charlando con artistas &#8211; Julie Swans\nEl cargo Charlando con artistas &#8211; Julie Swans apa",
     "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "audric subió 3 videos en Stellar Blade",
-    "link": "https://labaudric.net/videos/stellar-blade",
-    "fecha": "25/12/2026 18:02",
-    "contenido": "  ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7053/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261226%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261226T171157Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=b8e08f0eca95223b6babf55d933a1237e86ac1048c9828107adce31fa993774e"
   },
   {
     "blog": "El bosque protector",
@@ -160,6 +192,14 @@
     "imagen": "https://www.fabio.com.ar/images/reviews37/ldv973.jpg"
   },
   {
+    "blog": "Interlan",
+    "titulo": "Recomendacion: Ntfy",
+    "link": "https://interlan.ec/blog/2026/12/25/recomendacion-ntfy/",
+    "fecha": "25/12/2026 14:00",
+    "contenido": "Si andas metido en proyectos propios o de código abierto y necesitas enviar notificaciones push a tu teléfono sin depender de los servicios de Google, ntfy es una alternativa que vale la pena revisar. Llevo un tiempo trasteando con esta herramienta y, aunque al principio su funcionamiento resulta al",
+    "imagen": null
+  },
+  {
     "blog": "Del Otro Lado Metal",
     "titulo": "Lo Nuevo Que Se Viene Y Que Podemos Esperar | Lo Que Se Viene En 2027",
     "link": "https://www.delotroladometal.com.ar/2026/12/25/lo-que-se-viene-en-2027/",
@@ -169,7 +209,7 @@
   },
   {
     "blog": "Malagueños originales y libres",
-    "titulo": "El último post de 2026",
+    "titulo": "El último post de 2026: Resumen del año de Malagueños Originales y Libres",
     "link": "https://malagaoriginal.blogspot.com/2026/12/el-ultimo-post-de-2026.html",
     "fecha": "25/12/2026 09:18",
     "contenido": "Este es el último post de este año, así que es un buen momento para repasar lo que hemos visto en el blog durante los últimos 12 meses:Eventos&nbsp;2026 ha sido un año lleno de eventos interesantes en Málaga de los que hemos hablado por aquí.Tenemos los habituales OpenSouthCode, un referente en el m",
@@ -294,14 +334,6 @@
     "fecha": "24/12/2026 06:00",
     "contenido": "Todo el temario TAI en un documento para imprimir: mapas por bloque, 34 fichas, líneas temporales, tablas de datos y las 100 ideas que más caen.\nLa entrada Repaso de última semana: todo el temario TAI en fichas para imprimir se publicó primero en Mareos de un geek.",
     "imagen": null
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "Portada de la Web del Escritor Rodriac Copen",
-    "link": "https://rodriaccopen.blogspot.com/2026/04/portada-de-la-web-de-rodriac-copen.html",
-    "fecha": "24/12/2026 06:00",
-    "contenido": "&nbsp; ⭐ Acerca De Rodriac Copen✔ ¿Quién Soy?✔ El Diario de Rodriac✔&nbsp;Calendario 2027&nbsp;⭐Descárgalo GRATIS✔ Contacta con Rodriac&nbsp;✔ Colabora con la Web✔&nbsp;Lo Más Visto de la Web✔ Mapa del Sitio&nbsp;⭐Recomendado✔&nbsp;Proyectos en Carpeta⭐ Descargas✔ Descargas Gratuitas✔ Compra mis PDF",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlz2atQN9zlqvt7Cn27q5INM-LdWN3VhvP-cFASD98E5aF4-fhjNDSZhIgxRhv4t0APvMSDl186xJfFHtto86Qs-gkHqKweZIayLRNtmi6OqvnVzxl07CKZx_FWwM9ZDXVcq_-yR6re-Bnus5Zb12gpsdp9Geg28rXSvPf1I5SVd_dZLjY438M_IlaaY0/s72-c/Portada%20General%20650px.jpg"
   },
   {
     "blog": "El bosque protector",
@@ -901,7 +933,7 @@
     "link": "https://labaudric.net/videos/stellar-blade",
     "fecha": "20/12/2026 19:04",
     "contenido": "    ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7026/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261226%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261226T171157Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=81971b2247598a44687c071732a03fda0cddedf2145103d1e7988e02c7f99c6a"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7026/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261227%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261227T034349Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=11e543d6bedf4ea5fc22c28d96771f9a0852569d82b804c698cd57ef1f837517"
   },
   {
     "blog": "Papel y poesía",
@@ -926,45 +958,5 @@
     "fecha": "20/12/2026 08:00",
     "contenido": "Camilo se jubila y decide recuperar las ilusiones de su infancia. Un relato con humor sobre el paso del tiempo y las cosas que no hicimos cuando tocaba.\nLa entrada Las cosas que me gustan ya no huelen como antes se publicó primero en Pepógrafo.",
     "imagen": "https://i0.wp.com/pepografo.com/wp-content/uploads/2026/12/camilo-triciclo.jpg?fit=1600%2C900&ssl=1"
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "Poemas - Velo de nieblas",
-    "link": "https://bosque-protector.com/poemas/",
-    "fecha": "20/12/2026 03:29",
-    "contenido": "Añado el Haikú «velo de nieblas».",
-    "imagen": null
-  },
-  {
-    "blog": "Si lo haces, hazlo bien!",
-    "titulo": "Más tiburones que peces",
-    "link": "https://vctrsnts.codeberg.page/posts/2026-12-20-opinion-semana/",
-    "fecha": "19/12/2026 23:00",
-    "contenido": "Esto no es informática, ni tecnología, ni una auditoría de seguridad... pero hoy toca hablar de tiburones, brechas de seguridad y algún que otro despiste",
-    "imagen": null
-  },
-  {
-    "blog": "Erica Fustero",
-    "titulo": "Analog vs digital",
-    "link": "https://www.ericafustero.com/2026-12-analog-vs-digital",
-    "fecha": "19/12/2026 22:06",
-    "contenido": "Esta semana vi un documental bastante entrañable sobre el resurgir de la fotografía analógica. Se llama Analog, está dirigido por Henry Thong y se puede ver en YouTube. Toca muchos temas y creo que hace un buen trabajo representando lo diversa que es la comunidad de fotografía analógica.Grain: Analo",
-    "imagen": null
-  },
-  {
-    "blog": "CozyKis",
-    "titulo": "Análisis de Greenhearth Necromancer",
-    "link": "https://cozykis.kisworld.es/analisis-de-greenhearth-necromancer/",
-    "fecha": "19/12/2026 21:21",
-    "contenido": "Nos permite crear y cuidar nuestro jardín virtual mientras hacemos otras tareas y conocemos al vecindario\nLa entrada Análisis de Greenhearth Necromancer se publicó primero en CozyKis.",
-    "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "audric subió 8 imágenes en Stellar Blade",
-    "link": "https://labaudric.net/galeria/stellar-blade",
-    "fecha": "19/12/2026 18:15",
-    "contenido": "      +2 más",
-    "imagen": "https://labaudric.net/gallery-thumb/stellar_blade/20261219165434_1.webp"
   }
 ]
