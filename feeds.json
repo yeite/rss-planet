@@ -1,5 +1,45 @@
 [
   {
+    "blog": "pedrolr blog",
+    "titulo": "Publicando con visibilidad privada en el blog",
+    "link": "https://pedrolr.es/blog/publicando-con-visibilidad-privada-en-el-blog/",
+    "fecha": "29/12/2026 05:06",
+    "contenido": "A veces escribo algún post y al final no estoy seguro de publicarlo como tal de forma pública. Entonces dejo la entrada escrita pero no en borradores, sino publicada con visibilidad privada. De esta forma, solo yo con login las puedo ver: aparecen en el index con \"Privado:\" antes del título del post",
+    "imagen": null
+  },
+  {
+    "blog": "El bosque protector",
+    "titulo": "RE: No abandones tu blog todavía...",
+    "link": "https://bosque-protector.com/luci/2026-12-29-RE-no-abandones-tu-blog-internet-todavia-necesita-personas",
+    "fecha": "29/12/2026 04:13",
+    "contenido": "Comentario a la entrada de José Miguel de tecnosoft.com",
+    "imagen": null
+  },
+  {
+    "blog": "JavierSam",
+    "titulo": "El “Creative Journey” de Kay Hilman (episodios 1, 2 y 3)",
+    "link": "https://javiersam.uy/2026/12/el-creative-journey-de-kay-hilman-episodios-1-2-y-3.html",
+    "fecha": "29/12/2026 03:00",
+    "contenido": "En agosto publiqué una entrada dedicada a Noxius, el corto animado de Kay Hilman que, al mes siguiente, fue uno de los nominados para la categoría “Mejor diseño” de los Suzanne Awards 2026. Al final de esa entrada decía: &#8230;Kay promete publicar más. Así que hay que mantener un ojo atento en este",
+    "imagen": null
+  },
+  {
+    "blog": "Eterno aprendiz",
+    "titulo": "Un año más: Pensamientos y ritos de fin de año",
+    "link": "https://altgr.xyz/2026/12/28/un-ano-mas-pensamientos-y-ritos-de-fin-de-ano/",
+    "fecha": "29/12/2026 00:36",
+    "contenido": "Algunos pensamientos contradictorios invanden mi cabeza cada vez que se acerca el fin de año. Mi lado más racional &#8211;ese que tiene harta influencia en mí&#8211; me hace pensar en que el fin de año es un día más como cualquier otro. Una fecha escogida de manera arbitraria, por lo tanto, todo rit",
+    "imagen": null
+  },
+  {
+    "blog": "Un blog",
+    "titulo": "No seas malo, no te podés comprar un Tesla",
+    "link": "https://nachof.blog/posts/2026/no-seas-malo-no-te-podes-comprar-un-tesla/",
+    "fecha": "28/12/2026 23:11",
+    "contenido": "Resulta que Tesla empezó a vender autos en Uruguay hace un par de meses. Y son más baratos de lo que la gente esperaba. Pero no esperaba que la gente los compre, la verdad.\nO sea, no entiendo qué nivel de vivir abajo de una piedra tenés que tener para no saber que comprarte un tesla es casi como sal",
+    "imagen": null
+  },
+  {
     "blog": "Manu Mateos",
     "titulo": "Mis tardes en el pequeño café de Tokio",
     "link": "https://www.macram.es/libros/mis-tardes-en-el-pequeno-cafe-de-tokio/",
@@ -149,7 +189,7 @@
     "link": "https://labaudric.net/videos/stellar-blade/7064",
     "fecha": "27/12/2026 19:44",
     "contenido": "",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7064/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261228%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261228T215203Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=fb036461a3d3d1850a9752aca6b49573b651252ce6d7d4cd35ca2a69d81faa85"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7064/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261229%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261229T052721Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=7497abf7e1b7f2d6d9333d924356be4303b83949276f821f2540559109c04e68"
   },
   {
     "blog": "Gabo Scribe",
@@ -389,7 +429,7 @@
     "link": "https://labaudric.net/videos/stellar-blade",
     "fecha": "26/12/2026 14:41",
     "contenido": "   ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7061/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261228%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261228T215203Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=2d109228d010ba604455e2bd620e5e110884effafb9fffd3333d5bab2ef867f3"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7061/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261229%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261229T052721Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=fb33f8544e777ee435b2d81816f16b4037df6396e4c954a1ad4892aa269d4ed2"
   },
   {
     "blog": "Fixionauta",
@@ -1046,37 +1086,5 @@
     "fecha": "22/12/2026 08:00",
     "contenido": "Extremadura esconde más de 200 piedras sagradas documentadas por REDEX. Rocas donde se realizaban antiguos rituales de fertilidad, se buscaba conocer el futuro o se creía que habitaban seres sobrenaturales. Descubre sus leyendas, los municipios donde se encuentran y la historia de un patrimonio sorp",
     "imagen": "https://i0.wp.com/pepografo.com/wp-content/uploads/2026/12/miliarioscasarcaceres4.jpg?fit=1200%2C900&ssl=1"
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "Fedro -1- Sócrates contra el amor",
-    "link": "https://bosque-protector.com/noficcion/2026-12-22-fedro-socrates-vs-amor.html",
-    "fecha": "22/12/2026 05:03",
-    "contenido": "Cuaderno de temas comunes de la parte de Fedro donde Sócrates se manifiesta en contra del amor y sus perjuicios.",
-    "imagen": null
-  },
-  {
-    "blog": "Si dios te da limones",
-    "titulo": "Estimado 2027...",
-    "link": "https://sidiostedalimones.com/blog/2026/estimado-2027/",
-    "fecha": "22/12/2026 00:00",
-    "contenido": "",
-    "imagen": null
-  },
-  {
-    "blog": "NevatBlog",
-    "titulo": "Flatpak: limpiando runtimes huérfanos",
-    "link": "https://nevat.neocities.org/flatpak_22122026.html",
-    "fecha": "22/12/2026 00:00",
-    "contenido": "Flatpak simplifica la instalación de programas ya que incluye todos los componentes (runtimes) necesarios para su funcionamiento, todo a ello a costa de requerir más espacio en disco. Por suerte disponemos de algunas herramientas para tener esto bajo control.",
-    "imagen": null
-  },
-  {
-    "blog": "Terminal Noir — Blog de Nico Fernandez",
-    "titulo": "Resumen de Diciembre",
-    "link": "https://www.nicofernandez.es/blog/resumen-de-diciembre/",
-    "fecha": "22/12/2026 00:00",
-    "contenido": "Se resume, como ha ido en general el mes en varios ámbitos.",
-    "imagen": null
   }
 ]
