@@ -1,10 +1,82 @@
 [
   {
+    "blog": "El bosque protector",
+    "titulo": "Fedro -2- Sócrates a favor del Amor",
+    "link": "https://bosque-protector.com/luci/2026-12-30-socrates-pro-amor",
+    "fecha": "30/12/2026 16:09",
+    "contenido": "Otro parte de mi cuaderno de temas comunes",
+    "imagen": null
+  },
+  {
+    "blog": "56K.ES",
+    "titulo": "Nginx – Permitir acceso a un custom user agent desde una IP especifica",
+    "link": "https://56k.es/fanta/nginx-permitir-acceso-a-un-custom-user-agent-desde-una-ip-especifica/",
+    "fecha": "30/12/2026 15:55",
+    "contenido": "Existe un complemento para Firefox llamado «Custom UserAgent String» que te permite configurar en un navegador web un diferente user-agent dependiendo de la web que visites. Esto es buena cosa para aumentar un poco la seguridad de ciertos sitios web que no quieres que sean accesibles por cualquiera.",
+    "imagen": null
+  },
+  {
+    "blog": "danielaragay.net",
+    "titulo": "No es un salvapantallas: son medusas de verdad 🪼 Bang Saen, Tailandia",
+    "link": "https://blog.danielaragay.net/no-es-un-salvapantallas-son-medusas-de-verdad-bang-saen-tailandia/",
+    "fecha": "30/12/2026 13:57",
+    "contenido": "Estas medusas están en Bang Saen, en Tailandia, en un acuario que lleva una universidad. Es modesto, y vale mucho la pena: medusas, tiburones, buceadores y un túnel donde las rayas te pasan por encima. Mi marido, que es tailandés, paga 80 bahts. Yo, como extranjero, 220: unos 6…",
+    "imagen": "https://blog.danielaragay.net/content/images/2026/12/maxresdefault-5.jpg"
+  },
+  {
+    "blog": "pedrolr blog",
+    "titulo": "Lecturas de diciembre de 2026",
+    "link": "https://pedrolr.es/blog/lecturas-de-diciembre-de-2026/",
+    "fecha": "30/12/2026 12:57",
+    "contenido": "Según los datos que manejo, agosto, diciembre y enero son los meses que más literatura o no ficción leo. Durante el curso, apenas saco tiempo para leer entre semana y lo que leo suele ser durante el fin de semana. Empiezo con los highlights de las lecturas de diciembre: Libros leídos: 7. Formato: 5 ",
+    "imagen": null
+  },
+  {
+    "blog": "Fixionauta",
+    "titulo": "",
+    "link": "https://fixionauta.net/2026/12/30/269728/",
+    "fecha": "30/12/2026 12:30",
+    "contenido": "Gojira (Ishirō Honda, 1954). Trama antibelicista con personajes que sobrevivieron a la Segunda Guerra Mundial y a las bombas atómicas lanzadas por Estados Unidos (cagándola entonces, cagándola ahora); mi favorito es Daisuke Serizawa. La nota sobre Shin Gojira (Hideaki Anno &#38; Shinji Higuchi, 2016",
+    "imagen": null
+  },
+  {
+    "blog": "Fabio.com.ar",
+    "titulo": "Un año lleno de proyectos personales",
+    "link": "https://www.fabio.com.ar/10111-un-ano-lleno-de-proyectos-personales",
+    "fecha": "30/12/2026 12:00",
+    "contenido": "    \nHa sido un largo a&ntilde;o, misma extensi&oacute;n que el anterior, pero... oiga, se sinti&oacute; fuerte, jeje.\nY entre todo eso tuve muchos proyectos personales, algunos de desarrollo, otros de creaci&oacute;n de contenido, otros m&aacute;s personales, as&iacute; que para hacer un repaso de ",
+    "imagen": "https://www.fabio.com.ar/images/reviews37/2026productivo.jpg"
+  },
+  {
+    "blog": "El escritorio de McAllus",
+    "titulo": "Libros leídos en 2026",
+    "link": "https://escritura.social/mcallus/libros-leidos-en-2026",
+    "fecha": "30/12/2026 09:39",
+    "contenido": "",
+    "imagen": null
+  },
+  {
     "blog": "ENTRE DRAGONES Y PINGÜINOS",
-    "titulo": "La narrativa de \"Inteligencia Artificial y torpeza natural\"",
+    "titulo": "Refutando la narrativa de \"Inteligencia Artificial y torpeza natural\"",
     "link": "https://angelesbroullon.gitlab.io/entredragonesypinguinos/2026/12/30/20261230-mensaje-de-torpeza-natural/",
     "fecha": "30/12/2026 09:00",
     "contenido": "Los humanos programan las máquinas, luego si tienen \"torpeza natural\", esto genera \"torpeza artificial\"",
+    "imagen": null
+  },
+  {
+    "blog": "Mareos de un geek",
+    "titulo": "Ciberderechos en 2026: un año de cambios en la libertad de Internet",
+    "link": "https://mareosdeungeek.es/ciberderechos-2026/",
+    "fecha": "30/12/2026 08:20",
+    "contenido": "Bloqueos por el fútbol, DNS públicos que se marchan de Europa, Chat Control y verificación de edad: qué ha cambiado en 2026 y qué queda por decidir.\nLa entrada Ciberderechos en 2026: un año de cambios en la libertad de Internet se publicó primero en Mareos de un geek.",
+    "imagen": null
+  },
+  {
+    "blog": "56K.ES",
+    "titulo": "Roberta Flack: Suavemente me mata con su canción – Vinilo de 1973",
+    "link": "https://56k.es/fanta/roberta-flack-suavemente-me-mata-con-su-cancion-vinilo-de-1973/",
+    "fecha": "30/12/2026 06:00",
+    "contenido": "«Killing Me Softly with His Song» es un tema que algunas personas conocen porque «The Fugees» tienen una versión (una muy buena versión). Otra gente la conoce por una versión que hizo el cantante Pitingo y mucha otra por la versión de la que vengo a hablar en este post. La versión de Roberta Flack [",
     "imagen": null
   },
   {
@@ -13,6 +85,22 @@
     "link": "https://xol.ar/para-que-sirve-el-humano-freya/",
     "fecha": "30/12/2026 03:07",
     "contenido": "Sobre la experiencia humana sobrepasada por la inteligencia artificial y el rol de los humanos en este mundo nuevo.",
+    "imagen": null
+  },
+  {
+    "blog": "Alexis Alzate",
+    "titulo": "Cairn",
+    "link": "https://alexisalzate.com/blog/2026-12-30/",
+    "fecha": "30/12/2026 00:00",
+    "contenido": "\nSiempre me ha llamado la atención escalar. Tengo fotografías de cuando\nera niño, subido en el tejado de casa, a rocas grandes, pequeñas\nmontañas… Con el tiempo, fui adquiriendo una mejor sensación del\npelígro, y aprendí que quienes practican este deporte utilizan un equipo\nde seguridad.\nEn febrero ",
+    "imagen": "https://alexisalzate.com/Cairn.png"
+  },
+  {
+    "blog": "Fixionauta",
+    "titulo": "",
+    "link": "https://fixionauta.net/2026/12/29/269688/",
+    "fecha": "29/12/2026 19:30",
+    "contenido": "Hace unos días terminé de leer Haxo de Boulet (@bouletcorp2), publicado por Les Éditions Digitales, un proyecto editorial interesante. Cada mes publican el avance de un cómic digital a 4.22 euros (90 pesos, al momento de escribir esto) y si llegan a cierto número de ventas, publican el resto sin que",
     "imagen": null
   },
   {
@@ -29,6 +117,14 @@
     "link": "https://fixionauta.net/2026/12/29/269278/",
     "fecha": "29/12/2026 18:30",
     "contenido": "El año pasado (a último momento) leí Audition de Ryu Murakami. Me parece que Audition (Takashi Miike, 1999) es una buena adaptación que no deja escapar lo esencial de la historia. Los protagonistas se encuentran tan ahogados en la machirulada que no son capaces de comprender que sus acciones apestan",
+    "imagen": null
+  },
+  {
+    "blog": "quiroptero.blog",
+    "titulo": "Sedemequis",
+    "link": "https://www.quiroptero.blog/2026/12/sedemequis/",
+    "fecha": "29/12/2026 17:54",
+    "contenido": "Unos días en CDMX, libros de Pratchett y otras cosas",
     "imagen": null
   },
   {
@@ -120,28 +216,12 @@
     "imagen": "https://www.fabio.com.ar/images/reviews37/resumen2026/resumen2026.jpg"
   },
   {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "La Escena Underground Del Metal Nacional | Desde Argentina Hacia El Mundo",
-    "link": "https://www.delotroladometal.com.ar/2026/12/29/desde-argentina-hacia-el-mundo/",
-    "fecha": "29/12/2026 11:00",
-    "contenido": "2026 fue un año de bastante actividad en lo que tiene que ver con la...\nThe post La Escena Underground Del Metal Nacional | Desde Argentina Hacia El Mundo first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
     "blog": "El cuarto de GatoOscuro",
     "titulo": "¡Feliz navidad y año nuevo!",
     "link": "https://gatooscuro.xyz/feliz-navidad-y-ano-nuevo/",
     "fecha": "29/12/2026 10:42",
     "contenido": "¿Estamos todos, verdad? Pues hoy vengo a escribir un poco acerca de lo que fue este 2026 y de lo que espero del 2027. De primeras, les envío a todos\nSeguir leyendo  ¡Feliz navidad y año nuevo!\nEl cargo ¡Feliz navidad y año nuevo! apareció primero en El cuarto de GatoOscuro.",
     "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "audric subió Carrera de Glovos en Cloudpunk",
-    "link": "https://labaudric.net/videos/cloudpunk/7066",
-    "fecha": "29/12/2026 09:22",
-    "contenido": "",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7066/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261230%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261230T042554Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=bad2aded417944c58cab062c0b86f3bdfc96086e259a1874e1992af7f52e1633"
   },
   {
     "blog": "56K.ES",
@@ -232,14 +312,6 @@
     "imagen": null
   },
   {
-    "blog": "labaudric",
-    "titulo": "audric subió Concierto bajo la lluvia en Cloudpunk",
-    "link": "https://labaudric.net/galeria/cloudpunk/7065",
-    "fecha": "28/12/2026 17:06",
-    "contenido": "",
-    "imagen": "https://labaudric.net/gallery-thumb/cloudpunk/20261228175757_1.webp"
-  },
-  {
     "blog": "56K.ES",
     "titulo": "Kodak resucita el microfilm – Almacenamiento analógico",
     "link": "https://56k.es/fanta/kodak-resucita-el-microfilm-almacenamiento-analogico/",
@@ -312,14 +384,6 @@
     "imagen": "https://miperravida.anacronico.rocks/wp-content/uploads/2026/12/image_2026-12-18_19-42-11-edited-1024x683.jpg"
   },
   {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Se Anuncia La Salida De Su Nuevo Álbum | Un Nuevo Capítulo Para Fear Not",
-    "link": "https://www.delotroladometal.com.ar/2026/12/28/un-nuevo-capitulo-para-fear-not/",
-    "fecha": "28/12/2026 10:35",
-    "contenido": "Hace unos días atrás publicabamos nuestro listado de novedades o posibles novedades discográficas dentro de...\nThe post Se Anuncia La Salida De Su Nuevo Álbum | Un Nuevo Capítulo Para Fear Not first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
     "blog": "56K.ES",
     "titulo": "Gang Starr: Step in the Arena – Vinilo de 1991",
     "link": "https://56k.es/fanta/gang-starr-step-in-the-arena-vinilo-de-1991/",
@@ -358,14 +422,6 @@
     "fecha": "27/12/2026 23:00",
     "contenido": "&nbsp; &nbsp; Adiós, Rowdy Yates. Adiós, Keith Williams. Adiós, Joe. Adiós, Manco. Adiós, Rubio. Adiós, Carlo/Charlie. Adiós, Mariscal Jed Cooper. Adiós, Alguacil Walt Coogan. Adiós, Teniente Morris Schaffer. Adiós, Sylvester «Pardner» Newel. Adiós, Hogan. Adiós, Soldado Kelly. Adiós, Cabo John «McB",
     "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIQM5ryw9u9jBRTOISB6pY-9Bs5cXozDFK996Ayri2hLzthprccz98O0QKSNL2BmnMTU3ZV_EVpvvvS2Jke4vP9u5A1NwaoEirGwa9ly6CWoJvjpx8DZa_Hd3hk1ZN6ksacIBVl2seXmO8lAN47ehn2HI8Xqa6xZMVSouNh16_UG65BopPqPiewzRrnGll/s72-w400-h225-c/unforgiven.webp"
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "audric subió X. Stellar Blade - Detective privado EVE en Stellar Blade",
-    "link": "https://labaudric.net/videos/stellar-blade/7064",
-    "fecha": "27/12/2026 19:44",
-    "contenido": "",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7064/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261230%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261230T042554Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=e237d5b4662fd375a247e175bbccbef4cb045e4f94f38261ca960fbda5f2f319"
   },
   {
     "blog": "Gabo Scribe",
@@ -456,28 +512,12 @@
     "imagen": null
   },
   {
-    "blog": "labaudric",
-    "titulo": "audric subió 13 imágenes en Stellar Blade, Cloudpunk",
-    "link": "https://labaudric.net/galeria/stellar-blade",
-    "fecha": "27/12/2026 11:48",
-    "contenido": "      +7 más",
-    "imagen": "https://labaudric.net/gallery-thumb/cloudpunk/20261227123641_1.webp"
-  },
-  {
     "blog": "Victorhck in the free world",
     "titulo": "Prueba este script para probar Tokamak sin sustituir tu escritorio #KDE Plasma",
     "link": "https://victorhckinthefreeworld.com/2026/12/27/prueba-este-script-para-probar-tokamak-sin-sustituir-tu-escritorio-kde-plasma/",
     "fecha": "27/12/2026 11:18",
     "contenido": "Con este script puedes probar la sesión Tokamak en tu sistema junto con tu sesión actual y probar sus propuestas para el escritorio Plasma de KDE",
     "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Adler-Liljegren-Stigsson: The Kingdom | Nunca Es Tarde",
-    "link": "https://www.delotroladometal.com.ar/2026/12/27/nunca-es-tarde/",
-    "fecha": "27/12/2026 11:00",
-    "contenido": "(2026 &#8211; Retroactive Records/Melodic Passion Records) Hay historias que conviene destacar, pero sobretodo rescatar de...\nThe post Adler-Liljegren-Stigsson: The Kingdom | Nunca Es Tarde first appeared on Del Otro Lado Metal.",
-    "imagen": null
   },
   {
     "blog": "El escritorio de McAllus",
@@ -493,7 +533,7 @@
     "link": "https://pepografo.com/el-insufrible-oficio-de-dar-pena/",
     "fecha": "27/12/2026 08:00",
     "contenido": "La Divina Providencia, a la hora de repartir virtudes, fue absolutamente agarrada. Derramó unas pocas entre los elegidos y el resto de la humanidad se quedó a dos velas. El resultado de tan mísero reparto es que buena parte del personal, ante la ausencia de dones divinos, ha tenido que ingeniárselas",
-    "imagen": "https://i0.wp.com/pepografo.com/wp-content/uploads/2026/12/portada-dar-pena-2.jpg?fit=1600%2C761&ssl=1"
+    "imagen": "https://i0.wp.com/pepografo.com/wp-content/uploads/2026/12/portada-dar-pena-corregida-final.jpg?fit=1599%2C761&ssl=1"
   },
   {
     "blog": "PanicError",
@@ -560,14 +600,6 @@
     "imagen": "https://elcondonrotodegnu.wordpress.com/wp-content/uploads/2026/12/lanzamiento-ubuntu-touch-24.04-2.3-correcciones-en-las-notificaciones-push-la-bateria-en-modo-de-espera-la-mensajeria-y-el-navegador-morph.png"
   },
   {
-    "blog": "El Refugio de un Nerd",
-    "titulo": "Aprendiendo C | I",
-    "link": "https://elrefugiodeunnerd.es/2026/12/26/aprendiendo-c-i/",
-    "fecha": "26/12/2026 17:41",
-    "contenido": "04/09/26 Llevo meses queriendo entrar a esto del porting de ROMs para Android, Halium y todo este tema. Como todo,tengo que tener unos conocimientos antes, y por lo que se ve, uno de ellos es tener un nivel básico de C. Esto es debido a que Android, al tomar base del kernel de Linux, usa [&#8230;]",
-    "imagen": null
-  },
-  {
     "blog": "Tecno y Soft - Tecno y Soft",
     "titulo": "Internet Muerto, cuando nadie lee a nadie",
     "link": "https://tecnoysoft.com/2026/12/26/internet-muerto-cuando-nadie-lee-a-nadie/",
@@ -600,22 +632,6 @@
     "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
   },
   {
-    "blog": "labaudric",
-    "titulo": "audric subió 4 videos en Stellar Blade",
-    "link": "https://labaudric.net/videos/stellar-blade",
-    "fecha": "26/12/2026 14:41",
-    "contenido": "   ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7061/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261230%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261230T042554Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=d33b4a6ed1d1f0f046a5664a8bfec1c42776a907a0530c9ad7303c0a893388db"
-  },
-  {
-    "blog": "Fixionauta",
-    "titulo": "",
-    "link": "https://fixionauta.net/2026/12/26/268039/",
-    "fecha": "26/12/2026 13:30",
-    "contenido": "En el tomo 8 de Ikoku Nikki (Tomoko Yamashita) Emiri revela su secreto a Asa&#8230; aunque su reacción no es la mejor, no tarda nada en unir los puntos. En capítulos anteriores el &#8220;secreto&#8221; quedó manifestado de manera explícita, y estoy seguro que cualquier persona que haya leído con ate",
-    "imagen": null
-  },
-  {
     "blog": "Aquí Radio Rebelde!",
     "titulo": "El \"deshielo\" que no cambia la relación de fuerzas",
     "link": "https://www.radiorebelde.org/el-deshielo-que-no-cambia-la-relacion-de-fuerzas/",
@@ -630,22 +646,6 @@
     "fecha": "26/12/2026 12:39",
     "contenido": "",
     "imagen": null
-  },
-  {
-    "blog": "Fixionauta",
-    "titulo": "",
-    "link": "https://fixionauta.net/2026/12/26/267972/",
-    "fecha": "26/12/2026 12:30",
-    "contenido": "Ikoku Nikki (Tomoko Yamashita), tomo 7. Todo un capítulo dedicado a las figuras masculinas de la historia, haciendo un repaso de la experiencia de &#8220;ser hombre&#8221; desde la perspectiva de distintos personajes. Mientras tanto, Asa trata de saber más de su estoico padre, a la vez que va recopi",
-    "imagen": null
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "Actividades Diciembre 2026",
-    "link": "https://labaudric.net/blog/noticias/actividades-diciembre-2026",
-    "fecha": "26/12/2026 09:54",
-    "contenido": "¡Otro mes, otra entrada!\n\n\nEste mes si hubieron novedades en el backend de la web. Destaca lo que añadí hace apenas unos días, un &quot;BotGuard&quot;, así se llama el modulo. Vibecodeado, como todo el resto de la web.\nMe estaba cansando seriamente de ver los contadores de visitas, de todos los elem",
-    "imagen": "https://labaudric.net/gallery-watermarked/stellar_blade/20261225122748_1.webp"
   },
   {
     "blog": "danielaragay.net",
@@ -752,14 +752,6 @@
     "imagen": null
   },
   {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Lo Nuevo Que Se Viene Y Que Podemos Esperar | Lo Que Se Viene En 2027",
-    "link": "https://www.delotroladometal.com.ar/2026/12/25/lo-que-se-viene-en-2027/",
-    "fecha": "25/12/2026 12:00",
-    "contenido": "Tuvimos un 2026 medianamente intenso, en donde mucho de lo que habíamos anunciado hace exactamente...\nThe post Lo Nuevo Que Se Viene Y Que Podemos Esperar | Lo Que Se Viene En 2027 first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
     "blog": "Malagueños originales y libres",
     "titulo": "El último post de 2026: Resumen del año de Malagueños Originales y Libres",
     "link": "https://malagaoriginal.blogspot.com/2026/12/el-ultimo-post-de-2026.html",
@@ -830,14 +822,6 @@
     "fecha": "24/12/2026 18:40",
     "contenido": "Siempre, en estas fechas, busco la explicación de lo que naturalizamos. Y entre esas cosas que damos por sentadas, está la de la fecha de Navidad Cristiana. Hoy les voy a copiar el texto completo de un substack que recomiendo mucho, leo siempre y comparto generalmente en mis redes. Les dejo el link ",
     "imagen": "https://1.gravatar.com/avatar/a3e62846af0880950e784de77dd1add9c32282b76dbc0002b8fb4e51e00ffb4d?s=96&d=https%3A%2F%2Fs0.wp.com%2Fi%2Fmu.gif&r=G"
-  },
-  {
-    "blog": "labaudric",
-    "titulo": "audric subió 4 imágenes en Cloudpunk",
-    "link": "https://labaudric.net/galeria/cloudpunk",
-    "fecha": "24/12/2026 16:33",
-    "contenido": "   ",
-    "imagen": "https://labaudric.net/gallery-thumb/cloudpunk/20261224165717_1.webp"
   },
   {
     "blog": "matizeta",
@@ -942,173 +926,5 @@
     "fecha": "23/12/2026 19:36",
     "contenido": "💥 Taller para Escritores Modernos💰 Tu Plan de Difusion 2027por Rodriac CopenEn estos días de fiestas familiares y buenos deseos, estaba pensando que me gustaría darles a mis lectores escritores un pequeño regalo: ¿Y si este año nuevo dejaras de improvisar la difusión de tus libros? 👀Se acerca enero ",
     "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjD_Aa64hYT7iPtVgSK-8ImXTwX2dq2H5CSs1qaFBf8dzwckb77QII9HhbtLi-UJ6htAxcAvNQ7CwQ41IKJa-e2VKExF9U8RNczQyKp38lIWu_6viyAg6P9VZesT9HTeU1501qaXc9ovFsrtRuyqAQZwteCJhMWzBoNS3zHRaZlHLcsD-KRgW5R3fEap2w/s72-c/Blogger.jpg"
-  },
-  {
-    "blog": "Eitán el Mago",
-    "titulo": "Hermosa realidad",
-    "link": "https://www.eitanelmago.gal/2026/12/hermosa-realidad.html",
-    "fecha": "23/12/2026 18:36",
-    "contenido": "Un presentador de televisión, tras analizar las distopías de Orwell y Huxley, conoce perfectamente los mecanismos de manipulación que denuncia ante las cámaras. Cuando se apagan los focos, descubre que la realidad que vende al público tiene un precio que está muy dispuesto a pagar.\n\n&amp;&amp;&amp;&",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhs_zgegM8b3zSf9BSXtrCDttD7VUf3FxtA140J37ce4TmGf1bgde6m18-8X_Tt9hIXH61Tvp7MqKsaQcwe6d4F9t6vzlxhlBXuEHAXAZMSrR3hNbiraojknfOwyvjplzQudneHFlp3ZpeSbXksnzTJgN_iTwqXnHCb34ik3SmJWSsjHGUpV4_ZxRE2qQk/s72-c/hermosarealidad.jpg"
-  },
-  {
-    "blog": "56K.ES",
-    "titulo": "Broken Sword – Visitando en París las localizaciones reales del juego",
-    "link": "https://56k.es/fanta/broken-sword-visitando-en-paris-las-localizaciones-reales-del-juego/",
-    "fecha": "23/12/2026 17:23",
-    "contenido": "Revolution Software hicieron grandes aventuras gráficas. En 1992 sacaron «Lure of the Temptress», en 1994 «Beneath a Steel Sky» y en 1996 el primer «Broken Sword». Yo disfruté mucho Lure of The Temptress y Beneath a Steel Sky pero cuando salió «Broken Sword: La leyenda de los templarios» flipé mucho",
-    "imagen": null
-  },
-  {
-    "blog": "Un Pingüino 🐧",
-    "titulo": "Comprar leche nunca fue tan inquietante como en Milk inside a bag of Milk inside a bag of Milk",
-    "link": "https://unpinguino.com/comprar-leche-nunca-fue-tan-inquietante-como-en-milk-inside-a-bag-of-milk-inside-a-bag-of-milk/",
-    "fecha": "23/12/2026 17:11",
-    "contenido": "Quiero empezar este post con un consejo. Antes de decidir si un juego es bueno&#8230;",
-    "imagen": null
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "Estrategia para apuntes: mini-taquigrafía",
-    "link": "https://bosque-protector.com/luci/2026-12-23-mini-taquigrafia",
-    "fecha": "23/12/2026 16:59",
-    "contenido": "Un método sencillo para escribir a mano rápidamente.",
-    "imagen": null
-  },
-  {
-    "blog": "56K.ES",
-    "titulo": "Mike Oldfield: Moonlight Shadow – Vinilo de 1983",
-    "link": "https://56k.es/fanta/mike-oldfield-moonlight-shadow-vinilo-de-1983/",
-    "fecha": "23/12/2026 15:49",
-    "contenido": "Este sencillo contiene la famosa canción de Mike Oldfield «Moonlight Shadow» con la voz de por aquel entonces una joven Maggie Reilly (Escocia) que hacía sus primeros pinitos en la música profesional. Las canciones de este disco sencillo son: Cara A: Moonlight Shadow Cara B: Rite of Man Es posible d",
-    "imagen": null
-  },
-  {
-    "blog": "danielaragay.net",
-    "titulo": "¿Fuegos artificiales? No: 800 drones en Bangkok 🤯",
-    "link": "https://blog.danielaragay.net/fuegos-artificiales-no-800-drones-en-bangkok/",
-    "fecha": "23/12/2026 15:41",
-    "contenido": "800 drones iluminando el cielo de Bangkok sobre el mítico Wat Arun (el Templo del Amanecer) durante el festival Vijit Chao Phraya 2026. 🌃✨ En este espectáculo cada figura es un guiño a la cultura y la mitología tailandesa: desde Hanuman (el dios mono del Ramakien) y los…",
-    "imagen": "https://blog.danielaragay.net/content/images/2026/12/maxresdefault.jpg"
-  },
-  {
-    "blog": "Diego Enríquez",
-    "titulo": "Mis videojuegos favoritos este 2026.",
-    "link": "https://diegoaep.codeberg.page/blog/videojuegos-2026/",
-    "fecha": "23/12/2026 15:00",
-    "contenido": "Un pequeño top con lo que he jugado este año.",
-    "imagen": null
-  },
-  {
-    "blog": "Manu Mateos",
-    "titulo": "He intentado arreglar un Kindle y ahora no funciona",
-    "link": "https://www.macram.es/posts/2026/12/he-intentado-arreglar-un-kindle-y-ahora-no-funciona/",
-    "fecha": "23/12/2026 13:19",
-    "contenido": "A mi padre se le estropeó su Kindle. Mostraba un icono de problemas con la batería. Mi primera reacción fue &ldquo;bueno, si es la batería, vamos a cambiarla por otra nueva y así le intentamos sacar unos años más al lector&rdquo;. Entré en mi tienda asiática de confianza, compré una batería que me c",
-    "imagen": null
-  },
-  {
-    "blog": "CozyKis",
-    "titulo": "Análisis de Oomi’s Nook",
-    "link": "https://cozykis.kisworld.es/analisis-de-oomis-nook/",
-    "fecha": "23/12/2026 12:05",
-    "contenido": "Abre el libro de pegatinas y prepárate para pasar un rato tranquilo completando bonitos escenarios llenos de vida\nLa entrada Análisis de Oomi’s Nook se publicó primero en CozyKis.",
-    "imagen": null
-  },
-  {
-    "blog": "Daniel Omar Cignacco",
-    "titulo": "El Universo no ensaya",
-    "link": "https://danielomarcignacco.blogspot.com/2026/12/el-universo-no-ensaya.html",
-    "fecha": "23/12/2026 12:00",
-    "contenido": "\n\n\n\n\n\n\nEL UNIVERSONO ENSAYA\n50 composiciones para una realidad sin director\nDaniel Omar Cignacco\n\n\nI. EL SILENCIO TAMBIÉN COMPONE\n\n\n1. Partitura para un acontecimiento que no ocurrió\nEl músico levanta las manos.\n\nUna mosca atraviesa\nla distancia entre dos sonidos.\n\nNadie la ha escrito\nen la partitur",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiq-eB4Y6w4kp1cHU4zc9tOjLGTpYrblStDkcqEMBcGfEApJJKu5H5fyMxAXqp7AOxN8mlNy1xNArkAt9_uyo1eZhP4Lb_CVorR_UQPGsDStF2_a8ZsOE4LuDaP-rW_Ew2sB6NMcZ0ulrjrDq33IBXFvnkFE_BtlpiBaUVgTLnjtVV0eOp19MCts5v7Q3Yg/s72-c/El%20universo%20no%20ensaya_%20poes%C3%ADa%20experimental.png"
-  },
-  {
-    "blog": "Fabio.com.ar",
-    "titulo": "Volvimos al \"Mi sobrino me hizo la página con Front Page\" con ChatGPT",
-    "link": "https://www.fabio.com.ar/10106-volvimos-al-mi-sobrino-me-hizo-la-pagina-con-front-page-con-chatgpt",
-    "fecha": "23/12/2026 12:00",
-    "contenido": "    \nUso AI para trabajar todos los d&iacute;as, pero este auge del uso masivo me trajo recuerdos!\nA&ntilde;o 2000, lidiando con clientes para poder venderles la p&aacute;gina web de su negocio, escrib&iacute;amos el c&oacute;digo HTML a mano, un poco de Photoshop, Paint Shop Pro o algo as&iacute; p",
-    "imagen": "https://www.fabio.com.ar/images/reviews37/chagepete.jpg"
-  },
-  {
-    "blog": "Del Otro Lado Metal",
-    "titulo": "Antestor/Crush Evil: Despair/The Defeat Of Satan | Reconstruyendo Una Historia",
-    "link": "https://www.delotroladometal.com.ar/2026/12/23/reconstruyendo-una-historia/",
-    "fecha": "23/12/2026 10:35",
-    "contenido": "(2026 &#8211; Nordic Mission) Nunca es un mal momento para reconstruir una historia, más si...\nThe post Antestor/Crush Evil: Despair/The Defeat Of Satan | Reconstruyendo Una Historia first appeared on Del Otro Lado Metal.",
-    "imagen": null
-  },
-  {
-    "blog": "El escritorio de McAllus",
-    "titulo": "¿A qué videojuegos he viciado este 2026?",
-    "link": "https://escritura.social/mcallus/a-que-videojuegos-he-viciado-este-2026",
-    "fecha": "23/12/2026 10:06",
-    "contenido": "",
-    "imagen": null
-  },
-  {
-    "blog": "AsturGeek V3",
-    "titulo": "Un año con mi servidor casero",
-    "link": "https://asturgeek.eu/2026/12/23/un-ano-con-mi-servidor-casero/",
-    "fecha": "23/12/2026 09:30",
-    "contenido": "En 2025 me lancé al autoalojamiento con una Raspberry Pi 4. Aquella experiencia me hizo querer más. Me hice con un minipc por septiembre ya lo reflejé en éste post en éste mismo blog. Sin embargo, dejarlo como yo quería (o aspiraba) me hizo volver a la dura realidad y no pude hacerlo realidad hasta.",
-    "imagen": null
-  },
-  {
-    "blog": "56K.ES",
-    "titulo": "¿Terminará WinRAR liberando el software?",
-    "link": "https://56k.es/fanta/terminara-winrar-liberando-el-software/",
-    "fecha": "23/12/2026 09:15",
-    "contenido": "Un tipo llamado Luca D&#8217;Amico decidió pagar por la versión Full de Winrar cuando el tiempo de la versión trial llegó a su fin. Creo que WinRar deja igualmente que aunque se llega al fin se pueda seguir usando el software pero Luca decidió pagar sus 25 euros. La cuenta de WinRAR se hizo eco [&#8",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B1·00 · Mapa del bloque 1: Organización del Estado y Administración electrónica",
-    "link": "https://mareosdeungeek.es/tai-b1-mapa-del-bloque/",
-    "fecha": "23/12/2026 09:15",
-    "contenido": "Mapa del bloque I del temario TAI: sus 9 temas por peso en el test, cómo pregunta la CPS, el orden de estudio y lo que menos cae (y cómo estudiarlo).\nLa entrada B1·00 · Mapa del bloque 1: Organización del Estado y Administración electrónica se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "ENTRE DRAGONES Y PINGÜINOS",
-    "titulo": "Marknote evoluciona con Pele",
-    "link": "https://angelesbroullon.gitlab.io/entredragonesypinguinos/2026/12/23/20261223-kde-marknote-pele/",
-    "fecha": "23/12/2026 09:00",
-    "contenido": "Como aficionada a los sistemas de notas en markdown, no puedo dejar de pasar por alto la reciente evolución de <a",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B1·T09 · Sedes, identificación y servicios comunes: sede electrónica, PAGe, Carpeta Ciudadana, Cl@ve, PID y catálogo de la AGE",
-    "link": "https://mareosdeungeek.es/tai-b1-t09-sedes-identificacion-servicios-comunes/",
-    "fecha": "23/12/2026 09:00",
-    "contenido": "Temario TAI. Acceso electrónico a las Administraciones: sedes electrónicas, canales y puntos de acceso, identificación y autenticación. Servicios comunes.\nLa entrada B1·T09 · Sedes, identificación y servicios comunes: sede electrónica, PAGe, Carpeta Ciudadana, Cl@ve, PID y catálogo de la AGE se publ",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B1·T08 · Acceso electrónico, ENS y ENI: Ley 39/2015, RD 203/2021, RD 311/2022, RD 4/2010, NTI y guías CCN-STIC 800",
-    "link": "https://mareosdeungeek.es/tai-b1-t08-ens-eni-procedimiento-electronico/",
-    "fecha": "23/12/2026 09:00",
-    "contenido": "Temario TAI. Acceso electrónico a los servicios públicos. Gestión electrónica del procedimiento: registros y notificaciones. ENS, ENI y normas técnicas.\nLa entrada B1·T08 · Acceso electrónico, ENS y ENI: Ley 39/2015, RD 203/2021, RD 311/2022, RD 4/2010, NTI y guías CCN-STIC 800 se publicó primero en",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B1·T07 · Protección de datos e IA: RGPD, LOPDGDD, AEPD, derechos digitales y Reglamento de IA",
-    "link": "https://mareosdeungeek.es/tai-b1-t07-proteccion-de-datos/",
-    "fecha": "23/12/2026 09:00",
-    "contenido": "Temario TAI. Protección de datos personales: principios, derechos y obligaciones. Derechos digitales. Reglamento europeo de IA y su adaptación en España.\nLa entrada B1·T07 · Protección de datos e IA: RGPD, LOPDGDD, AEPD, derechos digitales y Reglamento de IA se publicó primero en Mareos de un geek.",
-    "imagen": null
-  },
-  {
-    "blog": "Mareos de un geek",
-    "titulo": "B1·T06 · Sociedad de la información, firma electrónica y DNIe: eIDAS, Ley 6/2020, RD 255/2025 y España Digital",
-    "link": "https://mareosdeungeek.es/tai-b1-t06-firma-electronica-dnie/",
-    "fecha": "23/12/2026 09:00",
-    "contenido": "Temario TAI. La sociedad de la información. Identidad y firma electrónica: régimen jurídico. El DNI electrónico. La Agenda Digital para España.\nLa entrada B1·T06 · Sociedad de la información, firma electrónica y DNIe: eIDAS, Ley 6/2020, RD 255/2025 y España Digital se publicó primero en Mareos de un",
-    "imagen": null
   }
 ]
