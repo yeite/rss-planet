@@ -1,5 +1,77 @@
 [
   {
+    "blog": "Eterno aprendiz",
+    "titulo": "Discos Favoritos 2026: Mundo",
+    "link": "https://altgr.xyz/2026/12/31/discos-favoritos-2026-mundo/",
+    "fecha": "31/12/2026 04:15",
+    "contenido": "Como ya se ha vuelto una tradición para mí, a continuación dejo el listado de los discos que más disfruté durante el año que se termina. Esta selección corresponde a artistas del resto del mundo (i.e. que no sean de Chile). La gran mayoría de lo que escuché está publicado en mi cuenta de Mastodon co",
+    "imagen": null
+  },
+  {
+    "blog": "El bosque protector",
+    "titulo": "365 planes para 2027",
+    "link": "https://bosque-protector.com/meta/2026-12-31-planes-2027",
+    "fecha": "31/12/2026 04:01",
+    "contenido": "La idea principal es publicar 365 cosas este año. Cosas como: capítulos de mis novelas, relatos, poemas, cuadernos de temas comunes, scripts y otras cosas; desde luego también entradas de blog. La idea secundaria es publicar una, y, la mayoría de las veces, solo una cosa al día...",
+    "imagen": null
+  },
+  {
+    "blog": "La Frikoteca",
+    "titulo": "Resumen del 2026 y propósitos para el 2027",
+    "link": "http://frikoteca.blogspot.com/2026/12/resumen-del-2026-y-propositos-para-el.html",
+    "fecha": "31/12/2026 01:38",
+    "contenido": "Hace un par de días ya escribí una entrada en la que resumía mi sentir sobre el mundillo rolero, por lo que ahora mismo me descubro no teniendo tanto que contar en esta ya tradicional entrada resumen del año. Bueno, se hará lo que se pueda. Es más, la haré más cortita.\nEste ha sido un año muy contin",
+    "imagen": null
+  },
+  {
+    "blog": "Diego Enríquez",
+    "titulo": "Mejorando el código de mi proyecto LoreAPI.",
+    "link": "https://diegoaep.codeberg.page/blog/optimizando-loreapi/",
+    "fecha": "31/12/2026 01:25",
+    "contenido": "Reduciendo el código inneceasrio de LoreAPI y haciéndo que sea más fácil de entender, aplicando conocimientos adquiridos hace poco.",
+    "imagen": null
+  },
+  {
+    "blog": "archivo prosa",
+    "titulo": "la psicomagia del año (nº 64)",
+    "link": "https://blog.adrianaaraujot.casa/la-psicomagia-del-ano-no-64/",
+    "fecha": "30/12/2026 23:17",
+    "contenido": "o la gestión colectiva de comienzos y finales\nWalter Cane, The Procession of the Months (ca. 1989)\nRegida por el calendario al menos desde los diez años. Podría ser una opción para mi epitafio, y no sería una exageración.\nPero empecemos por el principio: desconozco la razón por la cual siempre he te",
+    "imagen": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/prosa/pdia-2e850f4f-2526-41be-b5f3-96fc80b55988.webp"
+  },
+  {
+    "blog": "La Madre Que Parió al Pato Negro",
+    "titulo": "616. Los malos y los buenos",
+    "link": "https://lamadredelpatonegro.blogspot.com/2026/12/616.html",
+    "fecha": "30/12/2026 23:00",
+    "contenido": "&nbsp; &nbsp; Despido el año con menos peso sobre los hombros —lo cual siempre es bueno—, pero a nivel colectivo creo que lo terminamos mucho más jodidos.&nbsp; &nbsp; Cuando eres pequeño y vas a la escuela, el psicópata que podía darte por el culo solía ser el delegado o la delegada de clase. Pero ",
+    "imagen": "https://img.youtube.com/vi/iqrMFNMgVS0/default.jpg"
+  },
+  {
+    "blog": "Erica Fustero",
+    "titulo": "Film photography wishlist",
+    "link": "https://www.ericafustero.com/2026-12-film-photography-wishlist",
+    "fecha": "30/12/2026 21:43",
+    "contenido": "2026 ha sido un buen año para la fotografía analógica. Nuevas cámaras (Polaroid Go 3, Polaroid Mod, Instax square 2), nuevos carretes (Harman Switch Azure, Lucky 400, Kodak Verita 200D, Lomography Mirage Kino, Lomography München Kino), y miles de nuevos cacharritos y software para digitalizar, revel",
+    "imagen": null
+  },
+  {
+    "blog": "Lo de Manieflo",
+    "titulo": "Probando el envio de RSS",
+    "link": "https://elprofejuan.com.ar/probando-el-envio-de-rss",
+    "fecha": "30/12/2026 19:26",
+    "contenido": "Esto es para probar el envio de RSS del sitio completo\n\nsi leo esto es porque me generó bien el rss\n\nprobando mastodon publicado automatico.",
+    "imagen": null
+  },
+  {
+    "blog": "Luis Carlos Pando",
+    "titulo": "Widgets insertables del Hitz",
+    "link": "https://blog.luiscarlospando.com/musica/2026/12/widgets-insertables-del-hitz/",
+    "fecha": "30/12/2026 18:57",
+    "contenido": "Estuve trabajando en estos días en armar widgets insertables para mostrar diferentes tipo de información desde Hitz.mx y para poder probar en un escenario real me vine a publicar este post. Como saben, para mi es importante que el Hitz sea una plataforma abierta, que siga la filosofía de una web abi",
+    "imagen": null
+  },
+  {
     "blog": "El bosque protector",
     "titulo": "Fedro -2- Sócrates a favor del Amor",
     "link": "https://bosque-protector.com/luci/2026-12-30-socrates-pro-amor",
@@ -14,6 +86,14 @@
     "fecha": "30/12/2026 15:55",
     "contenido": "Existe un complemento para Firefox llamado «Custom UserAgent String» que te permite configurar en un navegador web un diferente user-agent dependiendo de la web que visites. Esto es buena cosa para aumentar un poco la seguridad de ciertos sitios web que no quieres que sean accesibles por cualquiera.",
     "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió 3 videos en Cloudpunk, Stellar Blade",
+    "link": "https://labaudric.net/videos/cloudpunk",
+    "fecha": "30/12/2026 15:09",
+    "contenido": "  ",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7069/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261231%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261231T043551Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=4a38d2ebbc4b8f091376f6dbb4872599e006ea8fc7931697882677584b31d2a4"
   },
   {
     "blog": "danielaragay.net",
@@ -46,6 +126,14 @@
     "fecha": "30/12/2026 12:00",
     "contenido": "    \nHa sido un largo a&ntilde;o, misma extensi&oacute;n que el anterior, pero... oiga, se sinti&oacute; fuerte, jeje.\nY entre todo eso tuve muchos proyectos personales, algunos de desarrollo, otros de creaci&oacute;n de contenido, otros m&aacute;s personales, as&iacute; que para hacer un repaso de ",
     "imagen": "https://www.fabio.com.ar/images/reviews37/2026productivo.jpg"
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Iron Faith: Iron Faith | Heavy Metal En La Sangre",
+    "link": "https://www.delotroladometal.com.ar/2026/12/30/heavy-metal-en-la-sangre/",
+    "fecha": "30/12/2026 10:35",
+    "contenido": "(2026 &#8211; Roxx Records) En alguna oportunidad habíamos hablado de Iron Faith, el proyecto propio...\nThe post Iron Faith: Iron Faith | Heavy Metal En La Sangre first appeared on Del Otro Lado Metal.",
+    "imagen": null
   },
   {
     "blog": "El escritorio de McAllus",
@@ -88,12 +176,12 @@
     "imagen": null
   },
   {
-    "blog": "Alexis Alzate",
-    "titulo": "Cairn",
-    "link": "https://alexisalzate.com/blog/2026-12-30/",
+    "blog": "El blog es mío",
+    "titulo": "Muerte",
+    "link": "https://alex.corcoles.net/2026/12/muerte",
     "fecha": "30/12/2026 00:00",
-    "contenido": "\nSiempre me ha llamado la atención escalar. Tengo fotografías de cuando\nera niño, subido en el tejado de casa, a rocas grandes, pequeñas\nmontañas… Con el tiempo, fui adquiriendo una mejor sensación del\npelígro, y aprendí que quienes practican este deporte utilizan un equipo\nde seguridad.\nEn febrero ",
-    "imagen": "https://alexisalzate.com/Cairn.png"
+    "contenido": "\n  No os lo pon&#237;a desde 2022 y se acaba el a&#241;o, as&#237; que supongo que toca. Llevo un rato con bastantes bailes, as&#237; que no pid&#225;is mucha precisi&#243;n.\n  (S&#243;lo MCU, no animaci&#243;n. Con lo que no est&#225; Logan, Morbius, The New Mutants, las del Spiderverso, etc.)\n  1.",
+    "imagen": null
   },
   {
     "blog": "Fixionauta",
@@ -216,6 +304,14 @@
     "imagen": "https://www.fabio.com.ar/images/reviews37/resumen2026/resumen2026.jpg"
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "La Escena Underground Del Metal Nacional | Desde Argentina Hacia El Mundo",
+    "link": "https://www.delotroladometal.com.ar/2026/12/29/desde-argentina-hacia-el-mundo/",
+    "fecha": "29/12/2026 11:00",
+    "contenido": "2026 fue un año de bastante actividad en lo que tiene que ver con la...\nThe post La Escena Underground Del Metal Nacional | Desde Argentina Hacia El Mundo first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
     "blog": "El cuarto de GatoOscuro",
     "titulo": "¡Feliz navidad y año nuevo!",
     "link": "https://gatooscuro.xyz/feliz-navidad-y-ano-nuevo/",
@@ -312,6 +408,14 @@
     "imagen": null
   },
   {
+    "blog": "labaudric",
+    "titulo": "audric subió Concierto bajo la lluvia en Cloudpunk",
+    "link": "https://labaudric.net/galeria/cloudpunk/7065",
+    "fecha": "28/12/2026 17:06",
+    "contenido": "",
+    "imagen": "https://labaudric.net/gallery-thumb/cloudpunk/20261228175757_1.webp"
+  },
+  {
     "blog": "56K.ES",
     "titulo": "Kodak resucita el microfilm – Almacenamiento analógico",
     "link": "https://56k.es/fanta/kodak-resucita-el-microfilm-almacenamiento-analogico/",
@@ -384,6 +488,14 @@
     "imagen": "https://miperravida.anacronico.rocks/wp-content/uploads/2026/12/image_2026-12-18_19-42-11-edited-1024x683.jpg"
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Se Anuncia La Salida De Su Nuevo Álbum | Un Nuevo Capítulo Para Fear Not",
+    "link": "https://www.delotroladometal.com.ar/2026/12/28/un-nuevo-capitulo-para-fear-not/",
+    "fecha": "28/12/2026 10:35",
+    "contenido": "Hace unos días atrás publicabamos nuestro listado de novedades o posibles novedades discográficas dentro de...\nThe post Se Anuncia La Salida De Su Nuevo Álbum | Un Nuevo Capítulo Para Fear Not first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
     "blog": "56K.ES",
     "titulo": "Gang Starr: Step in the Arena – Vinilo de 1991",
     "link": "https://56k.es/fanta/gang-starr-step-in-the-arena-vinilo-de-1991/",
@@ -422,6 +534,14 @@
     "fecha": "27/12/2026 23:00",
     "contenido": "&nbsp; &nbsp; Adiós, Rowdy Yates. Adiós, Keith Williams. Adiós, Joe. Adiós, Manco. Adiós, Rubio. Adiós, Carlo/Charlie. Adiós, Mariscal Jed Cooper. Adiós, Alguacil Walt Coogan. Adiós, Teniente Morris Schaffer. Adiós, Sylvester «Pardner» Newel. Adiós, Hogan. Adiós, Soldado Kelly. Adiós, Cabo John «McB",
     "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIQM5ryw9u9jBRTOISB6pY-9Bs5cXozDFK996Ayri2hLzthprccz98O0QKSNL2BmnMTU3ZV_EVpvvvS2Jke4vP9u5A1NwaoEirGwa9ly6CWoJvjpx8DZa_Hd3hk1ZN6ksacIBVl2seXmO8lAN47ehn2HI8Xqa6xZMVSouNh16_UG65BopPqPiewzRrnGll/s72-w400-h225-c/unforgiven.webp"
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió X. Stellar Blade - Detective privado EVE en Stellar Blade",
+    "link": "https://labaudric.net/videos/stellar-blade/7064",
+    "fecha": "27/12/2026 19:44",
+    "contenido": "",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7064/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261231%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261231T043551Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=b72244b1ef0ac536f68d2243255450225e3d58d914130eac8cc6b38ca2ef9f68"
   },
   {
     "blog": "Gabo Scribe",
@@ -512,12 +632,28 @@
     "imagen": null
   },
   {
+    "blog": "labaudric",
+    "titulo": "audric subió 13 imágenes en Stellar Blade, Cloudpunk",
+    "link": "https://labaudric.net/galeria/stellar-blade",
+    "fecha": "27/12/2026 11:48",
+    "contenido": "      +7 más",
+    "imagen": "https://labaudric.net/gallery-thumb/cloudpunk/20261227123641_1.webp"
+  },
+  {
     "blog": "Victorhck in the free world",
     "titulo": "Prueba este script para probar Tokamak sin sustituir tu escritorio #KDE Plasma",
     "link": "https://victorhckinthefreeworld.com/2026/12/27/prueba-este-script-para-probar-tokamak-sin-sustituir-tu-escritorio-kde-plasma/",
     "fecha": "27/12/2026 11:18",
     "contenido": "Con este script puedes probar la sesión Tokamak en tu sistema junto con tu sesión actual y probar sus propuestas para el escritorio Plasma de KDE",
     "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
+  },
+  {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Adler-Liljegren-Stigsson: The Kingdom | Nunca Es Tarde",
+    "link": "https://www.delotroladometal.com.ar/2026/12/27/nunca-es-tarde/",
+    "fecha": "27/12/2026 11:00",
+    "contenido": "(2026 &#8211; Retroactive Records/Melodic Passion Records) Hay historias que conviene destacar, pero sobretodo rescatar de...\nThe post Adler-Liljegren-Stigsson: The Kingdom | Nunca Es Tarde first appeared on Del Otro Lado Metal.",
+    "imagen": null
   },
   {
     "blog": "El escritorio de McAllus",
@@ -600,6 +736,14 @@
     "imagen": "https://elcondonrotodegnu.wordpress.com/wp-content/uploads/2026/12/lanzamiento-ubuntu-touch-24.04-2.3-correcciones-en-las-notificaciones-push-la-bateria-en-modo-de-espera-la-mensajeria-y-el-navegador-morph.png"
   },
   {
+    "blog": "El Refugio de un Nerd",
+    "titulo": "Aprendiendo C | I",
+    "link": "https://elrefugiodeunnerd.es/2026/12/26/aprendiendo-c-i/",
+    "fecha": "26/12/2026 17:41",
+    "contenido": "04/09/26 Llevo meses queriendo entrar a esto del porting de ROMs para Android, Halium y todo este tema. Como todo,tengo que tener unos conocimientos antes, y por lo que se ve, uno de ellos es tener un nivel básico de C. Esto es debido a que Android, al tomar base del kernel de Linux, usa [&#8230;]",
+    "imagen": null
+  },
+  {
     "blog": "Tecno y Soft - Tecno y Soft",
     "titulo": "Internet Muerto, cuando nadie lee a nadie",
     "link": "https://tecnoysoft.com/2026/12/26/internet-muerto-cuando-nadie-lee-a-nadie/",
@@ -632,6 +776,14 @@
     "imagen": "https://0.gravatar.com/avatar/9129a4bf3d5f8e7be5736caee268af67f7c2ec0b01160ffc7817f6bc09da57c9?s=96&d=identicon&r=G"
   },
   {
+    "blog": "labaudric",
+    "titulo": "audric subió 4 videos en Stellar Blade",
+    "link": "https://labaudric.net/videos/stellar-blade",
+    "fecha": "26/12/2026 14:41",
+    "contenido": "   ",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7061/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20261231%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20261231T043551Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=dfb8dd798e71a602677b42c70bc02d43d1d80b98347e638e44ff95b84b753536"
+  },
+  {
     "blog": "Aquí Radio Rebelde!",
     "titulo": "El \"deshielo\" que no cambia la relación de fuerzas",
     "link": "https://www.radiorebelde.org/el-deshielo-que-no-cambia-la-relacion-de-fuerzas/",
@@ -646,6 +798,14 @@
     "fecha": "26/12/2026 12:39",
     "contenido": "",
     "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "Actividades Diciembre 2026",
+    "link": "https://labaudric.net/blog/noticias/actividades-diciembre-2026",
+    "fecha": "26/12/2026 09:54",
+    "contenido": "¡Otro mes, otra entrada!\n\n\nEste mes si hubieron novedades en el backend de la web. Destaca lo que añadí hace apenas unos días, un &quot;BotGuard&quot;, así se llama el modulo. Vibecodeado, como todo el resto de la web.\nMe estaba cansando seriamente de ver los contadores de visitas, de todos los elem",
+    "imagen": "https://labaudric.net/gallery-watermarked/stellar_blade/20261225122748_1.webp"
   },
   {
     "blog": "danielaragay.net",
@@ -752,6 +912,14 @@
     "imagen": null
   },
   {
+    "blog": "Del Otro Lado Metal",
+    "titulo": "Lo Nuevo Que Se Viene Y Que Podemos Esperar | Lo Que Se Viene En 2027",
+    "link": "https://www.delotroladometal.com.ar/2026/12/25/lo-que-se-viene-en-2027/",
+    "fecha": "25/12/2026 12:00",
+    "contenido": "Tuvimos un 2026 medianamente intenso, en donde mucho de lo que habíamos anunciado hace exactamente...\nThe post Lo Nuevo Que Se Viene Y Que Podemos Esperar | Lo Que Se Viene En 2027 first appeared on Del Otro Lado Metal.",
+    "imagen": null
+  },
+  {
     "blog": "Malagueños originales y libres",
     "titulo": "El último post de 2026: Resumen del año de Malagueños Originales y Libres",
     "link": "https://malagaoriginal.blogspot.com/2026/12/el-ultimo-post-de-2026.html",
@@ -824,6 +992,14 @@
     "imagen": "https://1.gravatar.com/avatar/a3e62846af0880950e784de77dd1add9c32282b76dbc0002b8fb4e51e00ffb4d?s=96&d=https%3A%2F%2Fs0.wp.com%2Fi%2Fmu.gif&r=G"
   },
   {
+    "blog": "labaudric",
+    "titulo": "audric subió 4 imágenes en Cloudpunk",
+    "link": "https://labaudric.net/galeria/cloudpunk",
+    "fecha": "24/12/2026 16:33",
+    "contenido": "   ",
+    "imagen": "https://labaudric.net/gallery-thumb/cloudpunk/20261224165717_1.webp"
+  },
+  {
     "blog": "matizeta",
     "titulo": "🥂¡Felices fiestas!",
     "link": "https://matizeta.com/2026/12/24/%f0%9f%a5%82felices-fiestas/",
@@ -878,53 +1054,5 @@
     "fecha": "24/12/2026 06:00",
     "contenido": "Todo el temario TAI en un documento para imprimir: mapas por bloque, 34 fichas, líneas temporales, tablas de datos y las 100 ideas que más caen.\nLa entrada Repaso de última semana: todo el temario TAI en fichas para imprimir se publicó primero en Mareos de un geek.",
     "imagen": null
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "Añado el haiku «¡Niños jugando!» a Poemas - Feliz Navidad",
-    "link": "https://bosque-protector.com/poemas/",
-    "fecha": "24/12/2026 05:52",
-    "contenido": "brillan las ventanas - las oficinas muertas - ¡niños jugando!",
-    "imagen": null
-  },
-  {
-    "blog": "Chancli.dev",
-    "titulo": "Mi mejor foto de 2026",
-    "link": "https://chancli.dev/blog/foto-mas-epica-2026.html",
-    "fecha": "24/12/2026 00:00",
-    "contenido": "A poco menos de una semana para que acabe este 2026, sin duda, después de todo lo pasado esta va a ser mi foto más épica de todo 2026.\n",
-    "imagen": "https://ik.imagekit.io/9rmw96z6f/chanclidev/IMG_3395__1__Y4WZG8_AZ.jpeg"
-  },
-  {
-    "blog": "La Madre Que Parió al Pato Negro",
-    "titulo": "614. Cena de Nochebuena 2",
-    "link": "https://lamadredelpatonegro.blogspot.com/2026/12/614-cena-de-nochebuena-2.html",
-    "fecha": "23/12/2026 23:00",
-    "contenido": "&nbsp; &nbsp; Eran las siete y media de la tarde cuando Borja Maldía dio por terminadas las compras para Nochebuena. Había sido una jornada consumista agotadora y tenía ganas de llegar a casa. Antes, sin embargo, pararía en la librería que le cogía de paso para comprar el libro de Isabel Díaz Ayuso.",
-    "imagen": "https://img.youtube.com/vi/Sqnl0LGWwek/default.jpg"
-  },
-  {
-    "blog": "Diego Enríquez",
-    "titulo": "Creando Software. Taskc.",
-    "link": "https://diegoaep.codeberg.page/blog/creando-software/",
-    "fecha": "23/12/2026 21:00",
-    "contenido": "Primera version usable de Taskc, un CLI para administrar tareas. Todavía en desarrollo.",
-    "imagen": null
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "Cuento: \"Mar de Kraken\"",
-    "link": "https://rodriaccopen.blogspot.com/2024/08/cuento-mar-de-kraken.html",
-    "fecha": "23/12/2026 20:17",
-    "contenido": "&nbsp;✨ Ciencia Ficción - Romance🌹 Mar de Krakenpor Rodriac Copen📌 Sinopsis:En los confines del sistema solar, sobre la superficie helada de Titán y junto al enigmático Mar de Kraken, dos científicos trabajan en una ambiciosa misión destinada a aprovechar la energía de la actividad criovolcánica de ",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAZgsR633I-1Fs7kpNlP6nNPoYUbCN3fGeY_s2Y8rIAgq-ldL7Iy1gNNDySNqZMMOcM0N3XlHE_61BlUS8xYl1GNe_avlG7ztRg8LIICKuXhUpVKg92Uc7tubDHnS9VZPSDwKFdpB7yfx-ly_uImOUu88Yu_sWm74xoj3QH0O2NkjQtRtYEhgFFZRJmXk/s72-c/Blogger.jpg"
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "Taller para Escritores Modernos: \"Tu Plan de Difusion 2027\"",
-    "link": "https://rodriaccopen.blogspot.com/2026/12/taller-para-escritores-modernos-tu-plan.html",
-    "fecha": "23/12/2026 19:36",
-    "contenido": "💥 Taller para Escritores Modernos💰 Tu Plan de Difusion 2027por Rodriac CopenEn estos días de fiestas familiares y buenos deseos, estaba pensando que me gustaría darles a mis lectores escritores un pequeño regalo: ¿Y si este año nuevo dejaras de improvisar la difusión de tus libros? 👀Se acerca enero ",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjD_Aa64hYT7iPtVgSK-8ImXTwX2dq2H5CSs1qaFBf8dzwckb77QII9HhbtLi-UJ6htAxcAvNQ7CwQ41IKJa-e2VKExF9U8RNczQyKp38lIWu_6viyAg6P9VZesT9HTeU1501qaXc9ovFsrtRuyqAQZwteCJhMWzBoNS3zHRaZlHLcsD-KRgW5R3fEap2w/s72-c/Blogger.jpg"
   }
 ]
