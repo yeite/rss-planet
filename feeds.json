@@ -1,5 +1,37 @@
 [
   {
+    "blog": "Interlan",
+    "titulo": "Mis Aplicaciones predeterminadas este 2026 (v2026.0)",
+    "link": "https://interlan.ec/blog/2027/01/01/mis-aplicaciones-predeterminadas-este-2026-v2026-0/",
+    "fecha": "02/01/2027 04:00",
+    "contenido": "Un año más manteniendo viva esta tradición que empecé siguiendo a AstroDev allá por 2023. Como ya llevo cuatro ediciones y repetir la misma lista plana se sentía un poco repetitivo, esta vez decidí cambiar el formato y presentarlo como si fuera el changelog de un proyecto. Tabla de supervivencia (20",
+    "imagen": null
+  },
+  {
+    "blog": "El bosque protector",
+    "titulo": "VyS -6 Nuestra época",
+    "link": "https://bosque-protector.com/ficcion/vivir/006",
+    "fecha": "02/01/2027 02:23",
+    "contenido": "Estamos en Wester Ross, en la costa noroeste de Escocia, en las Highlands más salvajes. Wester Ross, que te quede claro, es un lugar de verdad. Sargento-mamá nos guió aquí, huyendo de los orcos, como el año pasado. Vivimos en una cabaña de piedra, escondida entre árboles y tenemos comida seca y lata",
+    "imagen": null
+  },
+  {
+    "blog": "labaudric",
+    "titulo": "audric subió XIII. Stellar Blade - Matrix 11, primera parte en Stellar Blade",
+    "link": "https://labaudric.net/videos/stellar-blade/7074",
+    "fecha": "01/01/2027 19:34",
+    "contenido": "",
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7074/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20270102%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20270102T042022Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=f4b33aaaa6f7d82ee93e521ce343688359843e8ec4cbfc20754a9139d7b0ba9a"
+  },
+  {
+    "blog": "Eterno aprendiz",
+    "titulo": "1 de enero: el día más aburrido del año",
+    "link": "https://altgr.xyz/2027/01/01/1-de-enero-el-dia-mas-aburrido-del-ano/",
+    "fecha": "01/01/2027 19:19",
+    "contenido": "Escribo estas líneas cuando el primer día de 2027 apenas ha finalizado. Un día en el que suele haber muy poco movimiento en la ciudad. No sé si es igual en cualquier parte del mundo, al menos en lo que me ha tocado vivir, ha sido así. Es cuestión de salir a la calle para comprobar que circulan muy p",
+    "imagen": null
+  },
+  {
     "blog": "AsturGeek V3",
     "titulo": "Propósitos 2027",
     "link": "https://asturgeek.eu/2027/01/01/propositos-2027/",
@@ -113,7 +145,7 @@
   },
   {
     "blog": "El bosque protector",
-    "titulo": "No ha muerto nadie y ninguno de nosotros ha tenido que llorar",
+    "titulo": "VyS - 5 No ha muerto nadie y ninguno de nosotros ha tenido que llorar",
     "link": "https://bosque-protector.com/ficcion/vivir/005",
     "fecha": "01/01/2027 05:04",
     "contenido": "Papá se convirtió en Fantasma-papá para cuidarnos. Es muy triste que los demás no lo vean. Fantasma-papá dice que no existe de verdad. Yo le pregunto si estoy loco. Y él me dice que no, que solo soy un niño usando mi imaginación para sobrevivir.",
@@ -317,7 +349,7 @@
     "link": "https://labaudric.net/videos/cloudpunk",
     "fecha": "31/12/2026 10:08",
     "contenido": "   ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7072/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20270101%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20270101T191744Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=0fd17e5c8ede927f9337987b318ec37ceb3f571343c3b18430a7f372668b13d5"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7072/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20270102%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20270102T042022Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=1304782e93ca3c03ad2d256c182b8bdcbeb568dc0e361e2dfc40688c3d23a54d"
   },
   {
     "blog": "56K.ES",
@@ -580,7 +612,7 @@
     "titulo": "Muerte",
     "link": "https://alex.corcoles.net/2026/12/muerte",
     "fecha": "30/12/2026 00:00",
-    "contenido": "\n  No os lo pon&#237;a desde 2022 y se acaba el a&#241;o, as&#237; que supongo que toca. Llevo un rato con bastantes bailes, as&#237; que no pid&#225;is mucha precisi&#243;n.\n  (S&#243;lo MCU, no animaci&#243;n. Con lo que no est&#225; Logan, Morbius, The New Mutants, las del Spiderverso, etc.)\n  1.",
+    "contenido": "\n  No os lo pon&#237;a desde 2022 y se acaba el a&#241;o, as&#237; que supongo que toca. Llevo un rato con bastantes bailes, as&#237; que no pid&#225;is mucha precisi&#243;n.\n  (S&#243;lo MCU, no animaci&#243;n. Con lo que no est&#225; Logan, Morbius, The New Mutants, las del Spiderverso, etc.)\n  Ed",
     "imagen": null
   },
   {
@@ -909,7 +941,7 @@
     "link": "https://labaudric.net/videos/stellar-blade/7064",
     "fecha": "27/12/2026 19:44",
     "contenido": "",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7064/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20270101%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20270101T191744Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=c0c546a84401977d6e991116000b2bfaa5d931f62dfc059b0ae228791fb6d9b8"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7064/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20270102%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20270102T042022Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=015dded29f980f6fd9c62f886a1313d5bf5e7951dedc731388ed22d2ffc1ed38"
   },
   {
     "blog": "Gabo Scribe",
@@ -1149,7 +1181,7 @@
     "link": "https://labaudric.net/videos/stellar-blade",
     "fecha": "26/12/2026 14:41",
     "contenido": "   ",
-    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7061/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20270101%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20270101T191744Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=7b140cc72514caff711547e39f240d96d5442c18c77c78b0405936759623f633"
+    "imagen": "https://s3.eu-paris.megas4.com/feditubo/videos/7061/poster.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAF2XZKLPR6OTTEIS5653XRVYNBTUSRZSFUW3OMJB3%2F20270102%2Feu-paris%2Fs3%2Faws4_request&amp;X-Amz-Date=20270102T042022Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=265ce35e2ec3dcd8d0fd89ca388c6409c6aeaa18db9148de1f39e5158358a6c9"
   },
   {
     "blog": "Aquí Radio Rebelde!",
@@ -1182,45 +1214,5 @@
     "fecha": "26/12/2026 09:44",
     "contenido": "¿Qué pide un chef tailandés cuando sale a comer marisco? Mi marido eligió cuatro platos en Bang Saen, cerca de Pattaya: pad cha, calamar al vapor con lima, calamar frito con ajo y cangrejo al vapor (pu nueng). ¿Quieres que Chat enseñe a preparar la salsa? Escribe SALSA en los…",
     "imagen": "https://blog.danielaragay.net/content/images/2026/12/maxresdefault-2.jpg"
-  },
-  {
-    "blog": "El bosque protector",
-    "titulo": "Vivir y Sonreír -3- Mi familia de vivos y fantasmas",
-    "link": "https://bosque-protector.com/ficcion/vivir/003",
-    "fecha": "26/12/2026 03:04",
-    "contenido": "Querida Alma Desconocida, hoy te presentaré a mi familia de vivos y fantasmas. Fantasmas: los primos, los tíos, los abuelos, un hermanito al que no pusimos nombre pero yo digo que se llama Pío porque es pequeño y bonito, y Fantasma Papá. Todos murieron de las muertes menos a papá, que lo mataron. Sa",
-    "imagen": null
-  },
-  {
-    "blog": "Manu Mateos",
-    "titulo": "Apetecer la nada",
-    "link": "https://www.macram.es/posts/2026/12/apetecer-la-nada/",
-    "fecha": "25/12/2026 23:22",
-    "contenido": "No es lo mismo que no te apetezca nada a que te apetezca nada. No es lo mismo que no te apetezca salir a que te apetezca no salir. O sí. Pero no. Es como en el anuncio de Rocío Jurado: es lo mismo pero no es lo mismo.",
-    "imagen": null
-  },
-  {
-    "blog": "Rodriac Copen",
-    "titulo": "Ensayo Especulativo Hard SciFi: \"Expansión Humana al Espacio\"",
-    "link": "https://rodriaccopen.blogspot.com/2026/12/ensayo-especulativo-hard-scifi.html",
-    "fecha": "25/12/2026 21:41",
-    "contenido": "&nbsp;🍀 Ensayo Especulativo de Ciencia Ficción Dura🌹 Expansión Humana al Espaciopor Rodriac CopenMucho se especula sobre los posibles viajes interplanetarios, colonizaciones futuras, nacimientos de humanos durante viajes interestelares o en nuevas colonias humanas, hibernación prolongada&nbsp; y otr",
-    "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8yANnn08wxBXMBXVcJLboGfcrhaAF0g2xHwJTumAH8UV-KU-712-lWCEiV0ISCR4-heH5aYVeTRFwwOIaymyAQliWw3WKCXbQ47TtLVhxq8wJUMfr0XsQDkscufhG4PnJEpNbwoC-AoK0Ud2VNjVNocOHYej5JPHUI1xMwc52iZv5fis-Vr_puFBmoDQ/s72-c/Blogger.jpg"
-  },
-  {
-    "blog": "El condón roto de GNU",
-    "titulo": "Lanzamiento Ubuntu Touch 24.04-1.7",
-    "link": "https://elcondonrotodegnu.wordpress.com/2026/12/25/lanzamiento-ubuntu-touch-24-04-1-7/",
-    "fecha": "25/12/2026 21:15",
-    "contenido": "Lanzamiento Ubuntu Touch 24.04-1.6\nCorrecciones de seguridad",
-    "imagen": "https://elcondonrotodegnu.wordpress.com/wp-content/uploads/2026/12/lanzamiento-ubuntu-touch-24.04-1.7-correcciones-en-las-notificaciones-push.png"
-  },
-  {
-    "blog": "El cuarto de GatoOscuro",
-    "titulo": "Charlando con artistas – Julie Swans",
-    "link": "https://gatooscuro.xyz/charlando-con-artistas-julie-swans/",
-    "fecha": "25/12/2026 20:29",
-    "contenido": "Meses atrás venía teniendo la idea de conversar con diferentes artistas de mi entorno. Lamentablemente, dicha idea se ha venido retrasando junto con otras. ¡El tiempo es muy limitado! Y\nSeguir leyendo  Charlando con artistas &#8211; Julie Swans\nEl cargo Charlando con artistas &#8211; Julie Swans apa",
-    "imagen": null
   }
 ]
